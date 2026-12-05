@@ -9,8 +9,8 @@ Data-limită a informației: **5 decembrie 2026** (regula „As of the date this
 | **Mt. Gox** (2011–2014) | ~650.000 BTC lipsă la prăbușire (850.000 anunțat, ~200.000 regăsiți) | Cheile hot wallet-ului furate în **sept. 2011** printr-un **fișier wallet.dat copiat**; golit treptat ani de zile; „insolvabil ani de zile, golit practic până în 2013” (WizSec). Amprenta: cele 100 de chei pre-generate din keypool | S1, S2 |
 | **Bitfinex** (aug. 2016) | **119.754 BTC** (~71 mil. $ atunci) | Ilya Lichtenstein a intrat în rețeaua Bitfinex cu „unelte avansate de hacking” și a autorizat **peste 2.000 de tranzacții** frauduloase (DOJ). Recuperați **94.643 BTC** din același portofel; a pledat vinovat (aug. 2023), 60 de luni | S3, S4 |
 | **Bybit** (21 feb 2025) | ~**1,5 mld $** (ETH, nu BTC) | Laptopul unui dezvoltator Safe{Wallet} compromis (proiect Docker descărcat pe 4 feb), JavaScript modificat pe app.safe.global; semnatarii Bybit au semnat o tranzacție deghizată. FBI: TraderTraitor (Coreea de Nord) | S5, S6 |
-| **Binance** (29 oct 2026) | ~**6,3 mld $** (TRM 6,36; Chainalysis ~6,4) în ~20 min, pe 9–10 blockchain-uri | Lanț de 5 luni: în **iunie** un inginer Wallet DevOps descarcă un **installer Homebrew modificat** (căutând o unealtă AI de programare) → laptop → **serviciul intern de semnare**. Binance: **nicio dovadă că s-au scurs chei private**; „nu au spart nicio criptografie”. FBI (31 oct): Coreea de Nord, TraderTraitor. Stablecoin-uri înghețate ~2,4–3 mld $; Binance a acoperit pierderile | S7, S8, S9 |
-| **Coldcard** (din 30 iul 2026) | ~1.816 BTC (~116 mil. $ TRM; ~130 mil. Galaxy) din 5.200+ adrese | Defect de **firmware din martie 2021** care slăbea generarea seed-ului → seed-uri ghicibile prin forță brută. Nu ECDSA, nu SHA-256: cheia era slabă de la naștere. (Ep. 003 al canalului) | S10, ep. 003 |
+| **Binance** (29 oct 2026) | ~**6,3 mld $** (TRM 6,36; Chainalysis ~6,4) din 20:05 UTC, grosul în ~20 min; ultimul transfer 23:56 UTC; ~10 blockchain-uri | **Raportul Binance din 3 nov (sursă primară, verificat):** iunie 2026 — inginerul A din Wallet DevOps caută o unealtă AI populară de programare și descarcă un **installer Homebrew modificat**; pe laptop avea un token de deploy pentru containere; septembrie — un al doilea inginer rulează o „temă de programare” dintr-un **interviu de angajare fals**; trei calculatoare de ingineri compromise; 29 oct — container → **serviciul intern de semnare** → tranzacții în afara procedurii normale; pe Ethereum, abuz de **EIP-7702** (delegări on-chain pe care pauza retragerilor nu le putea opri). Update Binance 30 oct, 02:23 UTC: **„nicio dovadă că s-au scurs chei private”**. FBI (31 oct): TraderTraitor (Coreea de Nord). Înghețat/interceptat ~2,85 mld $; 98% din tokeni înlocuiți până pe 3 nov | S7, S8, S9 |
+| **Coldcard** (din 30 iul 2026) | ~1.816 BTC (~116 mil. $ TRM; ~130 mil. Galaxy) din 5.200+ adrese, 4 valuri; primul: 1.083 BTC din 1.196 adrese în ~41 min | Eroare de build în firmware **4.0.0 (martie 2021)**: la generarea cheii, dispozitivul ocolea cipul hardware de aleatoriu și folosea un substitut software previzibil → seed-uri de doar **~40 de biți** de entropie, ghicite **offline**. Nimeni n-a atins vreun dispozitiv. Nu ECDSA, nu SHA-256: cheia era slabă de la naștere. (Ep. 003) | S10, ep. 003 |
 | **Ledger / CryptoBilis** (2026) | — | Dispozitive vândute deja modificate (implant). Lanțul de aprovizionare, nu criptografia. (Ep. 004) | ep. 004 |
 
 Clasament Crystal: atacatorii țintesc acum „oamenii și sistemele din jurul cheilor”; Binance, Bybit, WazirX, DMM — prin sisteme de semnare, interfețe sau angajați (S11).
@@ -24,7 +24,8 @@ Context: Chainalysis — 3,4 mld $ furate în 2025, din care ~1,5 mld Bybit; Cor
 - Creat **15 ian 2015** (blocul 339.085): 256 de adrese cu chei slăbite intenționat — puzzle n = cheie de n biți; premiile 0,001→0,256 BTC (32,896 BTC), mărite ulterior; în total ~1000 BTC (S17, S18).
 - **#66 (sep. 2024, 6,6 BTC ≈ 400k $):** rezolvat, dar tranzacția a fost **furată din mempool** (cineva a văzut cheia publică și a spart-o mai repede, cu o taxă mai mare) (S17).
 - **#67–#70** rezolvate 2025–2026, ocolind mempool-ul public (S17, S18).
-- **#120/#125/#130/#135 — RetiredCoder.** #135 (13,5 BTC) pe **28 iul 2026, 08:20 UTC, blocul 959.946**: „took about 5 months on 200GPUs… I quit”. Posibil doar pentru că **cheia publică era expusă** (Pollard kangaroo) (S19, S20).
+- **#120/#125/#130/#135 — RetiredCoder** (4 puzzle-uri, 40,2 BTC în total). #135 (13,5 BTC): mutat pe **28 iul 2026, 08:20 UTC, blocul 959.946**; la 08:39:40 RetiredCoder scrie pe BitcoinTalk (**verificat**): „Yeah, finally I solved #135, it took about 5 months on 200GPUs. It was... long. I quit, officially. Happy solving #140 without me.” Metoda: Pollard kangaroo (thread-ul lui „Solving ECDLP with Kangaroos”, unealta RCKangaroo) — posibil doar pentru că **cheia publică era expusă** (S19, S20).
+- **Contrastul-cheie:** Coldcard — seed-uri de ~40 de biți, golite în 41 de minute; #135 — 135 de biți, 200 de plăci, 5 luni; o cheie Bitcoin reală — 256 de biți.
 - **#71 (7,1 BTC):** doar adresa, fără cheie publică → la viteza pool-ului ~**422 de ani** (S18).
 - Iunie 2026: 82/160 rezolvate, ~916 BTC nerevendicați (~58,9 mil. $) (S18).
 - Concluzia: fiecare bit dublează munca; o cheie reală are **256 de biți** (≈ 1,16 × 10^77 posibilități). Puzzle-ul #71 are 71 de biți și durează secole.
@@ -50,7 +51,7 @@ Context: Chainalysis — 3,4 mld $ furate în 2025, din care ~1,5 mld Bybit; Cor
 - S4 Dosarul DCD 1:23-cr-00239 (restituire, 94.643,298 BTC) — courtlistener
 - S5 FBI PSA (26 feb 2025) / TechTarget, SecurityWeek
 - S6 Safe{Wallet} + Sygnia/Verichains (26 feb 2025) — BleepingComputer, The Hacker News
-- S7 Binance, raportul intern (3 nov 2026) — FX News Group, buildmvpfast
+- S7 Binance, „29 October 2026 Binance Security Incident: Initial Findings and Response Update” (3 nov 2026) — binance.com/square; update 30 oct, 02:23 UTC
 - S8 TRM Labs / Chainalysis / Elliptic (cifre) — tech-insider, savedelete
 - S9 FBI (31 oct 2026) — Tangem, emergentmind
 - S10 TRM Labs / Galaxy, Coldcard (aug 2026) — KuCoin/Incrypted, Cryptonomist
@@ -62,16 +63,16 @@ Context: Chainalysis — 3,4 mld $ furate în 2025, din care ~1,5 mld Bybit; Cor
 - S16 Bitcoin Optech (bitcoinops.org), CVE-2018-17144
 - S17 github.com/roadhero/Bitcoin-Puzzle-Info; Hacker News (15 sep 2024)
 - S18 news.bitcoin.com (23 iun 2026), btcpuzzle.info
-- S19 BitcoinTalk, topicul RetiredCoder (5517607)
+- S19 BitcoinTalk: „Solving ECDLP with Kangaroos” (topic 5517607, postarea din 28 iul 2026, 08:39:40, citată și în topicul 5589967); privatekeys.pw (istoric puzzle)
 - S20 Habr, „Головоломка 135 вскрыта” (iul 2026)
 - S21 CoinDesk / Project Eleven (24 apr 2026)
 - S22 PRNewswire, Project Eleven (24 apr 2026)
 - S23 Decrypt / Crowdfund Insider, ECDSA.Fail (iul 2026)
 - S24 Bitcoin.com News / Hashrate Index (21 nov 2026)
 
-## De verificat înainte de voce
-- Postarea originală RetiredCoder (BitcoinTalk) — citatul exact; captură.
-- Raportul Binance din 3 nov 2026 (sursa primară, nu presă).
-- WizSec 2017 — formularea „copied wallet.dat”.
-- Cifra Coldcard finală din ep. 003 (siphon-ep003/research).
+## Verificat (5 dec 2026, ~23:55)
+- ✔ RetiredCoder, citatul exact (BitcoinTalk, 28 iul 2026, 08:39:40). Captură: de făcut la montaj (embed nu există; pagina BitcoinTalk).
+- ✔ Raportul Binance din 3 nov 2026 (Binance Square, „29 October 2026 Binance Security Incident: Initial Findings and Response Update”): installer Homebrew, interviu fals, serviciul de semnare, EIP-7702; „no evidence of a wallet private key leak” (update 30 oct).
+- ✔ WizSec 2017: „the MtGox hot wallet private keys were stolen, in a case of a simple copied wallet.dat file”; până la mijlocul lui 2013, ~630.000 BTC furați.
+- ✔ Coldcard (din dosarul ep. 003): firmware 4.0.0, ~40 de biți, 1.816 BTC, 5.200+ adrese, primul val 41 de minute.
 - Cerere YouTube (5 dec): Binance 2,6M/2,6M/1,6M/1,4M; quantum/AI 300k/181k/156k/103k.
