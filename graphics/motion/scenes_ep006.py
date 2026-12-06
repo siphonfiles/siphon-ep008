@@ -303,7 +303,7 @@ def exposed_coins(ctx, t, d, total=21.0, exposed=(6.5, 7.0), satoshi=1.1, sat_at
             ctx.fill()
             k += 1
     yb = y0 + rows * (cs + gap) + 70
-    text(ctx, f"{exposed[0]:g}–{exposed[1]:g} million · public key already on-chain", W / 2, yb, AMBER, a * q,
+    text(ctx, (f"{exposed[0]:g}–{exposed[1]:g}" if exposed[0] != exposed[1] else f"{exposed[0]:g}") + " million · public key already on-chain", W / 2, yb, AMBER, a * q,
          align="center", size=48)
     if qs > 0:
         text(ctx, f"≈ {satoshi:g} million attributed to Satoshi", W / 2, yb + 70, RED, a * qs, align="center", size=40)

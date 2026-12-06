@@ -338,8 +338,8 @@ def build(tl):
     IL(s("f6"), s("f7") - 0.35, "f6_drafting_table", "in", kicker="BIP-360 · NEW SIGNATURES BEING DRAFTED",
        source="[S16]", statement="First drafts by the end of January.")
     TH("f7", "Not a break. But no longer zero.")
-    add(e("f7") + 0.35, e("f8") + 0.3, E.statement_v, v=3,
-        line="As of 5 December 2026: no Bitcoin key in use broken by a quantum computer.", color=S.GREY)
+    add(e("f7") + 0.35, e("f8") + 0.3, S.statement,
+        line="As of 5 December 2026: no Bitcoin key in use has been broken by a quantum computer.", color=S.INK)
 
     # ---------------- FINALE ----------------
     c = card(e("f8"))
