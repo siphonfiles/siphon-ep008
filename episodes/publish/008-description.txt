@@ -1,0 +1,40 @@
+On 29 October 2026, about $6.3 billion left Binance's hot wallets, most of it in roughly twenty minutes. Nobody picked the lock. In seventeen years, nobody ever has.
+
+This video follows where the money really got out: a modified installer on a laptop and a fake job interview at Binance (2026), a copied wallet file at Mt. Gox (2011–2014), an intruder inside Bitfinex's network (2016), a poisoned signing website at Bybit (2025), and Coldcard keys that were weak from the day they were made. Then it looks at the only two times Bitcoin's own code broke (2010 and 2018), at the 1,000-bitcoin puzzle that shows how hard it really is to guess a key, and at the open question: quantum computers.
+
+STATUS AS OF 5 DECEMBER 2026 (the date this video was made): Binance's investigation and the recovery of the funds are still ongoing; the figures are from its 3 November update and from on-chain analysts. No Bitcoin key in use has been broken by a quantum computer. If any of this changes, we will update this description.
+
+This is not financial advice, and it is not a claim that Bitcoin can never be hacked. Nothing here is a recommendation to buy, sell or hold anything.
+
+AI tools helped create this video (narrator, voice, graphics and research support). Thomas Archer is an AI narrator.
+
+CHAPTERS
+(to be filled from the final render)
+
+SOURCES
+[S1] WizSec, "Breaking open the MtGox case" (27 July 2017); "The missing MtGox bitcoins" (19 April 2015), blog.wizsec.jp
+[S2] WizSec, "MtGox March 2011 theft" (19 June 2020)
+[S3] US Department of Justice, sentencing of Ilya Lichtenstein (14 November 2024), justice.gov
+[S4] US v. Lichtenstein, D.D.C. 1:23-cr-00239, restitution filings (94,643.298 BTC)
+[S5] FBI public service announcement on the Bybit theft (26 February 2025)
+[S6] Safe{Wallet}, Sygnia and Verichains reports on the Bybit incident (26 February 2025)
+[S7] Binance, "29 October 2026 Binance Security Incident: Initial Findings and Response Update" (3 November 2026); update of 30 October 2026, 02:23 UTC
+[S8] TRM Labs, Chainalysis and Elliptic figures on the Binance incident (October–November 2026)
+[S9] FBI statement on the Binance incident (31 October 2026)
+[S10] TRM Labs and Galaxy research on the Coldcard thefts (August 2026)
+[S11] Crystal Intelligence, "The 10 biggest crypto hacks in history"
+[S12] Chainalysis, 2026 Crypto Crime Report (preview, 18 December 2025)
+[S13] Bitcoin Wiki, CVE-2010-5139 (value overflow incident)
+[S14] Block 74,638 (blockchain explorer); BitcoinTalk topic 822
+[S15] bitcoincore.org, full disclosure of CVE-2018-17144 (20 September 2018)
+[S16] Bitcoin Optech, CVE-2018-17144; joint statement by ONCD, NSA and CISA on cryptography (2 December 2026); BIP-360
+[S17] Bitcoin puzzle transaction (15 January 2015, block 339,085); github.com/roadhero/Bitcoin-Puzzle-Info
+[S18] Bitcoin.com News (23 June 2026); btcpuzzle.info
+[S19] BitcoinTalk, "Solving ECDLP with Kangaroos" (topic 5517607), post by RetiredCoder, 28 July 2026, 08:39 UTC; privatekeys.pw
+[S20] Habr, puzzle 135 write-up (July 2026)
+[S21] CoinDesk, Project Eleven (24 April 2026)
+[S22] Project Eleven, press release (24 April 2026)
+[S23] Decrypt / Crowdfund Insider, ECDSA.Fail (July 2026)
+[S24] Bitcoin.com News / Hashrate Index, network hashrate (21 November 2026)
+
+#Bitcoin #Crypto #BitcoinHack #Binance #CryptoHack
