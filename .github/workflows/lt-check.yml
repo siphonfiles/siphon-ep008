@@ -32,4 +32,4 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898+github-actions[bot]@users.noreply.github.com"
           mkdir -p reports && cp lt_report.md "reports/${{ inputs.name }}_languagetool.md"
-          git add reports && git commit -qm "${{ inputs.name }} LanguageTool report" && (git push || (git pull --rebase && git push))
+          git add reports && git commit -qm "${{ inputs.name }} LanguageTool report" && { for i in 1 2 3 4 5 6 7 8; do git push && break; sleep $((RANDOM%15+5)); git pull --rebase -q || { git rebase --abort; exit 1; }; done; }
