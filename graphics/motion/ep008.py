@@ -231,8 +231,10 @@ def build(tl):
        statement="The job was fake.")
     add(s("a9"), s("a10"), S.flow_map, left="3 LAPTOPS", mid="SIGNING SERVICE", right="TRANSACTIONS", source="[S7]",
         lines=[(0.4, "Three engineers' computers"), (frac("a9", 0.55) - s("a9"), "Outside the normal process")])
-    add(s("a10"), s("a10b"), E.quote_v, v=0, quote="No evidence of a wallet private key leak.",
-        who="BINANCE · UPDATE · 30 OCTOBER 2026, 02:23 UTC", source="[S7][S9]")
+    add(s("a10"), frac("a10", 0.5), E.quote_v, v=0, quote="No evidence of a wallet private key leak.",
+        who="BINANCE · UPDATE · 30 OCTOBER 2026, 02:23 UTC", source="[S7]")
+    add(frac("a10", 0.5), s("a10b"), E.explainer_v, v=5, name="FBI · ATTRIBUTION", source="[S9]",
+        lines=[(0.2, "TraderTraitor"), (0.9, "A North Korean hacking group")])
     add(s("a10b"), e("a10b") + 0.35, E.status_board, title="AS OF 3 NOVEMBER 2026", source="[S7]",
         rows=[("FROZEN OR CAUGHT", "≈ $2.85 billion"), ("TOKENS REPLACED", "98%")])
     TH("a11", "So was Bitcoin itself broken that night?")
