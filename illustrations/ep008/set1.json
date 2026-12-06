@@ -1,0 +1,95 @@
+{
+ "style": " Cinematic 3D render for a premium investigative documentary, stylized realism with clean matte materials, low-key lighting with deep steel-blue and near-black shadows, a single warm brass-gold key light as the only strong accent, falling on the main subject only, soft volumetric haze, shallow depth of field, 35mm lens, clearly separated foreground, midground and background layers, tense restrained mood, fine film grain. No text, no letters, no numbers, no logos, no brand marks, no flags, no faces.",
+ "images": [
+  {
+   "id": "a1_exchange_floor_night",
+   "seed": 8100,
+   "prompt": "An empty modern trading floor at night, rows of dark desks, one wall of server lights blinking, a single brass-gold desk lamp left on."
+  },
+  {
+   "id": "a6_laptop_installer",
+   "seed": 8101,
+   "prompt": "A developer's laptop on a kitchen table at night seen from behind the shoulder of an anonymous person, a progress bar on the screen, a cup of tea, dark window."
+  },
+  {
+   "id": "a8_fake_interview",
+   "seed": 8102,
+   "prompt": "A video call on a laptop in a dark bedroom at night, the call window shows only a blurred silhouette, a notebook and pen beside it, warm lamp."
+  },
+  {
+   "id": "a9_signing_room",
+   "seed": 8103,
+   "prompt": "A small windowless machine room with a single black server cabinet behind a glass door, one brass-gold status light glowing, cables on the floor."
+  },
+  {
+   "id": "b1_tokyo_rain",
+   "seed": 8104,
+   "prompt": "A rainy Tokyo side street at night with an empty glass office lobby, the reception desk unlit, reflections on wet asphalt, no signs readable."
+  },
+  {
+   "id": "b3_usb_drive",
+   "seed": 8105,
+   "prompt": "A single small old USB flash drive lying on a dark wooden desk under a narrow brass-gold spotlight, dust in the light beam."
+  },
+  {
+   "id": "b5_hourglass_sand",
+   "seed": 8106,
+   "prompt": "A tall antique hourglass on a dark shelf, sand almost run out to the bottom, a thin stream still falling, brass-gold light on the glass."
+  },
+  {
+   "id": "b6_network_cables",
+   "seed": 8107,
+   "prompt": "A tangle of blue network cables plugged into a dark switch panel, one cable pulled loose and glowing brass-gold at its tip."
+  },
+  {
+   "id": "b9_signature_pen",
+   "seed": 8108,
+   "prompt": "A fountain pen resting on a printed approval form on a dark desk, the paper blank except for faint grey lines, brass-gold light."
+  },
+  {
+   "id": "c2_snow_cabin_device",
+   "seed": 8109,
+   "prompt": "A small plain hardware device without markings lying on a snowy windowsill of a dark cabin, frost on the glass, brass-gold light from inside."
+  },
+  {
+   "id": "c4_dice_rigged",
+   "seed": 8110,
+   "prompt": "Two plain wooden dice on dark felt under a spotlight, both showing the same face, a third die half hidden in shadow."
+  },
+  {
+   "id": "d2_old_crt_2010",
+   "seed": 8111,
+   "prompt": "An old 2010-era desktop computer with a bulky monitor in a dark bedroom, a single command-line window glowing, posters as dark shapes on the wall."
+  },
+  {
+   "id": "d4_night_workbench",
+   "seed": 8112,
+   "prompt": "A cluttered developer's desk at three in the morning, two monitors glowing, empty coffee cups, a brass-gold desk lamp, the chair empty."
+  },
+  {
+   "id": "e2_treasure_boxes",
+   "seed": 8113,
+   "prompt": "A long row of small brass strongboxes on dark shelves receding into darkness, the nearest few open and empty, the rest closed."
+  },
+  {
+   "id": "e7_gpu_rack",
+   "seed": 8114,
+   "prompt": "A homemade rack of many graphics cards in a dim garage, fans blurred in motion, brass-gold light, heat haze above them."
+  },
+  {
+   "id": "e8_empty_chair",
+   "seed": 8115,
+   "prompt": "An empty office chair pushed back from a desk with a dark monitor, a jacket over the chair, a brass-gold lamp switched on, quiet room."
+  },
+  {
+   "id": "f2_quantum_chandelier",
+   "seed": 8116,
+   "prompt": "A golden dilution refrigerator of a quantum computer hanging like a chandelier in a dark clean lab, cold blue haze around it."
+  },
+  {
+   "id": "f6_drafting_table",
+   "seed": 8117,
+   "prompt": "A drafting table at night with large blank sheets of paper and a brass compass and ruler, a single lamp, a city glowing outside the window."
+  }
+ ]
+}
