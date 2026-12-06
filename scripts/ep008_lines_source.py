@@ -28,7 +28,7 @@ L = [
 ("a7", "That laptop held a token that could deploy software inside the exchange."),
 ("a8", "In September, a second engineer ran a coding test. It came from a job interview. The job was fake."),
 ("a9", "Three engineers' computers were compromised. On the night, the attackers reached the exchange's internal signing service, and sent transactions outside the normal process."),
-("a10", "Binance said it had found no evidence that any wallet private key had leaked. The FBI attributed the theft to a North Korean group, known as TraderTraitor."),
+("a10", "Binance said it had found no evidence that any wallet private key had leaked. The FBI attributed the theft to a North Korean group, known as Trader Traitor."),
 ("a10b", "About two point eight five billion dollars was frozen or caught on the way out. Within five days, Binance had replaced ninety-eight percent of the missing tokens."),
 ("a11", "So was Bitcoin itself broken that night?", T),
 ("a12", "To answer that, we have to go back fifteen years.", T),
@@ -94,7 +94,7 @@ L = [
 # FINAL
 ("g1", "Mount Gox. A copied file. Bitfinex. A network break-in. Bybit. A laptop. Binance. A modified installer, and a fake job."),
 ("g2", "Fifteen years apart, the same kind of door."),
-("g3", "Coldcard. A key that was weak from the day it was made."),
+("g3", "Cold-card. A key that was weak from the day it was made."),
 ("g4", "And twice, a bug in the code. Both fixed within days."),
 ("g5", "Billions stolen. And the lock is still on the table."),
 ("g6", "Nobody picked it. They took the keys."),
