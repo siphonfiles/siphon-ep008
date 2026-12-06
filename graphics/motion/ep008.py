@@ -335,7 +335,7 @@ def build(tl):
        source="[S21][S22]")
     add(s("f4"), s("f5"), E.statement_v, v=2, line="Estimated resources for the attack: down 86%.")
     add(s("f5"), s("f6"), X.exposed_coins, total=21.0, exposed=(6.9, 6.9), satoshi=1.1, sat_at=99, source="[S21]")
-    IL(s("f6"), s("f7") - 0.35, "f6_drafting_table", "in", kicker="2 DECEMBER 2026 · NSA · CISA · BIP-360",
+    IL(s("f6"), s("f7") - 0.35, "f6_drafting_table", "in", kicker="BIP-360 · NEW SIGNATURES BEING DRAFTED",
        source="[S16]", statement="First drafts by the end of January.")
     TH("f7", "Not a break. But no longer zero.")
     add(e("f7") + 0.35, e("f8") + 0.3, E.statement_v, v=3,
