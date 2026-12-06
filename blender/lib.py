@@ -135,3 +135,66 @@ def smooth_all():
         for kp in fc.keyframe_points:
             kp.interpolation = "BEZIER"
             kp.easing = "AUTO"
+
+# ep. 008 palette: steel-ink background, brass accent, red only for theft
+BG8 = (0x0D / 255, 0x10 / 255, 0x14 / 255)
+BRASS = (0.83, 0.66, 0.29)
+
+
+def world_color(sc, color, strength=1.0):
+    sc.world.node_tree.nodes["Background"].inputs[0].default_value = (*srgb_to_lin(color), 1)
+    sc.world.node_tree.nodes["Background"].inputs[1].default_value = strength
+
+
+def spot(loc, rot, power, size_deg=30, blend=0.35, color=(1, 1, 1)):
+    L = bpy.data.lights.new("spot", "SPOT")
+    L.energy = power
+    L.spot_size = math.radians(size_deg)
+    L.spot_blend = blend
+    L.color = srgb_to_lin(color)
+    o = bpy.data.objects.new("spot", L)
+    o.location = loc
+    o.rotation_euler = rot
+    bpy.context.scene.collection.objects.link(o)
+    return o
+
+
+def floor(z=0.0, color=(0.05, 0.06, 0.08), rough=0.45, size=60):
+    bpy.ops.mesh.primitive_plane_add(size=size, location=(0, 0, z))
+    f = bpy.context.active_object
+    f.data.materials.append(matte("floor", color, rough))
+    return f
+
+
+def text(body, loc, size=0.5, mat=None, rot=(math.pi / 2, 0, 0), align="CENTER", extrude=0.02):
+    cu = bpy.data.curves.new("t", "FONT")
+    cu.body = body
+    cu.size = size
+    cu.align_x = align
+    cu.align_y = "CENTER"
+    cu.extrude = extrude
+    o = bpy.data.objects.new("t", cu)
+    bpy.context.scene.collection.objects.link(o)
+    o.location = loc
+    o.rotation_euler = rot
+    if mat:
+        o.data.materials.append(mat)
+    return o
+
+
+def show(obj, frames_on, frames_off=()):
+    """keyframe hide_render (and viewport) visibility: visible from each frame in frames_on, hidden from frames_off"""
+    ev = sorted([(f, False) for f in frames_on] + [(f, True) for f in frames_off])
+    if ev and ev[0][0] > 1:
+        ev = [(1, True)] + ev
+    for f, hid in ev:
+        obj.hide_render = hid
+        obj.keyframe_insert("hide_render", frame=f)
+
+
+def constant_interp(obj):
+    ad = obj.animation_data
+    if ad and ad.action:
+        for fc in ad.action.fcurves:
+            for kp in fc.keyframe_points:
+                kp.interpolation = "CONSTANT"
