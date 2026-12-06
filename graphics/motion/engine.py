@@ -123,6 +123,21 @@ elif THEME == "ep007":
     SERIF = os.environ.get("SIPHON_SERIF", "IBM Plex Serif")
 
 
+# SIPHON_THEME=ep008 (Bitcoin never broke, "the lock"): steel-ink background, brass accent (the lock), red only for
+# thefts; backdrop: a large faint combination dial in the lower right turning a few degrees at a time, with tick
+# marks, and a slow line of key teeth along the bottom. Roboto Condensed / IBM Plex Mono / Noto Serif (apt).
+elif THEME == "ep008":
+    BG = (0x0D / 255, 0x10 / 255, 0x14 / 255)
+    AMBER = (0xD4 / 255, 0xA8 / 255, 0x4A / 255)
+    INK = (0xEE / 255, 0xEC / 255, 0xE6 / 255)
+    GREY = (0x8A / 255, 0x90 / 255, 0x98 / 255)
+    DIM = (0x1D / 255, 0x22 / 255, 0x29 / 255)
+    RED = (0xFF / 255, 0x4F / 255, 0x46 / 255)
+    HEAD = os.environ.get("SIPHON_HEAD", "Roboto Condensed")
+    MONO = os.environ.get("SIPHON_MONO", "IBM Plex Mono")
+    SERIF = os.environ.get("SIPHON_SERIF", "Noto Serif")
+
+
 # --- easing ------------------------------------------------------------------
 def clamp(x, a=0.0, b=1.0):
     return max(a, min(b, x))
@@ -542,6 +557,35 @@ def backdrop_lines(ctx, t):
     ctx.restore()
 
 
+def backdrop_dial(ctx, t):
+    """ep008 backdrop: a big faint combination dial in the lower right that turns a few clicks every 6 s."""
+    ctx.save()
+    cx, cy, r = W - 230, H + 60, 520
+    clicks = int(t / 6.0) * 7 + min(1.0, (t % 6.0) / 0.5) * 7
+    ang = math.radians(clicks * 3.6)
+    ctx.set_source_rgba(AMBER[0], AMBER[1], AMBER[2], 0.05)
+    ctx.set_line_width(2)
+    ctx.arc(cx, cy, r, 0, 2 * math.pi)
+    ctx.stroke()
+    ctx.arc(cx, cy, r - 60, 0, 2 * math.pi)
+    ctx.stroke()
+    for k in range(100):
+        a = ang + k * 2 * math.pi / 100
+        L = 34 if k % 10 == 0 else 16
+        ctx.set_source_rgba(INK[0], INK[1], INK[2], 0.07 if k % 10 == 0 else 0.04)
+        ctx.move_to(cx + (r - 8) * math.cos(a), cy + (r - 8) * math.sin(a))
+        ctx.line_to(cx + (r - 8 - L) * math.cos(a), cy + (r - 8 - L) * math.sin(a))
+        ctx.stroke()
+    # fixed index mark at the top of the dial
+    ctx.set_source_rgba(AMBER[0], AMBER[1], AMBER[2], 0.14)
+    ctx.move_to(cx - 10, cy - r - 26)
+    ctx.line_to(cx + 10, cy - r - 26)
+    ctx.line_to(cx, cy - r - 6)
+    ctx.close_path()
+    ctx.fill()
+    ctx.restore()
+
+
 # --- rendering ---------------------------------------------------------------
 _TIMELINE = None
 
@@ -566,6 +610,8 @@ def _render_frame(i):
         backdrop_curve(ctx, t)
     elif THEME == "ep007":
         backdrop_lines(ctx, t)
+    elif THEME == "ep008":
+        backdrop_dial(ctx, t)
     for start, end, fn, params in _TIMELINE:
         if start <= t < end:
             ctx.save()
