@@ -66,7 +66,7 @@ lib.area_light((-4, -6, 4), (math.radians(60), 0, math.radians(-30)), 6, 220, (0
 cam, tgt = lib.camera((0.3, -2.2, 0.8), (0, 0, 0.25), lens=45)
 lib.key(cam, "location", 1, (0.6, -2.4, 0.9))
 lib.key(cam, "location", 180, (0.2, -1.7, 0.6))
-lib.key(cam, "location", F, (2.5, -11.0, 2.0))
+lib.key(cam, "location", F, (2.5, -15.0, 3.0))
 lib.key(tgt, "location", 1, (0, 0, 0.25))
 lib.key(tgt, "location", 180, (0, 0, 0.3))
 lib.key(tgt, "location", F, (5.0, 2.5, 3.6))

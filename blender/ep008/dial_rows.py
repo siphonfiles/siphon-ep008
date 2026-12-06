@@ -20,11 +20,11 @@ rnd = random.Random(40)
 steel = lib.metal("steel", (0.6, 0.63, 0.68), 0.3)
 lib.floor(-0.6, (0.04, 0.045, 0.06), 0.4)
 
-PITCH = 0.17
+PITCH = 0.15
 
 
 def ring(x, y, mat):
-    bpy.ops.mesh.primitive_cylinder_add(radius=0.42, depth=0.13, vertices=10, location=(x, y, 0), rotation=(0, math.pi / 2, 0))
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.3, depth=0.12, vertices=10, location=(x, y, 0), rotation=(0, math.pi / 2, 0))
     o = bpy.context.active_object
     o.data.materials.append(mat)
     return o
@@ -65,12 +65,12 @@ lib.area_light((20, 6, 5), (math.radians(-50), 0, math.radians(150)), 12, 500, (
 lib.area_light((-3, -5, 3), (math.radians(60), 0, math.radians(-40)), 4, 150, (0.85, 0.9, 1.0))
 
 cam, tgt = lib.camera((3.4, -4.0, 1.4), (3.4, 0, 0), lens=40)
-lib.key(cam, "location", 1, (1.2, -3.4, 1.0))
-lib.key(cam, "location", 200, (6.0, -3.6, 1.2))
-lib.key(cam, "location", F, (-3.5, -6.5, 3.4))
+lib.key(cam, "location", 1, (1.5, -4.6, 1.4))
+lib.key(cam, "location", 200, (5.5, -5.0, 1.8))
+lib.key(cam, "location", F, (2.0, -11.0, 6.0))
 lib.key(tgt, "location", 1, (2.0, 0, 0))
 lib.key(tgt, "location", 200, (6.5, 0.4, 0))
-lib.key(tgt, "location", F, (20.0, 2.4, 0))
+lib.key(tgt, "location", F, (14.0, 2.4, 0))
 lib.smooth_all()
 # keep the endless spin linear after smoothing
 for o in sc.objects:

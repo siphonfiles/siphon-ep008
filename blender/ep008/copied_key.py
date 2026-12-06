@@ -52,20 +52,21 @@ for fr, v in ((1, 0.0), (70, 0.0), (95, 5.5), (250, 3.0), (F, 1.2)):
 lib.key(ghost, "location", 1, (0, 0, 0.0))
 lib.key(ghost, "location", 95, (0, 0, 0.02))
 lib.key(ghost, "location", 160, (0.4, 0.6, 0.45))
-lib.key(ghost, "location", F, (3.6, 5.5, 1.6))
+lib.key(ghost, "location", F, (1.8, 2.6, 1.0))
 lib.key(ghost, "rotation_euler", 95, (math.radians(90), 0, math.radians(-12)))
 lib.key(ghost, "rotation_euler", F, (math.radians(70), math.radians(25), math.radians(40)))
 lib.show(ghost, [72])
 
 lib.spot((0.3, -0.8, 4.2), (math.radians(10), 0, 0), 900, 24, 0.45, (1.0, 0.9, 0.75))
 lib.area_light((2.5, 3, 2), (math.radians(-60), 0, math.radians(140)), 3, 90, (0.6, 0.75, 1.0))
+lib.area_light((-1.5, -2.5, 2.5), (math.radians(55), 0, math.radians(-30)), 3, 160, (1.0, 0.9, 0.75))
 
 cam, tgt = lib.camera((0.4, -3.4, 2.2), (0.1, 0, 0.1), lens=50)
 lib.key(cam, "location", 1, (0.9, -3.6, 2.4))
-lib.key(cam, "location", F, (-0.2, -3.0, 1.7))
+lib.key(cam, "location", F, (0.2, -4.2, 2.2))
 lib.key(tgt, "location", 1, (0.1, 0, 0.1))
 lib.key(tgt, "location", 220, (0.4, 0.6, 0.3))
-lib.key(tgt, "location", F, (0.6, 1.4, 0.5))
+lib.key(tgt, "location", F, (0.7, 1.0, 0.4))
 cam.data.dof.use_dof = True
 cam.data.dof.focus_object = orig
 cam.data.dof.aperture_fstop = 2.0
