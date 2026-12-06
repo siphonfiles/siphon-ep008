@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# Extract every ep. 008 Thomas clip (presenter/clips/ep008/thomas_e8_*.mp4) to PNG frames at 30 fps for ep008.py.
+# Extract every ep. 008 Thomas clip (presenter/clips/thomas_e8_*.mp4) to PNG frames at 30 fps for ep008.py.
 set -e
 mkdir -p presenter/clips/frames
-for f in presenter/clips/ep008/thomas_e8_*.mp4; do
+for f in presenter/clips/thomas_e8_*.mp4; do
   [ -e "$f" ] || continue
   n=$(basename "$f" .mp4)
   mkdir -p "presenter/clips/frames/$n"
