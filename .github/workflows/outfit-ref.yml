@@ -34,10 +34,10 @@ jobs:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
           if [ "${{ inputs.step }}" = "portrait" ]; then
-            python scripts/gen_outfit_portrait.py presenter/outfits/ep005
+            python scripts/gen_outfit_portrait.py presenter/outfits/ep008
           else
-            python scripts/gen_outfit_desk.py "${{ inputs.portrait }}" "${{ inputs.outfit }}" presenter/outfits/ep005
-            cp presenter/outfits/ep005/thomas_ref_ep005_1920x1080.png presenter/reference/
+            python scripts/gen_outfit_desk.py "${{ inputs.portrait }}" "${{ inputs.outfit }}" presenter/outfits/ep008
+            cp presenter/outfits/ep008/thomas_ref_ep008_1920x1080.png presenter/reference/
           fi
       - name: Commit to main (rule 18c)
         if: always()

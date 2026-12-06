@@ -12,9 +12,9 @@ PLATE = "presenter/set_candidates/plate_20251120.png"
 PROMPT = ("Place the man from image 1 into the office from image 2. He sits in the chair behind the desk, upper body visible from the waist up, "
           "positioned slightly left of centre, facing the camera and looking straight into the lens with a calm, composed expression. "
           "Both forearms rest on the desk and his hands lie still and relaxed on the desk surface, near the case folder, fingers natural. "
-          "On the desk, objects from this case (a market crash and one trading account): a closed manila case folder "
-          "under his hands, a mechanical stopwatch with a plain dial to his left, a small brass balance scale beside it, "
-          "and an open paper ledger with ruled columns of tiny illegible handwriting. "
+          "On the desk, objects from this case (stolen keys and an unbroken lock): a closed manila case folder "
+          "under his hands, a heavy closed brass padlock lying on its side to his left, an old iron key ring with three keys beside it, "
+          "and a small brass combination dial from a safe. "
           "All surfaces are plain and unbranded, every printed character too small and blurred to read. "
           "Keep the warm brass desk lamp on the right exactly where it is. "
           f"Keep his face, hair, short stubble and his clothing exactly as in image 1: {outfit} "
@@ -26,9 +26,9 @@ g, _ = q.predict(images=[{"image": handle_file(p), "caption": None} for p in (po
                  rewrite_prompt=False, api_name="/infer")
 item = g[0]; img = item.get("image") if isinstance(item, dict) else item
 path = img["path"] if isinstance(img, dict) else img
-src = os.path.join(OUT, "thomas_ref_ep005_source_1344x768.png"); shutil.copy(path, src)
+src = os.path.join(OUT, "thomas_ref_ep008_source_1344x768.png"); shutil.copy(path, src)
 im = Image.open(src).convert("RGB").resize((1920, 1097), Image.LANCZOS).crop((0, 12, 1920, 1092))
-im.save(os.path.join(OUT, "thomas_ref_ep005_1920x1080.png"))
+im.save(os.path.join(OUT, "thomas_ref_ep008_1920x1080.png"))
 json.dump(dict(portrait=portrait, plate=PLATE, seed=11, steps=40, prompt=PROMPT, seconds=round(time.time() - t, 1)),
           open(os.path.join(OUT, "desk_log.json"), "w"), indent=2)
 print("done", round(time.time() - t, 1), "s")

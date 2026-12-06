@@ -15,10 +15,10 @@ BASE = ("Photorealistic studio portrait photograph of a man in his late thirties
 ORIGINAL = "He wears a plain dark charcoal crew-neck sweater, no pattern, no logo."
 # Proprietarul (01:01): no accessories, no labels on the clothes. Described positively (Z-Image: negations
 # activate the negated concept): bare plain fabric, nothing worn but the garment.
-OUTFITS = {  # ep. 005 (10/10 crash): navy shirt + charcoal cardigan (CLAUDE.md section 0), three variants
-    "navy_shirt_cardigan": "He wears only a plain dark navy cotton shirt with the collar open, under a plain charcoal-grey fine-knit cardigan, completely unadorned smooth fabric.",
-    "navy_shirt": "He wears only a plain dark navy cotton shirt with a soft collar, top button open, completely unadorned smooth fabric.",
-    "ink_polo_knit": "He wears only a plain ink-blue long-sleeved knitted polo shirt with a soft collar, fine smooth knit, completely unadorned fabric.",
+OUTFITS = {  # ep. 008 (Bitcoin never broke): dark olive knitwear, brass accents on the desk
+    "olive_crew_tee": "He wears only a plain dark olive-green crew-neck sweater over a plain white T-shirt whose collar shows at the neck, completely unadorned smooth knit.",
+    "olive_overshirt": "He wears only a plain dark olive-green cotton overshirt with the collar open over a plain charcoal T-shirt, completely unadorned smooth fabric.",
+    "brown_cord_jacket": "He wears only a plain dark brown corduroy jacket over a plain black crew-neck T-shirt, completely unadorned fabric.",
 }
 assert ORIGINAL in BASE.replace("{OUTFIT}", ORIGINAL)
 z = Client("Tongyi-MAI/Z-Image-Turbo", token=os.environ["HF_TOKEN"])
