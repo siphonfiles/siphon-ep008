@@ -63,14 +63,18 @@ for i in range(256):
 lib.spot((3.4, -3, 5), (math.radians(30), 0, 0), 1500, 45, 0.5, (1.0, 0.9, 0.75))
 lib.area_light((20, 6, 5), (math.radians(-50), 0, math.radians(150)), 12, 500, (0.6, 0.75, 1.0))
 lib.area_light((-3, -5, 3), (math.radians(60), 0, math.radians(-40)), 4, 150, (0.85, 0.9, 1.0))
+for k in range(5):   # a line of cold lights over the long row, so it reads all the way into the dark
+    lib.area_light((4 + k * 8, 1.6, 2.2), (math.radians(20), 0, 0), 5, 260 - k * 40, (0.6, 0.75, 1.0))
 
 cam, tgt = lib.camera((3.4, -4.0, 1.4), (3.4, 0, 0), lens=40)
 lib.key(cam, "location", 1, (1.5, -4.6, 1.4))
 lib.key(cam, "location", 200, (5.5, -5.0, 1.8))
-lib.key(cam, "location", F, (2.0, -11.0, 6.0))
+lib.key(cam, "location", 300, (-1.2, -3.2, 1.3))
+lib.key(cam, "location", F, (-2.2, -1.8, 1.0))
 lib.key(tgt, "location", 1, (2.0, 0, 0))
 lib.key(tgt, "location", 200, (6.5, 0.4, 0))
-lib.key(tgt, "location", F, (14.0, 2.4, 0))
+lib.key(tgt, "location", 300, (8.0, 1.6, 0))
+lib.key(tgt, "location", F, (22.0, 2.4, 0))
 lib.smooth_all()
 # keep the endless spin linear after smoothing
 for o in sc.objects:
