@@ -108,4 +108,5 @@ jobs:
             D=blender/stills-${GITHUB_RUN_NUMBER}-${NAME}; mkdir -p $D
             for f in art/*.png; do ffmpeg -v error -y -i $f -q:v 3 $D/$(basename $f .png).jpg; done
           fi
-          git add blender && git commit -qm "blender ${NAME} ${{ inputs.mode }} run ${GITHUB_RUN_NUMBER}" && (git push || (git pull --rebase && git push))
+          git add blender && git commit -qm "blender ${NAME} ${{ inputs.mode }} run ${GITHUB_RUN_NUMBER}"
+          for i in 1 2 3 4 5 6 7 8; do git push && break; sleep $((RANDOM%15+5)); git pull --rebase -q || { git rebase --abort; exit 1; }; done
