@@ -1,0 +1,432 @@
+[
+ {
+  "id": "t1",
+  "text": "An open vault. Empty.",
+  "thomas": false
+ },
+ {
+  "id": "t2",
+  "text": "On the table beside it, the lock. Not a scratch on it.",
+  "thomas": false
+ },
+ {
+  "id": "t3",
+  "text": "On the twenty-ninth of October, more than six billion dollars left Binance.",
+  "thomas": false
+ },
+ {
+  "id": "t4",
+  "text": "Most of it in about twenty minutes.",
+  "thomas": false
+ },
+ {
+  "id": "t5",
+  "text": "Nobody picked the lock.",
+  "thomas": false
+ },
+ {
+  "id": "t6",
+  "text": "In seventeen years, nobody ever has.",
+  "thomas": false
+ },
+ {
+  "id": "t7",
+  "text": "This is the story of every great Bitcoin theft. And where the money really got out.",
+  "thomas": false
+ },
+ {
+  "id": "i1",
+  "text": "I'm Thomas Archer, the AI narrator of Siphon Files.",
+  "thomas": true
+ },
+ {
+  "id": "i2",
+  "text": "Every claim in this video comes with a source.",
+  "thomas": true
+ },
+ {
+  "id": "i3",
+  "text": "Everything here is as of December the fifth, twenty twenty-six.",
+  "thomas": true
+ },
+ {
+  "id": "a1",
+  "text": "Just after eight in the evening, universal time. The twenty-ninth of October.",
+  "thomas": false
+ },
+ {
+  "id": "a2",
+  "text": "Transfers start leaving Binance's hot wallets. Then more. Then more.",
+  "thomas": false
+ },
+ {
+  "id": "a3",
+  "text": "In about twenty minutes, most of six point three billion dollars is gone, across around ten blockchains.",
+  "thomas": false
+ },
+ {
+  "id": "a4",
+  "text": "The last transfer goes out just before midnight.",
+  "thomas": false
+ },
+ {
+  "id": "a4b",
+  "text": "Binance paused withdrawals. On Ethereum, that did not stop everything. The attackers had set up on-chain delegations the pause could not reach.",
+  "thomas": false
+ },
+ {
+  "id": "a5",
+  "text": "Five days later, Binance published what it had found. The door had opened months before.",
+  "thomas": false
+ },
+ {
+  "id": "a6",
+  "text": "In June, an engineer went looking for a popular AI coding tool, and downloaded an installer that had been quietly modified.",
+  "thomas": false
+ },
+ {
+  "id": "a7",
+  "text": "That laptop held a token that could deploy software inside the exchange.",
+  "thomas": false
+ },
+ {
+  "id": "a8",
+  "text": "In September, a second engineer ran a coding test. It came from a job interview. The job was fake.",
+  "thomas": false
+ },
+ {
+  "id": "a9",
+  "text": "Three engineers' computers were compromised. On the night, the attackers reached the exchange's internal signing service, and sent transactions outside the normal process.",
+  "thomas": false
+ },
+ {
+  "id": "a10",
+  "text": "Binance said it had found no evidence that any wallet private key had leaked. The FBI attributed the theft to a North Korean group, known as TraderTraitor.",
+  "thomas": false
+ },
+ {
+  "id": "a10b",
+  "text": "About two point eight five billion dollars was frozen or caught on the way out. Within five days, Binance had replaced ninety-eight percent of the missing tokens.",
+  "thomas": false
+ },
+ {
+  "id": "a11",
+  "text": "So was Bitcoin itself broken that night?",
+  "thomas": true
+ },
+ {
+  "id": "a12",
+  "text": "To answer that, we have to go back fifteen years.",
+  "thomas": true
+ },
+ {
+  "id": "b1",
+  "text": "In twenty fourteen, Mount Gox, once the biggest Bitcoin exchange in the world, collapsed.",
+  "thomas": false
+ },
+ {
+  "id": "b2",
+  "text": "About six hundred and fifty thousand bitcoin were missing.",
+  "thomas": false
+ },
+ {
+  "id": "b2b",
+  "text": "It had first said eight hundred and fifty thousand. About two hundred thousand turned up later, in an old wallet.",
+  "thomas": false
+ },
+ {
+  "id": "b3",
+  "text": "Years later, investigators traced where it started. September twenty eleven. The keys to the exchange's hot wallet were stolen.",
+  "thomas": false
+ },
+ {
+  "id": "b4",
+  "text": "Not cracked. Copied. A single wallet file.",
+  "thomas": false
+ },
+ {
+  "id": "b5",
+  "text": "For years after that, the wallet was drained, a little at a time. By the middle of twenty thirteen, most of the coins were gone. And the exchange was still open.",
+  "thomas": false
+ },
+ {
+  "id": "b6",
+  "text": "In August twenty sixteen, it was Bitfinex. A hundred and nineteen thousand, seven hundred and fifty-four bitcoin.",
+  "thomas": false
+ },
+ {
+  "id": "b7",
+  "text": "Ilya Lichtenstein got into the exchange's network, and authorised more than two thousand fraudulent transactions. He pleaded guilty, and was sentenced to five years.",
+  "thomas": false
+ },
+ {
+  "id": "b7b",
+  "text": "Investigators recovered ninety-four thousand, six hundred and forty-three of those bitcoin, from a single wallet.",
+  "thomas": false
+ },
+ {
+  "id": "b8",
+  "text": "In February twenty twenty-five, Bybit lost about one and a half billion dollars, in Ether.",
+  "thomas": false
+ },
+ {
+  "id": "b9",
+  "text": "Bybit used a wallet service called Safe. On the fourth of February, a developer at Safe downloaded a software project onto a work laptop. That was the way in.",
+  "thomas": false
+ },
+ {
+  "id": "b9b",
+  "text": "Seventeen days later, code on Safe's website had been quietly changed. Bybit's signers approved a transaction that was not what it looked like. The FBI blamed the same North Korean group.",
+  "thomas": false
+ },
+ {
+  "id": "b9c",
+  "text": "One analytics firm ranked the biggest crypto thefts in history. At Binance, Bybit, WazirX and DMM, the way in was a signing system, a screen, or a person.",
+  "thomas": false
+ },
+ {
+  "id": "b9d",
+  "text": "Chainalysis counted three point four billion dollars stolen across crypto in twenty twenty-five. It attributed two point zero two billion of it to North Korea.",
+  "thomas": false
+ },
+ {
+  "id": "b10",
+  "text": "Three exchanges. Three different doors. Not one broken lock.",
+  "thomas": true
+ },
+ {
+  "id": "c1",
+  "text": "This summer, the theft looked different. It came from inside the key itself.",
+  "thomas": false
+ },
+ {
+  "id": "c2",
+  "text": "From the thirtieth of July, more than eighteen hundred bitcoin left over five thousand two hundred addresses, all created on one brand of hardware wallet. Coldcard.",
+  "thomas": false
+ },
+ {
+  "id": "c3",
+  "text": "The first wave emptied almost twelve hundred addresses in forty-one minutes. Nobody touched a single device.",
+  "thomas": false
+ },
+ {
+  "id": "c4",
+  "text": "A build error from March twenty twenty-one meant the wallet skipped its hardware random-number chip when it made a new key. It used a predictable substitute instead.",
+  "thomas": false
+ },
+ {
+  "id": "c5",
+  "text": "So the keys had only about forty bits of real randomness. Few enough to be guessed, offline, one after another.",
+  "thomas": false
+ },
+ {
+  "id": "c6",
+  "text": "The lock was fine. The key was weak from birth.",
+  "thomas": true
+ },
+ {
+  "id": "d1",
+  "text": "So has Bitcoin itself ever broken? Yes. Twice.",
+  "thomas": true
+ },
+ {
+  "id": "d2",
+  "text": "On the fifteenth of August, twenty ten, block seventy-four thousand, six hundred and thirty-eight contained a transaction that created a hundred and eighty-four billion bitcoin.",
+  "thomas": false
+ },
+ {
+  "id": "d3",
+  "text": "The code checked each output. It did not check what happened when the outputs were added together. The number overflowed.",
+  "thomas": false
+ },
+ {
+  "id": "d4",
+  "text": "Within about five hours, a fixed version of Bitcoin was out. Miners switched, and the good chain overtook the bad one. The hundred and eighty-four billion were gone.",
+  "thomas": false
+ },
+ {
+  "id": "d4b",
+  "text": "The fix was written by Satoshi Nakamoto, Bitcoin's creator, and a developer called Gavin Andresen.",
+  "thomas": false
+ },
+ {
+  "id": "d5",
+  "text": "The second time was in September twenty eighteen. A bug in Bitcoin Core could have let someone create coins from nothing.",
+  "thomas": false
+ },
+ {
+  "id": "d5b",
+  "text": "It had come in with a speed improvement, a year earlier.",
+  "thomas": false
+ },
+ {
+  "id": "d6",
+  "text": "It was reported anonymously on the seventeenth. A fix was released the next day. It was never used on the real network.",
+  "thomas": false
+ },
+ {
+  "id": "d7",
+  "text": "Both times, it was the code. Never the maths.",
+  "thomas": true
+ },
+ {
+  "id": "e1",
+  "text": "So how hard is it to guess a real Bitcoin key?",
+  "thomas": true
+ },
+ {
+  "id": "e1b",
+  "text": "A Bitcoin key is a number, picked at random. Whoever knows the number controls the coins. There is no password reset, and no bank to call.",
+  "thomas": false
+ },
+ {
+  "id": "e1c",
+  "text": "To take the coins without stealing the key, you would have to guess the number.",
+  "thomas": false
+ },
+ {
+  "id": "e2",
+  "text": "In January twenty fifteen, someone created a test. Two hundred and fifty-six addresses, each with a deliberately weakened key.",
+  "thomas": false
+ },
+ {
+  "id": "e3",
+  "text": "Puzzle number one had a one-bit key. Puzzle number two, a two-bit key. And so on, all the way up. More than nine hundred bitcoin still sit in them.",
+  "thomas": false
+ },
+ {
+  "id": "e4",
+  "text": "Every extra bit doubles the work.",
+  "thomas": true
+ },
+ {
+  "id": "e5",
+  "text": "In September twenty twenty-four, someone solved puzzle sixty-six. Six point six bitcoin.",
+  "thomas": false
+ },
+ {
+  "id": "e6",
+  "text": "But to claim it, they had to broadcast a transaction. That exposed the public key. Someone else used it to crack the key faster, and took the prize with a higher fee.",
+  "thomas": false
+ },
+ {
+  "id": "e6b",
+  "text": "Puzzles sixty-seven to seventy were solved next. This time, the winners sent their transactions privately to miners, away from the public queue.",
+  "thomas": false
+ },
+ {
+  "id": "e7",
+  "text": "On the twenty-eighth of July this year, a user called RetiredCoder moved the coins from puzzle one hundred and thirty-five.",
+  "thomas": false
+ },
+ {
+  "id": "e8",
+  "text": "Nineteen minutes later, he posted: it took about five months, on two hundred GPUs. Then: I quit, officially.",
+  "thomas": false
+ },
+ {
+  "id": "e9",
+  "text": "And even that was only possible because the public key was already visible.",
+  "thomas": false
+ },
+ {
+  "id": "e10",
+  "text": "Puzzle seventy-one shows only its address. At the speed of the people searching for it, that is about four hundred and twenty-two years.",
+  "thomas": false
+ },
+ {
+  "id": "e11",
+  "text": "A real Bitcoin key has two hundred and fifty-six bits.",
+  "thomas": true
+ },
+ {
+  "id": "e12",
+  "text": "Two to the power of two hundred and fifty-six is a number seventy-eight digits long. Coldcard's keys had about forty bits.",
+  "thomas": false
+ },
+ {
+  "id": "f1",
+  "text": "So is there anything that could break the maths itself?",
+  "thomas": true
+ },
+ {
+  "id": "f2",
+  "text": "The one serious candidate is a quantum computer.",
+  "thomas": false
+ },
+ {
+  "id": "f3",
+  "text": "In April this year, a researcher broke a fifteen-bit key on a public quantum computer, and won a prize of one bitcoin. Bitcoin's keys are two hundred and fifty-six bits.",
+  "thomas": false
+ },
+ {
+  "id": "f3b",
+  "text": "That key space was five hundred and twelve times larger than the record from the September before. Bitcoin's is larger by a number with sixty-eight digits.",
+  "thomas": false
+ },
+ {
+  "id": "f4",
+  "text": "But the estimates are moving. One team says its estimate of the resources needed for the attack has fallen by eighty-six percent.",
+  "thomas": false
+ },
+ {
+  "id": "f5",
+  "text": "And about six point nine million bitcoin sit in wallets whose public key is already visible. Those would be the first at risk.",
+  "thomas": false
+ },
+ {
+  "id": "f6",
+  "text": "On the second of December, America's cyber agencies warned that AI labs had found something new in cryptography. Some Bitcoin developers are working on new signatures, and plan first drafts by the end of January.",
+  "thomas": false
+ },
+ {
+  "id": "f7",
+  "text": "That's not a break. But it's no longer zero.",
+  "thomas": true
+ },
+ {
+  "id": "f8",
+  "text": "As of the date this video was made, no Bitcoin key in use has been broken by a quantum computer.",
+  "thomas": false
+ },
+ {
+  "id": "g1",
+  "text": "Mount Gox. A copied file. Bitfinex. A network break-in. Bybit. A laptop. Binance. A modified installer, and a fake job.",
+  "thomas": false
+ },
+ {
+  "id": "g2",
+  "text": "Fifteen years apart, the same kind of door.",
+  "thomas": false
+ },
+ {
+  "id": "g3",
+  "text": "Coldcard. A key that was weak from the day it was made.",
+  "thomas": false
+ },
+ {
+  "id": "g4",
+  "text": "And twice, a bug in the code. Both fixed within days.",
+  "thomas": false
+ },
+ {
+  "id": "g5",
+  "text": "Billions stolen. And the lock is still on the table.",
+  "thomas": false
+ },
+ {
+  "id": "g6",
+  "text": "Nobody picked it. They took the keys.",
+  "thomas": false
+ },
+ {
+  "id": "g7",
+  "text": "None of this is financial advice. It's where the money actually went.",
+  "thomas": false
+ },
+ {
+  "id": "g8",
+  "text": "I'm Thomas Archer. This is Siphon Files.",
+  "thomas": true
+ }
+]

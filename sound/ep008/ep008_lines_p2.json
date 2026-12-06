@@ -1,0 +1,147 @@
+[
+ {
+  "id": "b4",
+  "text": "Not cracked. Copied. A single wallet file.",
+  "thomas": false
+ },
+ {
+  "id": "b5",
+  "text": "For years after that, the wallet was drained, a little at a time. By the middle of twenty thirteen, most of the coins were gone. And the exchange was still open.",
+  "thomas": false
+ },
+ {
+  "id": "b6",
+  "text": "In August twenty sixteen, it was Bitfinex. A hundred and nineteen thousand, seven hundred and fifty-four bitcoin.",
+  "thomas": false
+ },
+ {
+  "id": "b7",
+  "text": "Ilya Lichtenstein got into the exchange's network, and authorised more than two thousand fraudulent transactions. He pleaded guilty, and was sentenced to five years.",
+  "thomas": false
+ },
+ {
+  "id": "b7b",
+  "text": "Investigators recovered ninety-four thousand, six hundred and forty-three of those bitcoin, from a single wallet.",
+  "thomas": false
+ },
+ {
+  "id": "b8",
+  "text": "In February twenty twenty-five, Bybit lost about one and a half billion dollars, in Ether.",
+  "thomas": false
+ },
+ {
+  "id": "b9",
+  "text": "Bybit used a wallet service called Safe. On the fourth of February, a developer at Safe downloaded a software project onto a work laptop. That was the way in.",
+  "thomas": false
+ },
+ {
+  "id": "b9b",
+  "text": "Seventeen days later, code on Safe's website had been quietly changed. Bybit's signers approved a transaction that was not what it looked like. The FBI blamed the same North Korean group.",
+  "thomas": false
+ },
+ {
+  "id": "b9c",
+  "text": "One analytics firm ranked the biggest crypto thefts in history. At Binance, Bybit, WazirX and DMM, the way in was a signing system, a screen, or a person.",
+  "thomas": false
+ },
+ {
+  "id": "b9d",
+  "text": "Chainalysis counted three point four billion dollars stolen across crypto in twenty twenty-five. It attributed two point zero two billion of it to North Korea.",
+  "thomas": false
+ },
+ {
+  "id": "b10",
+  "text": "Three exchanges. Three different doors. Not one broken lock.",
+  "thomas": true
+ },
+ {
+  "id": "c1",
+  "text": "This summer, the theft looked different. It came from inside the key itself.",
+  "thomas": false
+ },
+ {
+  "id": "c2",
+  "text": "From the thirtieth of July, more than eighteen hundred bitcoin left over five thousand two hundred addresses, all created on one brand of hardware wallet. Coldcard.",
+  "thomas": false
+ },
+ {
+  "id": "c3",
+  "text": "The first wave emptied almost twelve hundred addresses in forty-one minutes. Nobody touched a single device.",
+  "thomas": false
+ },
+ {
+  "id": "c4",
+  "text": "A build error from March twenty twenty-one meant the wallet skipped its hardware random-number chip when it made a new key. It used a predictable substitute instead.",
+  "thomas": false
+ },
+ {
+  "id": "c5",
+  "text": "So the keys had only about forty bits of real randomness. Few enough to be guessed, offline, one after another.",
+  "thomas": false
+ },
+ {
+  "id": "c6",
+  "text": "The lock was fine. The key was weak from birth.",
+  "thomas": true
+ },
+ {
+  "id": "d1",
+  "text": "So has Bitcoin itself ever broken? Yes. Twice.",
+  "thomas": true
+ },
+ {
+  "id": "d2",
+  "text": "On the fifteenth of August, twenty ten, block seventy-four thousand, six hundred and thirty-eight contained a transaction that created a hundred and eighty-four billion bitcoin.",
+  "thomas": false
+ },
+ {
+  "id": "d3",
+  "text": "The code checked each output. It did not check what happened when the outputs were added together. The number overflowed.",
+  "thomas": false
+ },
+ {
+  "id": "d4",
+  "text": "Within about five hours, a fixed version of Bitcoin was out. Miners switched, and the good chain overtook the bad one. The hundred and eighty-four billion were gone.",
+  "thomas": false
+ },
+ {
+  "id": "d4b",
+  "text": "The fix was written by Satoshi Nakamoto, Bitcoin's creator, and a developer called Gavin Andresen.",
+  "thomas": false
+ },
+ {
+  "id": "d5",
+  "text": "The second time was in September twenty eighteen. A bug in Bitcoin Core could have let someone create coins from nothing.",
+  "thomas": false
+ },
+ {
+  "id": "d5b",
+  "text": "It had come in with a speed improvement, a year earlier.",
+  "thomas": false
+ },
+ {
+  "id": "d6",
+  "text": "It was reported anonymously on the seventeenth. A fix was released the next day. It was never used on the real network.",
+  "thomas": false
+ },
+ {
+  "id": "d7",
+  "text": "Both times, it was the code. Never the maths.",
+  "thomas": true
+ },
+ {
+  "id": "e1",
+  "text": "So how hard is it to guess a real Bitcoin key?",
+  "thomas": true
+ },
+ {
+  "id": "e1b",
+  "text": "A Bitcoin key is a number, picked at random. Whoever knows the number controls the coins. There is no password reset, and no bank to call.",
+  "thomas": false
+ },
+ {
+  "id": "e1c",
+  "text": "To take the coins without stealing the key, you would have to guess the number.",
+  "thomas": false
+ }
+]

@@ -1,0 +1,147 @@
+[
+ {
+  "id": "e2",
+  "text": "In January twenty fifteen, someone created a test. Two hundred and fifty-six addresses, each with a deliberately weakened key.",
+  "thomas": false
+ },
+ {
+  "id": "e3",
+  "text": "Puzzle number one had a one-bit key. Puzzle number two, a two-bit key. And so on, all the way up. More than nine hundred bitcoin still sit in them.",
+  "thomas": false
+ },
+ {
+  "id": "e4",
+  "text": "Every extra bit doubles the work.",
+  "thomas": true
+ },
+ {
+  "id": "e5",
+  "text": "In September twenty twenty-four, someone solved puzzle sixty-six. Six point six bitcoin.",
+  "thomas": false
+ },
+ {
+  "id": "e6",
+  "text": "But to claim it, they had to broadcast a transaction. That exposed the public key. Someone else used it to crack the key faster, and took the prize with a higher fee.",
+  "thomas": false
+ },
+ {
+  "id": "e6b",
+  "text": "Puzzles sixty-seven to seventy were solved next. This time, the winners sent their transactions privately to miners, away from the public queue.",
+  "thomas": false
+ },
+ {
+  "id": "e7",
+  "text": "On the twenty-eighth of July this year, a user called RetiredCoder moved the coins from puzzle one hundred and thirty-five.",
+  "thomas": false
+ },
+ {
+  "id": "e8",
+  "text": "Nineteen minutes later, he posted: it took about five months, on two hundred GPUs. Then: I quit, officially.",
+  "thomas": false
+ },
+ {
+  "id": "e9",
+  "text": "And even that was only possible because the public key was already visible.",
+  "thomas": false
+ },
+ {
+  "id": "e10",
+  "text": "Puzzle seventy-one shows only its address. At the speed of the people searching for it, that is about four hundred and twenty-two years.",
+  "thomas": false
+ },
+ {
+  "id": "e11",
+  "text": "A real Bitcoin key has two hundred and fifty-six bits.",
+  "thomas": true
+ },
+ {
+  "id": "e12",
+  "text": "Two to the power of two hundred and fifty-six is a number seventy-eight digits long. Coldcard's keys had about forty bits.",
+  "thomas": false
+ },
+ {
+  "id": "f1",
+  "text": "So is there anything that could break the maths itself?",
+  "thomas": true
+ },
+ {
+  "id": "f2",
+  "text": "The one serious candidate is a quantum computer.",
+  "thomas": false
+ },
+ {
+  "id": "f3",
+  "text": "In April this year, a researcher broke a fifteen-bit key on a public quantum computer, and won a prize of one bitcoin. Bitcoin's keys are two hundred and fifty-six bits.",
+  "thomas": false
+ },
+ {
+  "id": "f3b",
+  "text": "That key space was five hundred and twelve times larger than the record from the September before. Bitcoin's is larger by a number with sixty-eight digits.",
+  "thomas": false
+ },
+ {
+  "id": "f4",
+  "text": "But the estimates are moving. One team says its estimate of the resources needed for the attack has fallen by eighty-six percent.",
+  "thomas": false
+ },
+ {
+  "id": "f5",
+  "text": "And about six point nine million bitcoin sit in wallets whose public key is already visible. Those would be the first at risk.",
+  "thomas": false
+ },
+ {
+  "id": "f6",
+  "text": "On the second of December, America's cyber agencies warned that AI labs had found something new in cryptography. Some Bitcoin developers are working on new signatures, and plan first drafts by the end of January.",
+  "thomas": false
+ },
+ {
+  "id": "f7",
+  "text": "That's not a break. But it's no longer zero.",
+  "thomas": true
+ },
+ {
+  "id": "f8",
+  "text": "As of the date this video was made, no Bitcoin key in use has been broken by a quantum computer.",
+  "thomas": false
+ },
+ {
+  "id": "g1",
+  "text": "Mount Gox. A copied file. Bitfinex. A network break-in. Bybit. A laptop. Binance. A modified installer, and a fake job.",
+  "thomas": false
+ },
+ {
+  "id": "g2",
+  "text": "Fifteen years apart, the same kind of door.",
+  "thomas": false
+ },
+ {
+  "id": "g3",
+  "text": "Coldcard. A key that was weak from the day it was made.",
+  "thomas": false
+ },
+ {
+  "id": "g4",
+  "text": "And twice, a bug in the code. Both fixed within days.",
+  "thomas": false
+ },
+ {
+  "id": "g5",
+  "text": "Billions stolen. And the lock is still on the table.",
+  "thomas": false
+ },
+ {
+  "id": "g6",
+  "text": "Nobody picked it. They took the keys.",
+  "thomas": false
+ },
+ {
+  "id": "g7",
+  "text": "None of this is financial advice. It's where the money actually went.",
+  "thomas": false
+ },
+ {
+  "id": "g8",
+  "text": "I'm Thomas Archer. This is Siphon Files.",
+  "thomas": true
+ }
+]

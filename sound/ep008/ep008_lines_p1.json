@@ -1,0 +1,142 @@
+[
+ {
+  "id": "t1",
+  "text": "An open vault. Empty.",
+  "thomas": false
+ },
+ {
+  "id": "t2",
+  "text": "On the table beside it, the lock. Not a scratch on it.",
+  "thomas": false
+ },
+ {
+  "id": "t3",
+  "text": "On the twenty-ninth of October, more than six billion dollars left Binance.",
+  "thomas": false
+ },
+ {
+  "id": "t4",
+  "text": "Most of it in about twenty minutes.",
+  "thomas": false
+ },
+ {
+  "id": "t5",
+  "text": "Nobody picked the lock.",
+  "thomas": false
+ },
+ {
+  "id": "t6",
+  "text": "In seventeen years, nobody ever has.",
+  "thomas": false
+ },
+ {
+  "id": "t7",
+  "text": "This is the story of every great Bitcoin theft. And where the money really got out.",
+  "thomas": false
+ },
+ {
+  "id": "i1",
+  "text": "I'm Thomas Archer, the AI narrator of Siphon Files.",
+  "thomas": true
+ },
+ {
+  "id": "i2",
+  "text": "Every claim in this video comes with a source.",
+  "thomas": true
+ },
+ {
+  "id": "i3",
+  "text": "Everything here is as of December the fifth, twenty twenty-six.",
+  "thomas": true
+ },
+ {
+  "id": "a1",
+  "text": "Just after eight in the evening, universal time. The twenty-ninth of October.",
+  "thomas": false
+ },
+ {
+  "id": "a2",
+  "text": "Transfers start leaving Binance's hot wallets. Then more. Then more.",
+  "thomas": false
+ },
+ {
+  "id": "a3",
+  "text": "In about twenty minutes, most of six point three billion dollars is gone, across around ten blockchains.",
+  "thomas": false
+ },
+ {
+  "id": "a4",
+  "text": "The last transfer goes out just before midnight.",
+  "thomas": false
+ },
+ {
+  "id": "a4b",
+  "text": "Binance paused withdrawals. On Ethereum, that did not stop everything. The attackers had set up on-chain delegations the pause could not reach.",
+  "thomas": false
+ },
+ {
+  "id": "a5",
+  "text": "Five days later, Binance published what it had found. The door had opened months before.",
+  "thomas": false
+ },
+ {
+  "id": "a6",
+  "text": "In June, an engineer went looking for a popular AI coding tool, and downloaded an installer that had been quietly modified.",
+  "thomas": false
+ },
+ {
+  "id": "a7",
+  "text": "That laptop held a token that could deploy software inside the exchange.",
+  "thomas": false
+ },
+ {
+  "id": "a8",
+  "text": "In September, a second engineer ran a coding test. It came from a job interview. The job was fake.",
+  "thomas": false
+ },
+ {
+  "id": "a9",
+  "text": "Three engineers' computers were compromised. On the night, the attackers reached the exchange's internal signing service, and sent transactions outside the normal process.",
+  "thomas": false
+ },
+ {
+  "id": "a10",
+  "text": "Binance said it had found no evidence that any wallet private key had leaked. The FBI attributed the theft to a North Korean group, known as TraderTraitor.",
+  "thomas": false
+ },
+ {
+  "id": "a10b",
+  "text": "About two point eight five billion dollars was frozen or caught on the way out. Within five days, Binance had replaced ninety-eight percent of the missing tokens.",
+  "thomas": false
+ },
+ {
+  "id": "a11",
+  "text": "So was Bitcoin itself broken that night?",
+  "thomas": true
+ },
+ {
+  "id": "a12",
+  "text": "To answer that, we have to go back fifteen years.",
+  "thomas": true
+ },
+ {
+  "id": "b1",
+  "text": "In twenty fourteen, Mount Gox, once the biggest Bitcoin exchange in the world, collapsed.",
+  "thomas": false
+ },
+ {
+  "id": "b2",
+  "text": "About six hundred and fifty thousand bitcoin were missing.",
+  "thomas": false
+ },
+ {
+  "id": "b2b",
+  "text": "It had first said eight hundred and fifty thousand. About two hundred thousand turned up later, in an old wallet.",
+  "thomas": false
+ },
+ {
+  "id": "b3",
+  "text": "Years later, investigators traced where it started. September twenty eleven. The keys to the exchange's hot wallet were stolen.",
+  "thomas": false
+ }
+]
