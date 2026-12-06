@@ -1,0 +1,124 @@
+{
+ "clips": [
+  {
+   "name": "thomas_e8_i1_720p",
+   "first": "i1",
+   "last": "i1",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e8_i2_720p",
+   "first": "i2",
+   "last": "i2",
+   "lead": 0.3,
+   "camera": "C",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e8_i3_720p",
+   "first": "i3",
+   "last": "i3",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e8_a11_720p",
+   "first": "a11",
+   "last": "a11",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e8_a12_720p",
+   "first": "a12",
+   "last": "a12",
+   "lead": 0.3,
+   "camera": "C",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e8_b10_720p",
+   "first": "b10",
+   "last": "b10",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e8_c6_720p",
+   "first": "c6",
+   "last": "c6",
+   "lead": 0.3,
+   "camera": "C",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e8_d1_720p",
+   "first": "d1",
+   "last": "d1",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e8_d7_720p",
+   "first": "d7",
+   "last": "d7",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e8_e1_720p",
+   "first": "e1",
+   "last": "e1",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e8_e4_720p",
+   "first": "e4",
+   "last": "e4",
+   "lead": 0.3,
+   "camera": "C",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e8_e11_720p",
+   "first": "e11",
+   "last": "e11",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e8_f1_720p",
+   "first": "f1",
+   "last": "f1",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e8_f7_720p",
+   "first": "f7",
+   "last": "f7",
+   "lead": 0.3,
+   "camera": "C",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e8_g8_720p",
+   "first": "g8",
+   "last": "g8",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  }
+ ]
+}
