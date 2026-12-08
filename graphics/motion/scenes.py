@@ -1263,12 +1263,13 @@ def illus(ctx, t, d, name, move="in", kicker=None, line=None, statement=None, so
         if kicker:
             text(ctx, kicker, 142, y - 78, AMBER, a * p, face=MONO, size=32, bold=False, tracking=7)
     if statement:
-        g = cairo.LinearGradient(0, H * 0.35, 0, H)
-        g.add_color_stop_rgba(0, 0, 0, 0, 0)
-        g.add_color_stop_rgba(0.6, 0.03, 0.02, 0.06, 0.62 * a)
-        g.add_color_stop_rgba(1, 0.03, 0.02, 0.06, 0.92 * a)
-        ctx.set_source(g)
-        ctx.paint()
+        if not (kicker or line):          # the kicker's own gradient is already there; a second one buried the kicker
+            g = cairo.LinearGradient(0, H * 0.35, 0, H)
+            g.add_color_stop_rgba(0, 0, 0, 0, 0)
+            g.add_color_stop_rgba(0.6, 0.03, 0.02, 0.06, 0.62 * a)
+            g.add_color_stop_rgba(1, 0.03, 0.02, 0.06, 0.92 * a)
+            ctx.set_source(g)
+            ctx.paint()
         p = ease_out(prog(t, 0.4, 0.9))
         lines = wrap(ctx, statement, W - 400, SERIF, 68, True)
         for i, ln in enumerate(lines):
