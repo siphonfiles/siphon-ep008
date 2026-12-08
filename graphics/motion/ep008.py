@@ -26,12 +26,12 @@ CLIP_PLAN = os.path.join(ROOT, "presenter", "clips", "inputs", "ep008_clip_plan.
 CLOSE = (1.3, 960.0, 440.0)
 FIT720 = dict(scale=1920 / 1312, ox=0.0, oy=25.0)
 
-OUTSIDE = {"b1_tokyo_rain", "c2_snow_cabin_device"}
+OUTSIDE = {"b1_tokyo_rain"}
 LIGHTS = {}          # filled from illustrations/ep008/lights.json once the images exist (every light flickers)
 _LJ = os.path.join(ROOT, "illustrations", "ep008", "lights.json")
 if os.path.exists(_LJ):
     LIGHTS = {k: tuple(v) for k, v in json.load(open(_LJ)).items()}
-REJECTED = set()
+REJECTED = {"d4_night_workbench"}   # a face in profile (people only from behind)
 
 
 def _have(name):
@@ -50,8 +50,6 @@ def il_params(name, move="in", **p):
                           depth=0.3 if mode == "flicker" else 0.45, seed=sum(map(ord, name)) % 97)
     if name == "b1_tokyo_rain":
         q["fog"] = dict(floor=0.5, speed=25, haze=0.15, density=0.35)
-    if name == "c2_snow_cabin_device":
-        q["snow"] = True
     q.update(p)
     return q
 

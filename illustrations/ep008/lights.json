@@ -1,0 +1,74 @@
+{
+ "a6_laptop_installer": [
+  823,
+  675,
+  300,
+  "slow"
+ ],
+ "a8_fake_interview": [
+  1480,
+  276,
+  260,
+  "flicker"
+ ],
+ "a9_signing_room": [
+  967,
+  353,
+  220,
+  "slow"
+ ],
+ "b1_tokyo_rain": [
+  715,
+  568,
+  420,
+  "slow"
+ ],
+ "c2_snow_cabin_device": [
+  982,
+  768,
+  260,
+  "slow"
+ ],
+ "d2_old_crt_2010": [
+  768,
+  507,
+  420,
+  "slow"
+ ],
+ "e2_treasure_boxes": [
+  976,
+  583,
+  240,
+  "slow"
+ ],
+ "e7_gpu_rack": [
+  1127,
+  92,
+  420,
+  "slow"
+ ],
+ "f6_drafting_table": [
+  896,
+  107,
+  300,
+  "flicker"
+ ],
+ "a1_exchange_floor_night": [
+  1320,
+  440,
+  240,
+  "flicker"
+ ],
+ "b3_usb_drive": [
+  1060,
+  60,
+  320,
+  "slow"
+ ],
+ "e8_empty_chair": [
+  540,
+  200,
+  240,
+  "flicker"
+ ]
+}
