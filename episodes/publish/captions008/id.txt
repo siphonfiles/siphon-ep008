@@ -1,0 +1,141 @@
+Brankas terbuka. Kosong.
+Di meja sebelahnya, gemboknya. Tanpa goresan.
+Pada 29 Oktober, lebih dari 6 miliar dolar keluar dari Binance.
+Sebagian besar dalam sekitar 20 menit.
+Tak ada yang membobol gemboknya.
+Dalam 17 tahun, tak ada yang pernah berhasil.
+Ini kisah setiap pencurian Bitcoin besar.
+Dan dari mana uang itu sebenarnya keluar.
+Saya Thomas Archer, narator AI Siphon Files.
+Setiap klaim dalam video ini punya sumber.
+Semua di sini berlaku per 5 Desember 2026.
+Tepat setelah pukul 20:00 waktu universal. 29 Oktober.
+Transfer mulai keluar dari hot wallet Binance. Lalu lagi. Dan lagi.
+Dalam sekitar 20 menit, sebagian besar dari 6,3 miliar dolar lenyap, di sekitar 10 blockchain.
+Transfer terakhir keluar menjelang tengah malam.
+Binance menangguhkan penarikan. Di Ethereum, itu tidak menghentikan semuanya.
+Penyerang telah menyiapkan delegasi on-chain yang tak terjangkau penangguhan.
+Lima hari kemudian, Binance memublikasikan temuannya.
+Pintunya sudah terbuka berbulan-bulan sebelumnya.
+Pada Juni, seorang insinyur mencari alat koding AI yang populer
+dan mengunduh installer yang diam-diam dimodifikasi.
+Laptop itu menyimpan token yang bisa men-deploy perangkat lunak di dalam bursa.
+Pada September, insinyur kedua menjalankan tes koding. Itu dari wawancara kerja.
+Pekerjaannya palsu.
+Komputer tiga insinyur berhasil dibobol.
+Malam itu, penyerang mencapai layanan penandatanganan internal
+bursa dan mengirim transaksi di luar proses normal.
+Binance mengatakan tidak menemukan bukti kunci privat dompet bocor.
+FBI mengaitkan pencurian itu dengan kelompok Korea Utara bernama TraderTraitor.
+Sekitar 2,85 miliar dolar dibekukan atau dihentikan di tengah jalan.
+Dalam lima hari, Binance telah mengganti 98% token yang hilang.
+Jadi, apakah Bitcoin sendiri dibobol malam itu?
+Untuk menjawabnya, kita harus mundur 15 tahun.
+Pada 2014, Mt. Gox, dulu bursa Bitcoin terbesar di dunia, runtuh.
+Sekitar 650.000 bitcoin hilang.
+Awalnya disebut 850.000. Sekitar 200.000 muncul kemudian di dompet lama.
+Bertahun-tahun kemudian, penyelidik menemukan awal mulanya. September 2011.
+Kunci hot wallet bursa itu telah dicuri.
+Bukan dibobol. Disalin. Satu file dompet.
+Selama bertahun-tahun, dompet itu dikuras sedikit demi sedikit.
+Pada pertengahan 2013, sebagian besar koin sudah hilang.
+Dan bursanya masih buka.
+Pada Agustus 2016, giliran Bitfinex. 119.754 bitcoin.
+Ilya Lichtenstein menyusup ke jaringan bursa
+dan menyetujui lebih dari 2.000 transaksi palsu.
+Ia mengaku bersalah dan dihukum lima tahun.
+Penyelidik memulihkan 94.643 dari bitcoin itu, dari satu dompet.
+Pada Februari 2025, Bybit kehilangan sekitar 1,5 miliar dolar dalam Ether.
+Bybit menggunakan layanan dompet bernama Safe.
+Pada 4 Februari, seorang pengembang Safe mengunduh proyek perangkat lunak ke laptop kerjanya.
+Itulah jalan masuknya.
+17 hari kemudian, kode di situs Safe diam-diam diubah.
+Penandatangan Bybit menyetujui transaksi yang tidak seperti kelihatannya.
+FBI menuduh kelompok Korea Utara yang sama.
+Sebuah perusahaan analitik memeringkat pencurian kripto terbesar dalam sejarah.
+Di Binance, Bybit, WazirX, dan DMM,
+jalan masuknya adalah sistem tanda tangan, layar, atau manusia.
+Chainalysis mencatat 3,4 miliar dolar kripto dicuri pada 2025.
+2,02 miliar di antaranya dikaitkan dengan Korea Utara.
+Tiga bursa. Tiga pintu berbeda. Tak satu gembok pun rusak.
+Musim panas ini, pencuriannya berbeda.
+Datang dari dalam kunci itu sendiri.
+Sejak 30 Juli, lebih dari 1.800 bitcoin keluar dari lebih dari 5.200 alamat,
+semuanya dibuat di satu merek dompet hardware. Coldcard.
+Gelombang pertama menguras hampir 1.200 alamat dalam 41 menit.
+Tak ada yang menyentuh satu perangkat pun.
+Kesalahan build pada Maret 2021 membuat dompet melewatkan chip
+angka acak hardware saat membuat kunci baru.
+Sebagai gantinya, ia memakai pengganti yang bisa ditebak.
+Jadi kuncinya hanya punya sekitar 40 bit keacakan sejati.
+Cukup sedikit untuk ditebak offline, satu per satu.
+Gemboknya baik-baik saja. Kuncinya lemah sejak lahir.
+Jadi, pernahkah Bitcoin sendiri rusak? Ya. Dua kali.
+Pada 15 Agustus 2010, blok 74.638 berisi sebuah transaksi
+yang menciptakan 184 miliar bitcoin.
+Kodenya memeriksa setiap output.
+Tapi tidak memeriksa apa yang terjadi saat output dijumlahkan.
+Angkanya meluap.
+Dalam sekitar 5 jam, versi Bitcoin yang diperbaiki keluar.
+Para penambang beralih, dan rantai yang benar menyusul yang salah. 184 miliar itu lenyap.
+Perbaikannya ditulis oleh Satoshi Nakamoto,
+pencipta Bitcoin, dan pengembang bernama Gavin Andresen.
+Yang kedua terjadi pada September 2018.
+Bug di Bitcoin Core bisa memungkinkan koin dibuat dari ketiadaan.
+Bug itu datang bersama peningkatan kecepatan setahun sebelumnya.
+Dilaporkan secara anonim pada tanggal 17.
+Perbaikannya keluar keesokan harinya.
+Tidak pernah dipakai di jaringan sungguhan.
+Kedua kalinya, masalahnya kode. Tak pernah matematikanya.
+Jadi, seberapa sulit menebak kunci Bitcoin sungguhan?
+Kunci Bitcoin adalah angka yang dipilih acak.
+Siapa pun yang tahu angkanya mengendalikan koinnya.
+Tak ada reset kata sandi, tak ada bank untuk dihubungi.
+Untuk mengambil koin tanpa mencuri kunci, Anda harus menebak angkanya.
+Pada Januari 2015, seseorang membuat tes. 256 alamat,
+masing-masing dengan kunci yang sengaja dilemahkan.
+Teka-teki #1 punya kunci 1 bit. Teka-teki #2, 2 bit. Dan seterusnya, sampai puncak.
+Lebih dari 900 bitcoin masih tersimpan di sana.
+Setiap bit tambahan menggandakan pekerjaan.
+Pada September 2024, seseorang memecahkan teka-teki 66. 6,6 bitcoin.
+Tapi untuk mengklaimnya, ia harus menyiarkan transaksi. Itu membuka kunci publik.
+Orang lain memakainya untuk membobol kunci lebih cepat dan mengambil hadiah dengan biaya lebih tinggi.
+Teka-teki 67 sampai 70 kemudian terpecahkan.
+Kali ini, para pemenang mengirim transaksi secara privat
+ke penambang, jauh dari antrean publik.
+Pada 28 Juli tahun ini, pengguna bernama RetiredCoder memindahkan koin teka-teki 135.
+19 menit kemudian ia menulis: "Butuh sekitar lima bulan, dengan 200 GPU."
+Lalu: "Saya resmi berhenti."
+Itu pun hanya mungkin karena kunci publiknya sudah terlihat.
+Teka-teki 71 hanya menunjukkan alamatnya.
+Dengan kecepatan para pencarinya, itu sekitar 422 tahun.
+Kunci Bitcoin sungguhan berukuran 256 bit.
+2 pangkat 256 adalah angka 78 digit.
+Kunci Coldcard sekitar 40 bit.
+Jadi, adakah yang bisa membobol matematikanya sendiri?
+Satu-satunya kandidat serius adalah komputer kuantum.
+April tahun ini, seorang peneliti membobol kunci 15 bit di komputer
+kuantum publik dan memenangkan hadiah satu bitcoin. Kunci Bitcoin berukuran 256 bit.
+Ruang kunci itu 512 kali lebih besar dari rekor September sebelumnya.
+Ruang kunci Bitcoin lebih besar dengan angka 68 digit.
+Tapi perkiraannya terus bergeser.
+Satu tim mengatakan perkiraan sumber daya untuk serangan turun 86%.
+Dan sekitar 6,9 juta bitcoin berada di dompet yang kunci publiknya sudah terlihat.
+Merekalah yang pertama berisiko.
+Pada 2 Desember, badan siber AS memperingatkan bahwa laboratorium AI
+telah menemukan sesuatu yang baru dalam kriptografi.
+Pengembang Bitcoin sedang mengerjakan tanda tangan baru
+dan merencanakan draf pertama pada akhir Januari.
+Ini bukan terobosan. Tapi juga bukan nol lagi.
+Per tanggal video ini dibuat,
+belum ada kunci Bitcoin yang dipakai yang dibobol komputer kuantum.
+Mt. Gox. File yang disalin. Bitfinex. Penyusupan jaringan. Bybit. Laptop. Binance.
+Installer yang dimodifikasi, dan pekerjaan palsu.
+Berjarak 15 tahun, jenis pintu yang sama.
+Coldcard. Kunci yang lemah sejak hari dibuat.
+Dan dua kali, bug dalam kode. Keduanya diperbaiki dalam hitungan hari.
+Miliaran dicuri. Dan gemboknya masih di atas meja.
+Tak ada yang membobolnya. Mereka mengambil kuncinya.
+Semua ini bukan nasihat keuangan.
+Inilah ke mana uang itu sebenarnya pergi.
+Saya Thomas Archer. Ini Siphon Files.

@@ -1,0 +1,141 @@
+Otwarty skarbiec. Pusty.
+Na stole obok kłódka. Ani jednej rysy.
+29 października z Binance wypłynęło ponad 6 miliardów dolarów.
+Większość w około 20 minut.
+Nikt nie otworzył kłódki.
+Przez 17 lat nikomu się to nie udało.
+To historia każdej dużej kradzieży Bitcoina.
+I tego, którędy pieniądze naprawdę wyszły.
+Jestem Thomas Archer, narrator AI kanału Siphon Files.
+Każde twierdzenie w tym filmie ma źródło.
+Wszystko tutaj jest aktualne na 5 grudnia 2026.
+Tuż po 20:00 czasu uniwersalnego. 29 października.
+Przelewy zaczynają opuszczać hot wallety Binance. Potem kolejne. I kolejne.
+W około 20 minut zniknęła większość z 6,3 miliarda dolarów, na około 10 blockchainach.
+Ostatni przelew wychodzi tuż przed północą.
+Binance wstrzymało wypłaty. Na Ethereum to nie zatrzymało wszystkiego.
+Atakujący przygotowali delegacje on-chain, do których wstrzymanie nie sięgało.
+Pięć dni później Binance opublikowało, co znalazło.
+Drzwi otworzyły się wiele miesięcy wcześniej.
+W czerwcu inżynier szukał popularnego narzędzia AI do kodowania
+i pobrał po cichu zmodyfikowany instalator.
+Na tym laptopie był token, który mógł wdrażać oprogramowanie na giełdzie.
+We wrześniu drugi inżynier uruchomił test programistyczny. Pochodził z rozmowy o pracę.
+Praca była fałszywa.
+Komputery trzech inżynierów zostały przejęte.
+Tej nocy atakujący dotarli do wewnętrznej usługi podpisywania
+giełdy i wysłali transakcje poza normalnym procesem.
+Binance podało, że nie znalazło dowodów wycieku klucza prywatnego portfela.
+FBI przypisało kradzież północnokoreańskiej grupie TraderTraitor.
+Około 2,85 miliarda dolarów zamrożono lub zatrzymano po drodze.
+W ciągu pięciu dni Binance uzupełniło 98% brakujących tokenów.
+Czy więc tej nocy złamano sam Bitcoin?
+Żeby odpowiedzieć, musimy cofnąć się o 15 lat.
+W 2014 roku upadł Mt. Gox, niegdyś największa giełda Bitcoina na świecie.
+Brakowało około 650 000 bitcoinów.
+Najpierw podano 850 000. Około 200 000 odnalazło się później w starym portfelu.
+Po latach śledczy ustalili, gdzie to się zaczęło. Wrzesień 2011.
+Klucze do hot walleta giełdy zostały skradzione.
+Nie złamane. Skopiowane. Jeden plik portfela.
+Przez lata portfel był opróżniany, kawałek po kawałku.
+W połowie 2013 roku większość monet zniknęła.
+A giełda wciąż działała.
+W sierpniu 2016 roku przyszła kolej na Bitfinex. 119 754 bitcoiny.
+Ilya Lichtenstein włamał się do sieci giełdy
+i zatwierdził ponad 2 000 fałszywych transakcji.
+Przyznał się do winy i został skazany na pięć lat.
+Śledczy odzyskali 94 643 z tych bitcoinów z jednego portfela.
+W lutym 2025 roku Bybit stracił około 1,5 miliarda dolarów w Etherze.
+Bybit korzystał z usługi portfela o nazwie Safe.
+4 lutego programista Safe pobrał projekt na służbowego laptopa.
+To była droga do środka.
+17 dni później kod na stronie Safe został po cichu zmieniony.
+Sygnatariusze Bybit zatwierdzili transakcję, która nie była tym, czym się wydawała.
+FBI oskarżyło tę samą północnokoreańską grupę.
+Firma analityczna sporządziła ranking największych kradzieży krypto w historii.
+W Binance, Bybit, WazirX i DMM
+drogą do środka był system podpisów, ekran albo człowiek.
+Chainalysis naliczyło 3,4 miliarda dolarów skradzionych w krypto w 2025 roku.
+2,02 miliarda przypisało Korei Północnej.
+Trzy giełdy. Troje różnych drzwi. Ani jednej złamanej kłódki.
+Tego lata kradzież wyglądała inaczej.
+Przyszła z wnętrza samego klucza.
+Od 30 lipca ponad 1 800 bitcoinów opuściło ponad 5 200 adresów,
+wszystkie utworzone na jednej marce portfela sprzętowego. Coldcard.
+Pierwsza fala opróżniła prawie 1 200 adresów w 41 minut.
+Nikt nie dotknął ani jednego urządzenia.
+Błąd kompilacji z marca 2021 roku sprawiał, że portfel pomijał sprzętowy
+układ liczb losowych przy tworzeniu nowego klucza.
+Zamiast tego używał przewidywalnego zamiennika.
+Klucze miały więc tylko około 40 bitów prawdziwej losowości.
+Na tyle mało, by zgadywać je offline, jeden po drugim.
+Kłódka była w porządku. Klucz był słaby od urodzenia.
+Czy więc sam Bitcoin kiedykolwiek się zepsuł? Tak. Dwa razy.
+15 sierpnia 2010 roku blok 74 638 zawierał transakcję,
+która stworzyła 184 miliardy bitcoinów.
+Kod sprawdzał każde wyjście.
+Nie sprawdzał, co dzieje się po zsumowaniu wyjść.
+Liczba się przepełniła.
+W około 5 godzin wyszła poprawiona wersja Bitcoina.
+Górnicy przeszli na nią, a dobry łańcuch wyprzedził zły. 184 miliardy zniknęły.
+Poprawkę napisali Satoshi Nakamoto,
+twórca Bitcoina, i programista Gavin Andresen.
+Drugi raz był we wrześniu 2018 roku.
+Błąd w Bitcoin Core mógł pozwolić na tworzenie monet z niczego.
+Pojawił się z usprawnieniem szybkości rok wcześniej.
+Zgłoszono go anonimowo 17-go.
+Poprawka wyszła następnego dnia.
+Nigdy nie został użyty w prawdziwej sieci.
+Za każdym razem winny był kod. Nigdy matematyka.
+Jak trudno więc zgadnąć prawdziwy klucz Bitcoina?
+Klucz Bitcoina to losowo wybrana liczba.
+Kto zna tę liczbę, kontroluje monety.
+Nie ma resetu hasła ani banku, do którego można zadzwonić.
+Żeby wziąć monety bez kradzieży klucza, trzeba by zgadnąć tę liczbę.
+W styczniu 2015 roku ktoś stworzył test. 256 adresów,
+każdy z celowo osłabionym kluczem.
+Zagadka #1 miała klucz 1-bitowy. Zagadka #2, 2-bitowy. I tak dalej, aż na szczyt.
+Wciąż leży tam ponad 900 bitcoinów.
+Każdy dodatkowy bit podwaja pracę.
+We wrześniu 2024 roku ktoś rozwiązał zagadkę 66. 6,6 bitcoina.
+Ale żeby je odebrać, musiał rozgłosić transakcję. To ujawniło klucz publiczny.
+Ktoś inny użył go, by szybciej złamać klucz, i zabrał nagrodę z wyższą opłatą.
+Potem rozwiązano zagadki od 67 do 70.
+Tym razem zwycięzcy wysłali transakcje prywatnie
+do górników, z dala od publicznej kolejki.
+28 lipca tego roku użytkownik RetiredCoder przeniósł monety z zagadki 135.
+19 minut później napisał: „Zajęło mi to około pięciu miesięcy, na 200 GPU.”
+Potem: „Oficjalnie kończę.”
+A nawet to było możliwe tylko dlatego, że klucz publiczny był już widoczny.
+Zagadka 71 pokazuje tylko swój adres.
+Przy prędkości tych, którzy jej szukają, to około 422 lata.
+Prawdziwy klucz Bitcoina ma 256 bitów.
+2 do potęgi 256 to liczba 78-cyfrowa.
+Klucze Coldcard miały około 40 bitów.
+Czy jest więc coś, co mogłoby złamać samą matematykę?
+Jedynym poważnym kandydatem jest komputer kwantowy.
+W kwietniu tego roku badacz złamał 15-bitowy klucz na publicznym komputerze
+kwantowym i zdobył nagrodę jednego bitcoina. Klucze Bitcoina mają 256 bitów.
+Ta przestrzeń kluczy była 512 razy większa niż rekord z poprzedniego września.
+Przestrzeń Bitcoina jest większa o liczbę 68-cyfrową.
+Ale szacunki się zmieniają.
+Jeden zespół twierdzi, że jego szacunek zasobów potrzebnych do ataku spadł o 86%.
+A około 6,9 miliona bitcoinów leży w portfelach, których klucz publiczny jest już widoczny.
+Byłyby zagrożone jako pierwsze.
+2 grudnia amerykańskie agencje cyberbezpieczeństwa ostrzegły, że laboratoria AI
+znalazły coś nowego w kryptografii.
+Programiści Bitcoina pracują nad nowymi podpisami
+i planują pierwsze szkice do końca stycznia.
+To nie jest przełom. Ale to już nie zero.
+Na dzień powstania tego filmu
+żaden używany klucz Bitcoina nie został złamany przez komputer kwantowy.
+Mt. Gox. Skopiowany plik. Bitfinex. Włamanie do sieci. Bybit. Laptop. Binance.
+Zmodyfikowany instalator i fałszywa praca.
+W odstępie 15 lat te same drzwi.
+Coldcard. Klucz słaby od dnia, w którym powstał.
+I dwa razy błąd w kodzie. Oba naprawione w ciągu dni.
+Miliardy skradzione. A kłódka wciąż leży na stole.
+Nikt jej nie otworzył. Zabrali klucze.
+Nic z tego nie jest poradą finansową.
+Tędy naprawdę poszły pieniądze.
+Jestem Thomas Archer. To jest Siphon Files.

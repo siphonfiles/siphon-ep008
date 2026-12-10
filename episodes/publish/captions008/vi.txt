@@ -1,0 +1,141 @@
+Một két sắt mở. Trống rỗng.
+Trên bàn bên cạnh là ổ khóa. Không một vết xước.
+Ngày 29 tháng 10, hơn 6 tỷ đô la rời khỏi Binance.
+Phần lớn trong khoảng 20 phút.
+Không ai phá được ổ khóa.
+Suốt 17 năm, chưa ai làm được.
+Đây là câu chuyện của mọi vụ trộm Bitcoin lớn.
+Và nơi tiền thật sự đã thoát ra.
+Tôi là Thomas Archer, người dẫn chuyện AI của Siphon Files.
+Mọi khẳng định trong video này đều có nguồn.
+Mọi thông tin ở đây cập nhật đến ngày 5 tháng 12 năm 2026.
+Ngay sau 20:00 giờ quốc tế. Ngày 29 tháng 10.
+Các lệnh chuyển bắt đầu rời ví nóng của Binance. Rồi thêm nữa. Và thêm nữa.
+Trong khoảng 20 phút, phần lớn 6,3 tỷ đô la biến mất, trên khoảng 10 blockchain.
+Lệnh chuyển cuối cùng rời đi ngay trước nửa đêm.
+Binance tạm dừng rút tiền. Trên Ethereum, điều đó không chặn được tất cả.
+Kẻ tấn công đã thiết lập ủy quyền on-chain mà lệnh tạm dừng không với tới.
+Năm ngày sau, Binance công bố những gì họ tìm thấy.
+Cánh cửa đã mở từ nhiều tháng trước.
+Tháng 6, một kỹ sư tìm một công cụ lập trình AI phổ biến
+và tải về một trình cài đặt đã bị sửa lén.
+Chiếc laptop đó chứa một token có thể triển khai phần mềm bên trong sàn.
+Tháng 9, kỹ sư thứ hai chạy một bài kiểm tra lập trình. Nó đến từ một buổi phỏng vấn.
+Công việc đó là giả.
+Máy tính của ba kỹ sư đã bị xâm nhập.
+Đêm đó, kẻ tấn công tiếp cận dịch vụ ký nội bộ
+của sàn và gửi giao dịch ngoài quy trình thông thường.
+Binance cho biết không tìm thấy bằng chứng khóa riêng của ví bị lộ.
+FBI quy vụ trộm cho nhóm Triều Tiên có tên TraderTraitor.
+Khoảng 2,85 tỷ đô la đã bị đóng băng hoặc chặn lại giữa đường.
+Trong năm ngày, Binance đã bù 98% số token bị mất.
+Vậy đêm đó, chính Bitcoin có bị phá không?
+Để trả lời, ta phải quay lại 15 năm trước.
+Năm 2014, Mt. Gox, từng là sàn Bitcoin lớn nhất thế giới, sụp đổ.
+Khoảng 650.000 bitcoin bị mất.
+Ban đầu họ nói 850.000. Khoảng 200.000 sau đó xuất hiện trong một ví cũ.
+Nhiều năm sau, điều tra viên tìm ra điểm khởi đầu. Tháng 9 năm 2011.
+Khóa ví nóng của sàn đã bị đánh cắp.
+Không bị phá. Bị sao chép. Một tệp ví duy nhất.
+Suốt nhiều năm, chiếc ví bị rút dần từng chút một.
+Đến giữa năm 2013, phần lớn số coin đã biến mất.
+Và sàn vẫn mở cửa.
+Tháng 8 năm 2016, đến lượt Bitfinex. 119.754 bitcoin.
+Ilya Lichtenstein xâm nhập mạng của sàn
+và phê duyệt hơn 2.000 giao dịch gian lận.
+Anh ta nhận tội và bị kết án năm năm.
+Điều tra viên thu hồi 94.643 bitcoin trong số đó, từ một ví duy nhất.
+Tháng 2 năm 2025, Bybit mất khoảng 1,5 tỷ đô la bằng Ether.
+Bybit dùng một dịch vụ ví tên là Safe.
+Ngày 4 tháng 2, một lập trình viên của Safe tải một dự án phần mềm về laptop công việc.
+Đó là đường vào.
+17 ngày sau, mã trên trang web của Safe đã bị sửa lén.
+Những người ký của Bybit duyệt một giao dịch không như vẻ ngoài.
+FBI cáo buộc cùng nhóm Triều Tiên đó.
+Một công ty phân tích đã xếp hạng các vụ trộm crypto lớn nhất lịch sử.
+Tại Binance, Bybit, WazirX và DMM,
+đường vào là một hệ thống ký, một màn hình hoặc một con người.
+Chainalysis ghi nhận 3,4 tỷ đô la crypto bị đánh cắp năm 2025.
+Họ quy 2,02 tỷ trong đó cho Triều Tiên.
+Ba sàn. Ba cánh cửa khác nhau. Không một ổ khóa nào bị phá.
+Mùa hè này, vụ trộm khác hẳn.
+Nó đến từ bên trong chính chiếc khóa.
+Từ ngày 30 tháng 7, hơn 1.800 bitcoin rời khỏi hơn 5.200 địa chỉ,
+tất cả được tạo trên một hãng ví cứng duy nhất. Coldcard.
+Đợt đầu đã rút sạch gần 1.200 địa chỉ trong 41 phút.
+Không ai chạm vào một thiết bị nào.
+Một lỗi build từ tháng 3 năm 2021 khiến ví bỏ qua chip
+số ngẫu nhiên phần cứng khi tạo khóa mới.
+Thay vào đó, nó dùng một nguồn thay thế dễ đoán.
+Nên các khóa chỉ có khoảng 40 bit ngẫu nhiên thật.
+Đủ ít để đoán ngoại tuyến, lần lượt từng cái.
+Ổ khóa vẫn tốt. Chiếc khóa yếu ngay từ khi sinh ra.
+Vậy chính Bitcoin đã từng hỏng chưa? Có. Hai lần.
+Ngày 15 tháng 8 năm 2010, khối 74.638 chứa một giao dịch
+tạo ra 184 tỷ bitcoin.
+Mã kiểm tra từng đầu ra.
+Nhưng không kiểm tra điều gì xảy ra khi cộng các đầu ra lại.
+Con số bị tràn.
+Trong khoảng 5 giờ, một phiên bản Bitcoin đã sửa được phát hành.
+Thợ đào chuyển sang, và chuỗi đúng vượt qua chuỗi sai. 184 tỷ biến mất.
+Bản sửa được viết bởi Satoshi Nakamoto,
+người tạo ra Bitcoin, và một lập trình viên tên Gavin Andresen.
+Lần thứ hai là tháng 9 năm 2018.
+Một lỗi trong Bitcoin Core có thể cho phép tạo coin từ hư không.
+Nó xuất hiện cùng một cải tiến tốc độ một năm trước đó.
+Nó được báo cáo ẩn danh vào ngày 17.
+Bản sửa ra đời ngay hôm sau.
+Nó chưa từng bị khai thác trên mạng thật.
+Cả hai lần đều là do mã. Không bao giờ là toán học.
+Vậy đoán một khóa Bitcoin thật khó đến mức nào?
+Khóa Bitcoin là một con số được chọn ngẫu nhiên.
+Ai biết con số đó thì kiểm soát số coin.
+Không có đặt lại mật khẩu, không có ngân hàng để gọi.
+Để lấy coin mà không trộm khóa, bạn phải đoán được con số.
+Tháng 1 năm 2015, có người tạo ra một bài thử. 256 địa chỉ,
+mỗi địa chỉ có một khóa cố tình bị làm yếu.
+Câu đố #1 có khóa 1 bit. Câu đố #2, 2 bit. Và cứ thế, lên đến đỉnh.
+Hơn 900 bitcoin vẫn nằm trong đó.
+Mỗi bit thêm vào làm công việc tăng gấp đôi.
+Tháng 9 năm 2024, có người giải được câu đố 66. 6,6 bitcoin.
+Nhưng để nhận, anh ta phải phát đi một giao dịch. Điều đó làm lộ khóa công khai.
+Người khác dùng nó để phá khóa nhanh hơn và lấy giải thưởng với phí cao hơn.
+Sau đó các câu đố 67 đến 70 được giải.
+Lần này, người thắng gửi giao dịch một cách riêng tư
+đến thợ đào, tránh xa hàng chờ công khai.
+Ngày 28 tháng 7 năm nay, người dùng tên RetiredCoder chuyển coin của câu đố 135.
+19 phút sau, anh ta viết: "Mất khoảng năm tháng, trên 200 GPU."
+Rồi: "Tôi chính thức dừng."
+Và ngay cả điều đó cũng chỉ khả thi vì khóa công khai đã lộ sẵn.
+Câu đố 71 chỉ hiện địa chỉ của nó.
+Với tốc độ của những người đang tìm, mất khoảng 422 năm.
+Một khóa Bitcoin thật dài 256 bit.
+2 mũ 256 là một con số 78 chữ số.
+Khóa Coldcard có khoảng 40 bit.
+Vậy có gì có thể phá vỡ chính toán học không?
+Ứng viên nghiêm túc duy nhất là máy tính lượng tử.
+Tháng 4 năm nay, một nhà nghiên cứu phá được khóa 15 bit trên một máy tính
+lượng tử công khai và giành giải một bitcoin. Khóa Bitcoin dài 256 bit.
+Không gian khóa đó lớn gấp 512 lần kỷ lục tháng 9 năm trước.
+Không gian của Bitcoin lớn hơn một con số 68 chữ số.
+Nhưng các ước tính đang thay đổi.
+Một nhóm nói ước tính tài nguyên cần cho cuộc tấn công đã giảm 86%.
+Và khoảng 6,9 triệu bitcoin nằm trong các ví có khóa công khai đã lộ.
+Chúng sẽ gặp rủi ro đầu tiên.
+Ngày 2 tháng 12, các cơ quan an ninh mạng Mỹ cảnh báo rằng các phòng thí nghiệm AI
+đã tìm ra điều mới trong mật mã học.
+Các lập trình viên Bitcoin đang phát triển chữ ký mới
+và dự kiến có bản nháp đầu tiên vào cuối tháng 1.
+Đây chưa phải đột phá. Nhưng cũng không còn là con số không.
+Tính đến ngày làm video này,
+chưa có khóa Bitcoin đang dùng nào bị máy tính lượng tử phá.
+Mt. Gox. Một tệp bị sao chép. Bitfinex. Một vụ xâm nhập mạng. Bybit. Một laptop. Binance.
+Một trình cài đặt bị sửa, và một công việc giả.
+Cách nhau 15 năm, cùng một kiểu cửa.
+Coldcard. Một chiếc khóa yếu từ ngày nó được tạo ra.
+Và hai lần, một lỗi trong mã. Cả hai được sửa trong vài ngày.
+Hàng tỷ đô bị trộm. Và ổ khóa vẫn nằm trên bàn.
+Không ai phá nó. Họ lấy chìa khóa.
+Không điều gì ở đây là lời khuyên tài chính.
+Đây là nơi tiền thật sự đã đi.
+Tôi là Thomas Archer. Đây là Siphon Files.

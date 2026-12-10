@@ -1,0 +1,563 @@
+1
+00:00:01,200 --> 00:00:03,007
+Un coffre-fort ouvert. Vide.
+
+2
+00:00:05,507 --> 00:00:08,712
+Sur la table, à côté, le cadenas. Pas une rayure.
+
+3
+00:00:09,612 --> 00:00:13,725
+Le 29 octobre, plus de 6 milliards de dollars ont quitté Binance.
+
+4
+00:00:14,626 --> 00:00:16,592
+L'essentiel en 20 minutes environ.
+
+5
+00:00:17,391 --> 00:00:18,588
+Personne n'a forcé le cadenas.
+
+6
+00:00:19,488 --> 00:00:21,790
+En 17 ans, personne n'y est jamais arrivé.
+
+7
+00:00:22,690 --> 00:00:25,339
+Voici l'histoire de chaque grand vol de Bitcoin.
+
+8
+00:00:25,379 --> 00:00:27,382
+Et de là où l'argent est vraiment sorti.
+
+9
+00:00:33,633 --> 00:00:37,003
+Je suis Thomas Archer, le narrateur IA de Siphon Files.
+
+10
+00:00:37,503 --> 00:00:39,921
+Chaque affirmation de cette vidéo a une source.
+
+11
+00:00:40,521 --> 00:00:44,050
+Tout ici est à jour au 5 décembre 2026.
+
+12
+00:00:48,049 --> 00:00:52,471
+Peu après 20:00, temps universel. 29 octobre.
+
+13
+00:00:53,171 --> 00:00:57,444
+Des transferts quittent les hot wallets de Binance. Puis d'autres. Et d'autres.
+
+14
+00:00:58,144 --> 00:01:03,970
+En 20 minutes environ, l'essentiel de 6,3 milliards de dollars a disparu, sur environ 10 blockchains.
+
+15
+00:01:06,470 --> 00:01:08,894
+Le dernier transfert part juste avant minuit.
+
+16
+00:01:09,594 --> 00:01:13,473
+Binance a suspendu les retraits. Sur Ethereum, cela n'a pas tout arrêté.
+
+17
+00:01:13,513 --> 00:01:17,543
+Les attaquants avaient mis en place des délégations on-chain que la suspension n'atteignait pas.
+
+18
+00:01:18,443 --> 00:01:21,351
+Cinq jours plus tard, Binance a publié ce qu'elle avait trouvé.
+
+19
+00:01:21,391 --> 00:01:23,282
+La porte s'était ouverte des mois plus tôt.
+
+20
+00:01:24,082 --> 00:01:27,427
+En juin, un ingénieur a cherché un outil de code IA populaire
+
+21
+00:01:27,467 --> 00:01:30,637
+et a téléchargé un installateur modifié en douce.
+
+22
+00:01:31,337 --> 00:01:34,903
+Ce portable contenait un jeton capable de déployer du logiciel dans la plateforme.
+
+23
+00:01:35,603 --> 00:01:40,418
+En septembre, un deuxième ingénieur a lancé un test de code. Il venait d'un entretien d'embauche.
+
+24
+00:01:40,458 --> 00:01:41,490
+Le poste était faux.
+
+25
+00:01:42,291 --> 00:01:44,677
+Les ordinateurs de trois ingénieurs ont été compromis.
+
+26
+00:01:44,717 --> 00:01:48,372
+Cette nuit-là, les attaquants ont atteint le service interne de signature
+
+27
+00:01:48,412 --> 00:01:51,610
+de la plateforme et envoyé des transactions hors du processus normal.
+
+28
+00:01:52,410 --> 00:01:56,636
+Binance dit n'avoir trouvé aucune preuve de fuite d'une clé privée de wallet.
+
+29
+00:01:56,676 --> 00:02:00,943
+Le FBI a attribué le vol à un groupe nord-coréen appelé TraderTraitor.
+
+30
+00:02:01,643 --> 00:02:05,827
+Environ 2,85 milliards de dollars ont été gelés ou bloqués en route.
+
+31
+00:02:05,867 --> 00:02:10,770
+En cinq jours, Binance avait remplacé 98% des jetons manquants.
+
+32
+00:02:11,670 --> 00:02:13,993
+Alors, Bitcoin lui-même a-t-il été cassé cette nuit-là ?
+
+33
+00:02:14,593 --> 00:02:17,361
+Pour répondre, il faut remonter 15 ans en arrière.
+
+34
+00:02:21,361 --> 00:02:26,380
+En 2014, Mt. Gox, autrefois la plus grande plateforme Bitcoin au monde, s'est effondrée.
+
+35
+00:02:26,979 --> 00:02:29,829
+Environ 650 000 bitcoins manquaient.
+
+36
+00:02:30,530 --> 00:02:36,346
+Elle avait d'abord parlé de 850 000. Environ 200 000 sont réapparus plus tard, dans un vieux wallet.
+
+37
+00:02:37,045 --> 00:02:41,086
+Des années après, les enquêteurs ont retrouvé le point de départ. Septembre 2011.
+
+38
+00:02:41,126 --> 00:02:44,172
+Les clés du hot wallet de la plateforme avaient été volées.
+
+39
+00:02:44,873 --> 00:02:47,656
+Pas cassées. Copiées. Un seul fichier de wallet.
+
+40
+00:02:48,556 --> 00:02:52,199
+Pendant des années, le wallet a été vidé, petit à petit.
+
+41
+00:02:52,239 --> 00:02:55,088
+Mi-2013, la plupart des pièces avaient disparu.
+
+42
+00:02:55,128 --> 00:02:56,941
+Et la plateforme était toujours ouverte.
+
+43
+00:02:57,840 --> 00:03:04,652
+En août 2016, ce fut Bitfinex. 119 754 bitcoins.
+
+44
+00:03:05,352 --> 00:03:08,295
+Ilya Lichtenstein s'est introduit dans le réseau de la plateforme
+
+45
+00:03:08,335 --> 00:03:11,576
+et a autorisé plus de 2 000 transactions frauduleuses.
+
+46
+00:03:11,616 --> 00:03:14,658
+Il a plaidé coupable et a été condamné à cinq ans.
+
+47
+00:03:15,358 --> 00:03:21,253
+Les enquêteurs ont récupéré 94 643 de ces bitcoins, dans un seul wallet.
+
+48
+00:03:22,153 --> 00:03:27,178
+En février 2025, Bybit a perdu environ 1,5 milliard de dollars, en Ether.
+
+49
+00:03:27,778 --> 00:03:30,298
+Bybit utilisait un service de wallet appelé Safe.
+
+50
+00:03:30,338 --> 00:03:35,673
+Le 4 février, un développeur de Safe a téléchargé un projet logiciel sur son portable de travail.
+
+51
+00:03:35,713 --> 00:03:36,993
+C'était la porte d'entrée.
+
+52
+00:03:37,593 --> 00:03:41,074
+17 jours plus tard, le code du site de Safe avait été discrètement modifié.
+
+53
+00:03:41,114 --> 00:03:45,099
+Les signataires de Bybit ont approuvé une transaction qui n'était pas ce qu'elle semblait.
+
+54
+00:03:45,139 --> 00:03:47,542
+Le FBI a accusé le même groupe nord-coréen.
+
+55
+00:03:48,442 --> 00:03:52,459
+Une société d'analyse a classé les plus grands vols crypto de l'histoire.
+
+56
+00:03:52,499 --> 00:03:54,648
+Chez Binance, Bybit, WazirX et DMM,
+
+57
+00:03:54,688 --> 00:03:58,230
+la porte d'entrée était un système de signature, un écran ou une personne.
+
+58
+00:03:58,930 --> 00:04:04,106
+Chainalysis a compté 3,4 milliards de dollars volés en crypto en 2025.
+
+59
+00:04:04,146 --> 00:04:08,269
+Elle en a attribué 2,02 milliards à la Corée du Nord.
+
+60
+00:04:09,170 --> 00:04:13,058
+Trois plateformes. Trois portes différentes. Pas un seul cadenas cassé.
+
+61
+00:04:16,858 --> 00:04:19,025
+Cet été, le vol a pris une autre forme.
+
+62
+00:04:19,065 --> 00:04:20,996
+Il est venu de l'intérieur de la clé elle-même.
+
+63
+00:04:21,796 --> 00:04:27,045
+À partir du 30 juillet, plus de 1 800 bitcoins ont quitté plus de 5 200 adresses,
+
+64
+00:04:27,085 --> 00:04:31,547
+toutes créées sur une seule marque de wallet matériel. Coldcard.
+
+65
+00:04:32,247 --> 00:04:36,191
+La première vague a vidé près de 1 200 adresses en 41 minutes.
+
+66
+00:04:36,231 --> 00:04:38,289
+Personne n'a touché un seul appareil.
+
+67
+00:04:39,090 --> 00:04:42,928
+Une erreur de compilation de mars 2021 faisait sauter au wallet sa puce
+
+68
+00:04:42,968 --> 00:04:45,359
+matérielle de nombres aléatoires quand il créait une clé.
+
+69
+00:04:45,399 --> 00:04:47,772
+Il utilisait à la place un substitut prévisible.
+
+70
+00:04:48,472 --> 00:04:51,569
+Les clés n'avaient donc qu'environ 40 bits de vrai hasard.
+
+71
+00:04:51,609 --> 00:04:54,687
+Assez peu pour être devinées hors ligne, l'une après l'autre.
+
+72
+00:04:55,587 --> 00:04:57,929
+Le cadenas était bon. La clé était faible dès sa naissance.
+
+73
+00:05:01,729 --> 00:05:05,056
+Alors, Bitcoin lui-même a-t-il déjà cassé ? Oui. Deux fois.
+
+74
+00:05:05,755 --> 00:05:11,804
+Le 15 août 2010, le bloc 74 638 contenait une transaction
+
+75
+00:05:11,844 --> 00:05:15,497
+qui a créé 184 milliards de bitcoins.
+
+76
+00:05:16,298 --> 00:05:17,650
+Le code vérifiait chaque sortie.
+
+77
+00:05:17,690 --> 00:05:20,915
+Il ne vérifiait pas ce qui se passait quand on additionnait les sorties.
+
+78
+00:05:20,955 --> 00:05:22,011
+Le nombre a débordé.
+
+79
+00:05:22,711 --> 00:05:26,276
+En 5 heures environ, une version corrigée de Bitcoin était sortie.
+
+80
+00:05:26,316 --> 00:05:31,629
+Les mineurs ont basculé, et la bonne chaîne a dépassé la mauvaise. Les 184 milliards ont disparu.
+
+81
+00:05:32,229 --> 00:05:34,419
+Le correctif a été écrit par Satoshi Nakamoto,
+
+82
+00:05:34,459 --> 00:05:37,637
+le créateur de Bitcoin, et un développeur nommé Gavin Andresen.
+
+83
+00:05:38,537 --> 00:05:40,740
+La deuxième fois, c'était en septembre 2018.
+
+84
+00:05:40,780 --> 00:05:44,970
+Un bug de Bitcoin Core aurait pu permettre de créer des pièces à partir de rien.
+
+85
+00:05:45,670 --> 00:05:48,427
+Il était arrivé avec une amélioration de vitesse, un an plus tôt.
+
+86
+00:05:49,028 --> 00:05:51,572
+Il a été signalé anonymement le 17.
+
+87
+00:05:51,612 --> 00:05:53,640
+Un correctif est sorti le lendemain.
+
+88
+00:05:53,680 --> 00:05:56,135
+Il n'a jamais été utilisé sur le vrai réseau.
+
+89
+00:05:57,035 --> 00:05:59,961
+Les deux fois, c'était le code. Jamais les maths.
+
+90
+00:06:03,761 --> 00:06:06,310
+Alors, est-ce dur de deviner une vraie clé Bitcoin ?
+
+91
+00:06:07,010 --> 00:06:09,637
+Une clé Bitcoin est un nombre tiré au hasard.
+
+92
+00:06:09,677 --> 00:06:12,304
+Qui connaît le nombre contrôle les pièces.
+
+93
+00:06:12,344 --> 00:06:15,254
+Pas de mot de passe oublié, pas de banque à appeler.
+
+94
+00:06:15,954 --> 00:06:19,553
+Pour prendre les pièces sans voler la clé, il faudrait deviner le nombre.
+
+95
+00:06:20,253 --> 00:06:24,586
+En janvier 2015, quelqu'un a créé un test. 256 adresses,
+
+96
+00:06:24,626 --> 00:06:27,647
+chacune avec une clé volontairement affaiblie.
+
+97
+00:06:28,346 --> 00:06:34,199
+L'énigme #1 avait une clé de 1 bit. L'énigme #2, de 2 bits. Et ainsi de suite, jusqu'en haut.
+
+98
+00:06:34,239 --> 00:06:37,300
+Plus de 900 bitcoins y dorment encore.
+
+99
+00:06:38,101 --> 00:06:39,908
+Chaque bit supplémentaire double le travail.
+
+100
+00:06:40,708 --> 00:06:46,729
+En septembre 2024, quelqu'un a résolu l'énigme 66. 6,6 bitcoins.
+
+101
+00:06:47,329 --> 00:06:51,576
+Mais pour les récupérer, il a dû diffuser une transaction. Cela a exposé la clé publique.
+
+102
+00:06:51,616 --> 00:06:55,956
+Quelqu'un d'autre s'en est servi pour casser la clé plus vite et a pris le prix avec des frais plus élevés.
+
+103
+00:06:56,656 --> 00:06:58,700
+Les énigmes 67 à 70 ont été résolues ensuite.
+
+104
+00:06:58,740 --> 00:07:02,317
+Cette fois, les gagnants ont envoyé leurs transactions en privé
+
+105
+00:07:02,357 --> 00:07:04,502
+aux mineurs, loin de la file publique.
+
+106
+00:07:05,402 --> 00:07:11,832
+Le 28 juillet de cette année, un utilisateur nommé RetiredCoder a déplacé les pièces de l'énigme 135.
+
+107
+00:07:12,532 --> 00:07:17,881
+19 minutes plus tard, il a écrit : « Il m'a fallu environ cinq mois, sur 200 GPU. »
+
+108
+00:07:17,921 --> 00:07:20,000
+Puis : « J'arrête, officiellement. »
+
+109
+00:07:20,901 --> 00:07:24,749
+Et même cela n'a été possible que parce que la clé publique était déjà visible.
+
+110
+00:07:25,448 --> 00:07:27,776
+L'énigme 71 ne montre que son adresse.
+
+111
+00:07:27,816 --> 00:07:32,766
+À la vitesse de ceux qui la cherchent, cela fait environ 422 ans.
+
+112
+00:07:33,666 --> 00:07:36,648
+Une vraie clé Bitcoin compte 256 bits.
+
+113
+00:07:37,348 --> 00:07:41,262
+2 puissance 256 est un nombre de 78 chiffres.
+
+114
+00:07:41,302 --> 00:07:44,046
+Les clés Coldcard avaient environ 40 bits.
+
+115
+00:07:48,047 --> 00:07:50,390
+Alors, quelque chose pourrait-il casser les maths elles-mêmes ?
+
+116
+00:07:51,090 --> 00:07:54,180
+Le seul candidat sérieux est un ordinateur quantique.
+
+117
+00:07:54,880 --> 00:07:59,140
+En avril de cette année, un chercheur a cassé une clé de 15 bits sur un ordinateur
+
+118
+00:07:59,180 --> 00:08:04,503
+quantique public et gagné un prix d'un bitcoin. Les clés de Bitcoin font 256 bits.
+
+119
+00:08:05,203 --> 00:08:10,321
+Cet espace de clés était 512 fois plus grand que le record du septembre précédent.
+
+120
+00:08:10,361 --> 00:08:13,469
+Celui de Bitcoin est plus grand d'un nombre à 68 chiffres.
+
+121
+00:08:14,269 --> 00:08:16,001
+Mais les estimations bougent.
+
+122
+00:08:16,041 --> 00:08:21,174
+Une équipe dit que son estimation des ressources nécessaires à l'attaque a baissé de 86%.
+
+123
+00:08:21,874 --> 00:08:26,677
+Et environ 6,9 millions de bitcoins dorment dans des wallets dont la clé publique est déjà visible.
+
+124
+00:08:26,717 --> 00:08:28,690
+Ce seraient les premiers menacés.
+
+125
+00:08:29,490 --> 00:08:33,025
+Le 2 décembre, les agences cyber américaines ont averti que des laboratoires d'IA
+
+126
+00:08:33,065 --> 00:08:35,449
+avaient trouvé quelque chose de nouveau en cryptographie.
+
+127
+00:08:35,489 --> 00:08:38,721
+Des développeurs de Bitcoin travaillent sur de nouvelles signatures
+
+128
+00:08:38,761 --> 00:08:41,427
+et prévoient de premiers brouillons d'ici fin janvier.
+
+129
+00:08:42,327 --> 00:08:44,764
+Ce n'est pas une rupture. Mais ce n'est plus zéro.
+
+130
+00:08:45,564 --> 00:08:47,467
+À la date de réalisation de cette vidéo,
+
+131
+00:08:47,507 --> 00:08:50,839
+aucune clé Bitcoin en usage n'a été cassée par un ordinateur quantique.
+
+132
+00:08:54,439 --> 00:09:00,193
+Mt. Gox. Un fichier copié. Bitfinex. Une intrusion réseau. Bybit. Un portable. Binance.
+
+133
+00:09:00,233 --> 00:09:02,946
+Un installateur modifié, et un faux poste.
+
+134
+00:09:03,846 --> 00:09:06,170
+À 15 ans d'écart, le même genre de porte.
+
+135
+00:09:07,070 --> 00:09:10,150
+Coldcard. Une clé faible dès le jour de sa création.
+
+136
+00:09:10,949 --> 00:09:14,167
+Et deux fois, un bug dans le code. Tous deux corrigés en quelques jours.
+
+137
+00:09:15,067 --> 00:09:17,881
+Des milliards volés. Et le cadenas est toujours sur la table.
+
+138
+00:09:18,782 --> 00:09:20,935
+Personne ne l'a crocheté. Ils ont pris les clés.
+
+139
+00:09:21,934 --> 00:09:23,772
+Rien de tout cela n'est un conseil financier.
+
+140
+00:09:23,812 --> 00:09:25,804
+C'est là que l'argent est vraiment allé.
+
+141
+00:09:26,804 --> 00:09:29,217
+Je suis Thomas Archer. Ici Siphon Files.

@@ -1,0 +1,141 @@
+Un caveau aperto. Vuoto.
+Sul tavolo, accanto, il lucchetto. Nemmeno un graffio.
+Il 29 ottobre, più di 6 miliardi di dollari sono usciti da Binance.
+Gran parte in circa 20 minuti.
+Nessuno ha forzato il lucchetto.
+In 17 anni, nessuno ci è mai riuscito.
+Questa è la storia di ogni grande furto di Bitcoin.
+E di dove i soldi sono usciti davvero.
+Sono Thomas Archer, il narratore IA di Siphon Files.
+Ogni affermazione di questo video ha una fonte.
+Tutto qui è aggiornato al 5 dicembre 2026.
+Poco dopo le 20:00, ora universale. 29 ottobre.
+I trasferimenti iniziano a lasciare gli hot wallet di Binance. Poi altri. E altri ancora.
+In circa 20 minuti, gran parte di 6,3 miliardi di dollari è sparita, su circa 10 blockchain.
+L'ultimo trasferimento parte poco prima di mezzanotte.
+Binance ha sospeso i prelievi. Su Ethereum, questo non ha fermato tutto.
+Gli aggressori avevano preparato deleghe on-chain che la sospensione non poteva raggiungere.
+Cinque giorni dopo, Binance ha pubblicato cosa aveva trovato.
+La porta si era aperta mesi prima.
+A giugno, un ingegnere cercava un noto strumento di programmazione IA
+e ha scaricato un installer modificato di nascosto.
+Quel portatile conteneva un token capace di distribuire software dentro l'exchange.
+A settembre, un secondo ingegnere ha eseguito un test di programmazione. Veniva da un colloquio di lavoro.
+Il lavoro era finto.
+I computer di tre ingegneri sono stati compromessi.
+Quella notte, gli aggressori hanno raggiunto il servizio interno di firma
+dell'exchange e inviato transazioni fuori dalla procedura normale.
+Binance ha detto di non aver trovato prove che una chiave privata dei wallet fosse trapelata.
+L'FBI ha attribuito il furto a un gruppo nordcoreano noto come TraderTraitor.
+Circa 2,85 miliardi di dollari sono stati congelati o bloccati per strada.
+In cinque giorni, Binance aveva reintegrato il 98% dei token mancanti.
+Quindi, quella notte è stato violato Bitcoin stesso?
+Per rispondere, dobbiamo tornare indietro di 15 anni.
+Nel 2014, Mt. Gox, un tempo il più grande exchange di Bitcoin al mondo, è crollato.
+Mancavano circa 650.000 bitcoin.
+All'inizio aveva detto 850.000. Circa 200.000 sono ricomparsi dopo, in un vecchio wallet.
+Anni dopo, gli investigatori hanno scoperto dove tutto era iniziato. Settembre 2011.
+Le chiavi dell'hot wallet dell'exchange erano state rubate.
+Non violate. Copiate. Un solo file di wallet.
+Per anni, il wallet è stato svuotato, un po' alla volta.
+A metà 2013, la maggior parte delle monete era sparita.
+E l'exchange era ancora aperto.
+Ad agosto 2016 è toccato a Bitfinex. 119.754 bitcoin.
+Ilya Lichtenstein è entrato nella rete dell'exchange
+e ha autorizzato più di 2.000 transazioni fraudolente.
+Si è dichiarato colpevole ed è stato condannato a cinque anni.
+Gli investigatori hanno recuperato 94.643 di quei bitcoin, da un solo wallet.
+A febbraio 2025, Bybit ha perso circa 1,5 miliardi di dollari, in Ether.
+Bybit usava un servizio di wallet chiamato Safe.
+Il 4 febbraio, uno sviluppatore di Safe ha scaricato un progetto software sul portatile di lavoro.
+Quella è stata la via d'ingresso.
+17 giorni dopo, il codice sul sito di Safe era stato modificato di nascosto.
+I firmatari di Bybit hanno approvato una transazione che non era ciò che sembrava.
+L'FBI ha accusato lo stesso gruppo nordcoreano.
+Una società di analisi ha classificato i più grandi furti crypto della storia.
+Da Binance, Bybit, WazirX e DMM,
+la via d'ingresso è stata un sistema di firma, uno schermo o una persona.
+Chainalysis ha contato 3,4 miliardi di dollari rubati in crypto nel 2025.
+Ne ha attribuiti 2,02 miliardi alla Corea del Nord.
+Tre exchange. Tre porte diverse. Nemmeno un lucchetto rotto.
+Quest'estate, il furto è stato diverso.
+È venuto dall'interno della chiave stessa.
+Dal 30 luglio, più di 1.800 bitcoin hanno lasciato oltre 5.200 indirizzi,
+tutti creati su un'unica marca di hardware wallet. Coldcard.
+La prima ondata ha svuotato quasi 1.200 indirizzi in 41 minuti.
+Nessuno ha toccato un solo dispositivo.
+Un errore di compilazione di marzo 2021 faceva saltare al wallet il chip
+hardware dei numeri casuali quando creava una nuova chiave.
+Usava invece un sostituto prevedibile.
+Così le chiavi avevano solo circa 40 bit di vera casualità.
+Abbastanza pochi da indovinarle offline, una dopo l'altra.
+Il lucchetto era a posto. La chiave era debole dalla nascita.
+Quindi, Bitcoin stesso si è mai rotto? Sì. Due volte.
+Il 15 agosto 2010, il blocco 74.638 conteneva una transazione
+che ha creato 184 miliardi di bitcoin.
+Il codice controllava ogni output.
+Non controllava cosa succedeva sommando gli output.
+Il numero è andato in overflow.
+In circa 5 ore era uscita una versione corretta di Bitcoin.
+I miner sono passati, e la catena buona ha superato quella cattiva. I 184 miliardi erano spariti.
+La correzione è stata scritta da Satoshi Nakamoto,
+il creatore di Bitcoin, e da uno sviluppatore di nome Gavin Andresen.
+La seconda volta è stata a settembre 2018.
+Un bug in Bitcoin Core avrebbe potuto permettere di creare monete dal nulla.
+Era entrato con un miglioramento di velocità, un anno prima.
+È stato segnalato in forma anonima il 17.
+Una correzione è uscita il giorno dopo.
+Non è mai stato usato sulla rete reale.
+Entrambe le volte, era il codice. Mai la matematica.
+Quindi, quanto è difficile indovinare una vera chiave Bitcoin?
+Una chiave Bitcoin è un numero scelto a caso.
+Chi conosce il numero controlla le monete.
+Non c'è reset della password, né una banca da chiamare.
+Per prendere le monete senza rubare la chiave, dovresti indovinare il numero.
+A gennaio 2015, qualcuno ha creato un test. 256 indirizzi,
+ognuno con una chiave indebolita di proposito.
+Il puzzle #1 aveva una chiave da 1 bit. Il puzzle #2, da 2 bit. E così via, fino in cima.
+Dentro ci sono ancora più di 900 bitcoin.
+Ogni bit in più raddoppia il lavoro.
+A settembre 2024, qualcuno ha risolto il puzzle 66. 6,6 bitcoin.
+Ma per riscuoterli, ha dovuto trasmettere una transazione. Questo ha esposto la chiave pubblica.
+Qualcun altro l'ha usata per violare la chiave più in fretta e ha preso il premio con una commissione più alta.
+Poi sono stati risolti i puzzle dal 67 al 70.
+Questa volta, i vincitori hanno inviato le transazioni in privato
+ai miner, lontano dalla coda pubblica.
+Il 28 luglio di quest'anno, un utente chiamato RetiredCoder ha spostato le monete del puzzle 135.
+19 minuti dopo ha scritto: «Ci sono voluti circa cinque mesi, su 200 GPU.»
+Poi: «Smetto, ufficialmente.»
+E anche quello è stato possibile solo perché la chiave pubblica era già visibile.
+Il puzzle 71 mostra solo il suo indirizzo.
+Alla velocità di chi lo cerca, sono circa 422 anni.
+Una vera chiave Bitcoin ha 256 bit.
+2 elevato a 256 è un numero di 78 cifre.
+Le chiavi Coldcard avevano circa 40 bit.
+Quindi, c'è qualcosa che potrebbe rompere la matematica stessa?
+L'unico candidato serio è un computer quantistico.
+Ad aprile di quest'anno, un ricercatore ha violato una chiave da 15 bit su un computer
+quantistico pubblico, vincendo un premio di un bitcoin. Le chiavi di Bitcoin hanno 256 bit.
+Quello spazio di chiavi era 512 volte più grande del record del settembre precedente.
+Quello di Bitcoin è più grande di un numero con 68 cifre.
+Ma le stime si muovono.
+Un gruppo dice che la sua stima delle risorse necessarie all'attacco è scesa dell'86%.
+E circa 6,9 milioni di bitcoin stanno in wallet la cui chiave pubblica è già visibile.
+Sarebbero i primi a rischio.
+Il 2 dicembre, le agenzie informatiche americane hanno avvertito che laboratori di IA
+avevano trovato qualcosa di nuovo nella crittografia.
+Alcuni sviluppatori di Bitcoin lavorano a nuove firme
+e prevedono le prime bozze entro fine gennaio.
+Non è una rottura. Ma non è più zero.
+Alla data in cui è stato fatto questo video,
+nessuna chiave Bitcoin in uso è stata violata da un computer quantistico.
+Mt. Gox. Un file copiato. Bitfinex. Un'intrusione in rete. Bybit. Un portatile. Binance.
+Un installer modificato, e un finto lavoro.
+A 15 anni di distanza, lo stesso tipo di porta.
+Coldcard. Una chiave debole dal giorno in cui è stata creata.
+E due volte, un bug nel codice. Entrambi corretti in pochi giorni.
+Miliardi rubati. E il lucchetto è ancora sul tavolo.
+Nessuno l'ha scassinato. Hanno preso le chiavi.
+Ecco dove sono finiti i soldi.
+È dove sono finiti davvero i soldi.
+Sono Thomas Archer. Questo è Siphon Files.

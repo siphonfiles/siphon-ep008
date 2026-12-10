@@ -1,0 +1,141 @@
+Un coffre-fort ouvert. Vide.
+Sur la table, à côté, le cadenas. Pas une rayure.
+Le 29 octobre, plus de 6 milliards de dollars ont quitté Binance.
+L'essentiel en 20 minutes environ.
+Personne n'a forcé le cadenas.
+En 17 ans, personne n'y est jamais arrivé.
+Voici l'histoire de chaque grand vol de Bitcoin.
+Et de là où l'argent est vraiment sorti.
+Je suis Thomas Archer, le narrateur IA de Siphon Files.
+Chaque affirmation de cette vidéo a une source.
+Tout ici est à jour au 5 décembre 2026.
+Peu après 20:00, temps universel. 29 octobre.
+Des transferts quittent les hot wallets de Binance. Puis d'autres. Et d'autres.
+En 20 minutes environ, l'essentiel de 6,3 milliards de dollars a disparu, sur environ 10 blockchains.
+Le dernier transfert part juste avant minuit.
+Binance a suspendu les retraits. Sur Ethereum, cela n'a pas tout arrêté.
+Les attaquants avaient mis en place des délégations on-chain que la suspension n'atteignait pas.
+Cinq jours plus tard, Binance a publié ce qu'elle avait trouvé.
+La porte s'était ouverte des mois plus tôt.
+En juin, un ingénieur a cherché un outil de code IA populaire
+et a téléchargé un installateur modifié en douce.
+Ce portable contenait un jeton capable de déployer du logiciel dans la plateforme.
+En septembre, un deuxième ingénieur a lancé un test de code. Il venait d'un entretien d'embauche.
+Le poste était faux.
+Les ordinateurs de trois ingénieurs ont été compromis.
+Cette nuit-là, les attaquants ont atteint le service interne de signature
+de la plateforme et envoyé des transactions hors du processus normal.
+Binance dit n'avoir trouvé aucune preuve de fuite d'une clé privée de wallet.
+Le FBI a attribué le vol à un groupe nord-coréen appelé TraderTraitor.
+Environ 2,85 milliards de dollars ont été gelés ou bloqués en route.
+En cinq jours, Binance avait remplacé 98% des jetons manquants.
+Alors, Bitcoin lui-même a-t-il été cassé cette nuit-là ?
+Pour répondre, il faut remonter 15 ans en arrière.
+En 2014, Mt. Gox, autrefois la plus grande plateforme Bitcoin au monde, s'est effondrée.
+Environ 650 000 bitcoins manquaient.
+Elle avait d'abord parlé de 850 000. Environ 200 000 sont réapparus plus tard, dans un vieux wallet.
+Des années après, les enquêteurs ont retrouvé le point de départ. Septembre 2011.
+Les clés du hot wallet de la plateforme avaient été volées.
+Pas cassées. Copiées. Un seul fichier de wallet.
+Pendant des années, le wallet a été vidé, petit à petit.
+Mi-2013, la plupart des pièces avaient disparu.
+Et la plateforme était toujours ouverte.
+En août 2016, ce fut Bitfinex. 119 754 bitcoins.
+Ilya Lichtenstein s'est introduit dans le réseau de la plateforme
+et a autorisé plus de 2 000 transactions frauduleuses.
+Il a plaidé coupable et a été condamné à cinq ans.
+Les enquêteurs ont récupéré 94 643 de ces bitcoins, dans un seul wallet.
+En février 2025, Bybit a perdu environ 1,5 milliard de dollars, en Ether.
+Bybit utilisait un service de wallet appelé Safe.
+Le 4 février, un développeur de Safe a téléchargé un projet logiciel sur son portable de travail.
+C'était la porte d'entrée.
+17 jours plus tard, le code du site de Safe avait été discrètement modifié.
+Les signataires de Bybit ont approuvé une transaction qui n'était pas ce qu'elle semblait.
+Le FBI a accusé le même groupe nord-coréen.
+Une société d'analyse a classé les plus grands vols crypto de l'histoire.
+Chez Binance, Bybit, WazirX et DMM,
+la porte d'entrée était un système de signature, un écran ou une personne.
+Chainalysis a compté 3,4 milliards de dollars volés en crypto en 2025.
+Elle en a attribué 2,02 milliards à la Corée du Nord.
+Trois plateformes. Trois portes différentes. Pas un seul cadenas cassé.
+Cet été, le vol a pris une autre forme.
+Il est venu de l'intérieur de la clé elle-même.
+À partir du 30 juillet, plus de 1 800 bitcoins ont quitté plus de 5 200 adresses,
+toutes créées sur une seule marque de wallet matériel. Coldcard.
+La première vague a vidé près de 1 200 adresses en 41 minutes.
+Personne n'a touché un seul appareil.
+Une erreur de compilation de mars 2021 faisait sauter au wallet sa puce
+matérielle de nombres aléatoires quand il créait une clé.
+Il utilisait à la place un substitut prévisible.
+Les clés n'avaient donc qu'environ 40 bits de vrai hasard.
+Assez peu pour être devinées hors ligne, l'une après l'autre.
+Le cadenas était bon. La clé était faible dès sa naissance.
+Alors, Bitcoin lui-même a-t-il déjà cassé ? Oui. Deux fois.
+Le 15 août 2010, le bloc 74 638 contenait une transaction
+qui a créé 184 milliards de bitcoins.
+Le code vérifiait chaque sortie.
+Il ne vérifiait pas ce qui se passait quand on additionnait les sorties.
+Le nombre a débordé.
+En 5 heures environ, une version corrigée de Bitcoin était sortie.
+Les mineurs ont basculé, et la bonne chaîne a dépassé la mauvaise. Les 184 milliards ont disparu.
+Le correctif a été écrit par Satoshi Nakamoto,
+le créateur de Bitcoin, et un développeur nommé Gavin Andresen.
+La deuxième fois, c'était en septembre 2018.
+Un bug de Bitcoin Core aurait pu permettre de créer des pièces à partir de rien.
+Il était arrivé avec une amélioration de vitesse, un an plus tôt.
+Il a été signalé anonymement le 17.
+Un correctif est sorti le lendemain.
+Il n'a jamais été utilisé sur le vrai réseau.
+Les deux fois, c'était le code. Jamais les maths.
+Alors, est-ce dur de deviner une vraie clé Bitcoin ?
+Une clé Bitcoin est un nombre tiré au hasard.
+Qui connaît le nombre contrôle les pièces.
+Pas de mot de passe oublié, pas de banque à appeler.
+Pour prendre les pièces sans voler la clé, il faudrait deviner le nombre.
+En janvier 2015, quelqu'un a créé un test. 256 adresses,
+chacune avec une clé volontairement affaiblie.
+L'énigme #1 avait une clé de 1 bit. L'énigme #2, de 2 bits. Et ainsi de suite, jusqu'en haut.
+Plus de 900 bitcoins y dorment encore.
+Chaque bit supplémentaire double le travail.
+En septembre 2024, quelqu'un a résolu l'énigme 66. 6,6 bitcoins.
+Mais pour les récupérer, il a dû diffuser une transaction. Cela a exposé la clé publique.
+Quelqu'un d'autre s'en est servi pour casser la clé plus vite et a pris le prix avec des frais plus élevés.
+Les énigmes 67 à 70 ont été résolues ensuite.
+Cette fois, les gagnants ont envoyé leurs transactions en privé
+aux mineurs, loin de la file publique.
+Le 28 juillet de cette année, un utilisateur nommé RetiredCoder a déplacé les pièces de l'énigme 135.
+19 minutes plus tard, il a écrit : « Il m'a fallu environ cinq mois, sur 200 GPU. »
+Puis : « J'arrête, officiellement. »
+Et même cela n'a été possible que parce que la clé publique était déjà visible.
+L'énigme 71 ne montre que son adresse.
+À la vitesse de ceux qui la cherchent, cela fait environ 422 ans.
+Une vraie clé Bitcoin compte 256 bits.
+2 puissance 256 est un nombre de 78 chiffres.
+Les clés Coldcard avaient environ 40 bits.
+Alors, quelque chose pourrait-il casser les maths elles-mêmes ?
+Le seul candidat sérieux est un ordinateur quantique.
+En avril de cette année, un chercheur a cassé une clé de 15 bits sur un ordinateur
+quantique public et gagné un prix d'un bitcoin. Les clés de Bitcoin font 256 bits.
+Cet espace de clés était 512 fois plus grand que le record du septembre précédent.
+Celui de Bitcoin est plus grand d'un nombre à 68 chiffres.
+Mais les estimations bougent.
+Une équipe dit que son estimation des ressources nécessaires à l'attaque a baissé de 86%.
+Et environ 6,9 millions de bitcoins dorment dans des wallets dont la clé publique est déjà visible.
+Ce seraient les premiers menacés.
+Le 2 décembre, les agences cyber américaines ont averti que des laboratoires d'IA
+avaient trouvé quelque chose de nouveau en cryptographie.
+Des développeurs de Bitcoin travaillent sur de nouvelles signatures
+et prévoient de premiers brouillons d'ici fin janvier.
+Ce n'est pas une rupture. Mais ce n'est plus zéro.
+À la date de réalisation de cette vidéo,
+aucune clé Bitcoin en usage n'a été cassée par un ordinateur quantique.
+Mt. Gox. Un fichier copié. Bitfinex. Une intrusion réseau. Bybit. Un portable. Binance.
+Un installateur modifié, et un faux poste.
+À 15 ans d'écart, le même genre de porte.
+Coldcard. Une clé faible dès le jour de sa création.
+Et deux fois, un bug dans le code. Tous deux corrigés en quelques jours.
+Des milliards volés. Et le cadenas est toujours sur la table.
+Personne ne l'a crocheté. Ils ont pris les clés.
+Rien de tout cela n'est un conseil financier.
+C'est là que l'argent est vraiment allé.
+Je suis Thomas Archer. Ici Siphon Files.

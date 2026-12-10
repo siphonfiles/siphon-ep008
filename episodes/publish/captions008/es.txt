@@ -1,0 +1,141 @@
+Una cámara acorazada abierta. Vacía.
+Sobre la mesa, a su lado, el candado. Ni un rasguño.
+El 29 de octubre, más de 6.000 millones de dólares salieron de Binance.
+La mayor parte en unos 20 minutos.
+Nadie forzó el candado.
+En 17 años, nadie lo ha hecho nunca.
+Esta es la historia de cada gran robo de Bitcoin.
+Y de por dónde salió realmente el dinero.
+Soy Thomas Archer, el narrador IA de Siphon Files.
+Cada afirmación de este vídeo tiene una fuente.
+Todo lo que se cuenta aquí es a fecha de 5 de diciembre de 2026.
+Poco después de las 20:00, hora universal. 29 de octubre.
+Las transferencias empiezan a salir de las hot wallets de Binance. Luego más. Y más.
+En unos 20 minutos, casi todos los 6.300 millones de dólares han desaparecido, en unas 10 blockchains.
+La última transferencia sale justo antes de medianoche.
+Binance pausó los retiros. En Ethereum, eso no lo detuvo todo.
+Los atacantes habían preparado delegaciones on-chain que la pausa no podía alcanzar.
+Cinco días después, Binance publicó lo que había encontrado.
+La puerta se había abierto meses antes.
+En junio, un ingeniero buscó una popular herramienta de programación con IA
+y descargó un instalador que había sido modificado en secreto.
+Ese portátil tenía un token capaz de desplegar software dentro del exchange.
+En septiembre, un segundo ingeniero ejecutó una prueba de programación. Venía de una entrevista de trabajo.
+El trabajo era falso.
+Los ordenadores de tres ingenieros quedaron comprometidos.
+Esa noche, los atacantes llegaron al servicio interno de firma
+del exchange y enviaron transacciones fuera del proceso normal.
+Binance dijo que no encontró pruebas de que se filtrara ninguna clave privada de sus wallets.
+El FBI atribuyó el robo a un grupo norcoreano conocido como TraderTraitor.
+Unos 2.850 millones de dólares fueron congelados o interceptados por el camino.
+En cinco días, Binance había repuesto el 98% de los tokens que faltaban.
+Entonces, ¿se rompió Bitcoin aquella noche?
+Para responder, hay que volver 15 años atrás.
+En 2014, Mt. Gox, que fue el mayor exchange de Bitcoin del mundo, se hundió.
+Faltaban unos 650.000 bitcoins.
+Al principio dijo 850.000. Unos 200.000 aparecieron después, en una wallet antigua.
+Años más tarde, los investigadores averiguaron dónde empezó. Septiembre de 2011.
+Las claves de la hot wallet del exchange fueron robadas.
+No descifradas. Copiadas. Un solo archivo de wallet.
+Durante años, la wallet se fue vaciando, poco a poco.
+A mediados de 2013, la mayoría de las monedas ya no estaban.
+Y el exchange seguía abierto.
+En agosto de 2016, le tocó a Bitfinex. 119.754 bitcoins.
+Ilya Lichtenstein entró en la red del exchange
+y autorizó más de 2.000 transacciones fraudulentas.
+Se declaró culpable y fue condenado a cinco años.
+Los investigadores recuperaron 94.643 de esos bitcoins, de una sola wallet.
+En febrero de 2025, Bybit perdió unos 1.500 millones de dólares, en Ether.
+Bybit usaba un servicio de wallet llamado Safe.
+El 4 de febrero, un desarrollador de Safe descargó un proyecto de software en su portátil de trabajo.
+Esa fue la vía de entrada.
+17 días después, el código de la web de Safe había sido modificado en secreto.
+Los firmantes de Bybit aprobaron una transacción que no era lo que parecía.
+El FBI culpó al mismo grupo norcoreano.
+Una firma de análisis clasificó los mayores robos cripto de la historia.
+En Binance, Bybit, WazirX y DMM,
+la vía de entrada fue un sistema de firma, una pantalla o una persona.
+Chainalysis contó 3.400 millones de dólares robados en cripto en 2025.
+Atribuyó 2.020 millones a Corea del Norte.
+Tres exchanges. Tres puertas distintas. Ni un solo candado roto.
+Este verano, el robo fue diferente.
+Vino desde dentro de la propia clave.
+Desde el 30 de julio, más de 1.800 bitcoins salieron de más de 5.200 direcciones,
+todas creadas en una misma marca de hardware wallet. Coldcard.
+La primera oleada vació casi 1.200 direcciones en 41 minutos.
+Nadie tocó ni un solo dispositivo.
+Un error de compilación de marzo de 2021 hizo que la wallet se saltara su chip
+de números aleatorios al crear una clave nueva.
+En su lugar usó un sustituto predecible.
+Así que las claves tenían solo unos 40 bits de aleatoriedad real.
+Pocos como para adivinarlas sin conexión, una tras otra.
+El candado estaba bien. La clave era débil desde que nació.
+Entonces, ¿se ha roto alguna vez el propio Bitcoin? Sí. Dos veces.
+El 15 de agosto de 2010, el bloque 74.638 contenía una transacción
+que creó 184.000 millones de bitcoins.
+El código comprobaba cada salida.
+No comprobaba qué pasaba al sumar las salidas.
+El número se desbordó.
+En unas 5 horas ya había una versión corregida de Bitcoin.
+Los mineros cambiaron y la cadena buena superó a la mala. Los 184.000 millones desaparecieron.
+La corrección la escribieron Satoshi Nakamoto,
+el creador de Bitcoin, y un desarrollador llamado Gavin Andresen.
+La segunda vez fue en septiembre de 2018.
+Un bug en Bitcoin Core podría haber permitido crear monedas de la nada.
+Había entrado con una mejora de velocidad, un año antes.
+Se notificó de forma anónima el día 17.
+Al día siguiente salió una corrección.
+Nunca se usó en la red real.
+Las dos veces fue el código. Nunca las matemáticas.
+Entonces, ¿cómo de difícil es adivinar una clave real de Bitcoin?
+Una clave de Bitcoin es un número elegido al azar.
+Quien conoce el número controla las monedas.
+No hay forma de restablecer la contraseña, ni banco al que llamar.
+Para llevarte las monedas sin robar la clave, tendrías que adivinar el número.
+En enero de 2015, alguien creó una prueba. 256 direcciones,
+cada una con una clave debilitada a propósito.
+El puzle #1 tenía una clave de 1 bit. El puzle #2, de 2 bits. Y así hasta arriba.
+En ellas aún hay más de 900 bitcoins.
+Cada bit extra duplica el trabajo.
+En septiembre de 2024, alguien resolvió el puzle 66. 6,6 bitcoins.
+Pero para cobrarlo tuvo que emitir una transacción. Eso expuso la clave pública.
+Otro la usó para descifrar la clave más rápido y se llevó el premio con una comisión más alta.
+Después se resolvieron los puzles 67 a 70.
+Esta vez, los ganadores enviaron sus transacciones en privado
+a los mineros, lejos de la cola pública.
+El 28 de julio de este año, un usuario llamado RetiredCoder movió las monedas del puzle 135.
+19 minutos después publicó: «Me llevó unos cinco meses, con 200 GPU».
+Y luego: «Lo dejo, oficialmente».
+E incluso eso solo fue posible porque la clave pública ya era visible.
+El puzle 71 solo muestra su dirección.
+A la velocidad de quienes lo buscan, eso son unos 422 años.
+Una clave real de Bitcoin tiene 256 bits.
+2 elevado a 256 es un número de 78 cifras.
+Las claves de Coldcard tenían unos 40 bits.
+Entonces, ¿hay algo que pueda romper las propias matemáticas?
+El único candidato serio es un ordenador cuántico.
+En abril de este año, un investigador rompió una clave de 15 bits en un ordenador
+cuántico público y ganó un premio de un bitcoin. Las claves de Bitcoin tienen 256 bits.
+Ese espacio de claves era 512 veces mayor que el récord del septiembre anterior.
+El de Bitcoin es mayor por un número de 68 cifras.
+Pero las estimaciones se mueven.
+Un equipo dice que su estimación de los recursos necesarios para el ataque ha bajado un 86%.
+Y unos 6,9 millones de bitcoins están en wallets cuya clave pública ya es visible.
+Serían las primeras en riesgo.
+El 2 de diciembre, las agencias de ciberseguridad de EE. UU. avisaron de que laboratorios de IA
+habían encontrado algo nuevo en criptografía.
+Algunos desarrolladores de Bitcoin trabajan en nuevas firmas
+y planean los primeros borradores para finales de enero.
+No es una ruptura. Pero ya no es cero.
+A la fecha en que se hizo este vídeo,
+ninguna clave de Bitcoin en uso ha sido rota por un ordenador cuántico.
+Mt. Gox. Un archivo copiado. Bitfinex. Una intrusión en la red. Bybit. Un portátil. Binance.
+Un instalador modificado y un trabajo falso.
+Con 15 años de diferencia, el mismo tipo de puerta.
+Coldcard. Una clave débil desde el día en que se creó.
+Y dos veces, un bug en el código. Ambos corregidos en días.
+Miles de millones robados. Y el candado sigue sobre la mesa.
+Nadie lo forzó. Se llevaron las llaves.
+Nada de esto es asesoramiento financiero.
+Es adónde fue realmente el dinero.
+Soy Thomas Archer. Esto es Siphon Files.

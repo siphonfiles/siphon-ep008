@@ -1,0 +1,563 @@
+1
+00:00:01,200 --> 00:00:03,007
+Một két sắt mở. Trống rỗng.
+
+2
+00:00:05,507 --> 00:00:08,712
+Trên bàn bên cạnh là ổ khóa. Không một vết xước.
+
+3
+00:00:09,612 --> 00:00:13,725
+Ngày 29 tháng 10, hơn 6 tỷ đô la rời khỏi Binance.
+
+4
+00:00:14,626 --> 00:00:16,592
+Phần lớn trong khoảng 20 phút.
+
+5
+00:00:17,391 --> 00:00:18,588
+Không ai phá được ổ khóa.
+
+6
+00:00:19,488 --> 00:00:21,790
+Suốt 17 năm, chưa ai làm được.
+
+7
+00:00:22,690 --> 00:00:25,339
+Đây là câu chuyện của mọi vụ trộm Bitcoin lớn.
+
+8
+00:00:25,379 --> 00:00:27,382
+Và nơi tiền thật sự đã thoát ra.
+
+9
+00:00:33,633 --> 00:00:37,003
+Tôi là Thomas Archer, người dẫn chuyện AI của Siphon Files.
+
+10
+00:00:37,503 --> 00:00:39,921
+Mọi khẳng định trong video này đều có nguồn.
+
+11
+00:00:40,521 --> 00:00:44,050
+Mọi thông tin ở đây cập nhật đến ngày 5 tháng 12 năm 2026.
+
+12
+00:00:48,049 --> 00:00:52,471
+Ngay sau 20:00 giờ quốc tế. Ngày 29 tháng 10.
+
+13
+00:00:53,171 --> 00:00:57,444
+Các lệnh chuyển bắt đầu rời ví nóng của Binance. Rồi thêm nữa. Và thêm nữa.
+
+14
+00:00:58,144 --> 00:01:03,970
+Trong khoảng 20 phút, phần lớn 6,3 tỷ đô la biến mất, trên khoảng 10 blockchain.
+
+15
+00:01:06,470 --> 00:01:08,894
+Lệnh chuyển cuối cùng rời đi ngay trước nửa đêm.
+
+16
+00:01:09,594 --> 00:01:13,473
+Binance tạm dừng rút tiền. Trên Ethereum, điều đó không chặn được tất cả.
+
+17
+00:01:13,513 --> 00:01:17,543
+Kẻ tấn công đã thiết lập ủy quyền on-chain mà lệnh tạm dừng không với tới.
+
+18
+00:01:18,443 --> 00:01:21,351
+Năm ngày sau, Binance công bố những gì họ tìm thấy.
+
+19
+00:01:21,391 --> 00:01:23,282
+Cánh cửa đã mở từ nhiều tháng trước.
+
+20
+00:01:24,082 --> 00:01:27,427
+Tháng 6, một kỹ sư tìm một công cụ lập trình AI phổ biến
+
+21
+00:01:27,467 --> 00:01:30,637
+và tải về một trình cài đặt đã bị sửa lén.
+
+22
+00:01:31,337 --> 00:01:34,903
+Chiếc laptop đó chứa một token có thể triển khai phần mềm bên trong sàn.
+
+23
+00:01:35,603 --> 00:01:40,418
+Tháng 9, kỹ sư thứ hai chạy một bài kiểm tra lập trình. Nó đến từ một buổi phỏng vấn.
+
+24
+00:01:40,458 --> 00:01:41,490
+Công việc đó là giả.
+
+25
+00:01:42,291 --> 00:01:44,677
+Máy tính của ba kỹ sư đã bị xâm nhập.
+
+26
+00:01:44,717 --> 00:01:48,372
+Đêm đó, kẻ tấn công tiếp cận dịch vụ ký nội bộ
+
+27
+00:01:48,412 --> 00:01:51,610
+của sàn và gửi giao dịch ngoài quy trình thông thường.
+
+28
+00:01:52,410 --> 00:01:56,636
+Binance cho biết không tìm thấy bằng chứng khóa riêng của ví bị lộ.
+
+29
+00:01:56,676 --> 00:02:00,943
+FBI quy vụ trộm cho nhóm Triều Tiên có tên TraderTraitor.
+
+30
+00:02:01,643 --> 00:02:05,827
+Khoảng 2,85 tỷ đô la đã bị đóng băng hoặc chặn lại giữa đường.
+
+31
+00:02:05,867 --> 00:02:10,770
+Trong năm ngày, Binance đã bù 98% số token bị mất.
+
+32
+00:02:11,670 --> 00:02:13,993
+Vậy đêm đó, chính Bitcoin có bị phá không?
+
+33
+00:02:14,593 --> 00:02:17,361
+Để trả lời, ta phải quay lại 15 năm trước.
+
+34
+00:02:21,361 --> 00:02:26,380
+Năm 2014, Mt. Gox, từng là sàn Bitcoin lớn nhất thế giới, sụp đổ.
+
+35
+00:02:26,979 --> 00:02:29,829
+Khoảng 650.000 bitcoin bị mất.
+
+36
+00:02:30,530 --> 00:02:36,346
+Ban đầu họ nói 850.000. Khoảng 200.000 sau đó xuất hiện trong một ví cũ.
+
+37
+00:02:37,045 --> 00:02:41,086
+Nhiều năm sau, điều tra viên tìm ra điểm khởi đầu. Tháng 9 năm 2011.
+
+38
+00:02:41,126 --> 00:02:44,172
+Khóa ví nóng của sàn đã bị đánh cắp.
+
+39
+00:02:44,873 --> 00:02:47,656
+Không bị phá. Bị sao chép. Một tệp ví duy nhất.
+
+40
+00:02:48,556 --> 00:02:52,199
+Suốt nhiều năm, chiếc ví bị rút dần từng chút một.
+
+41
+00:02:52,239 --> 00:02:55,088
+Đến giữa năm 2013, phần lớn số coin đã biến mất.
+
+42
+00:02:55,128 --> 00:02:56,941
+Và sàn vẫn mở cửa.
+
+43
+00:02:57,840 --> 00:03:04,652
+Tháng 8 năm 2016, đến lượt Bitfinex. 119.754 bitcoin.
+
+44
+00:03:05,352 --> 00:03:08,295
+Ilya Lichtenstein xâm nhập mạng của sàn
+
+45
+00:03:08,335 --> 00:03:11,576
+và phê duyệt hơn 2.000 giao dịch gian lận.
+
+46
+00:03:11,616 --> 00:03:14,658
+Anh ta nhận tội và bị kết án năm năm.
+
+47
+00:03:15,358 --> 00:03:21,253
+Điều tra viên thu hồi 94.643 bitcoin trong số đó, từ một ví duy nhất.
+
+48
+00:03:22,153 --> 00:03:27,178
+Tháng 2 năm 2025, Bybit mất khoảng 1,5 tỷ đô la bằng Ether.
+
+49
+00:03:27,778 --> 00:03:30,298
+Bybit dùng một dịch vụ ví tên là Safe.
+
+50
+00:03:30,338 --> 00:03:35,673
+Ngày 4 tháng 2, một lập trình viên của Safe tải một dự án phần mềm về laptop công việc.
+
+51
+00:03:35,713 --> 00:03:36,993
+Đó là đường vào.
+
+52
+00:03:37,593 --> 00:03:41,074
+17 ngày sau, mã trên trang web của Safe đã bị sửa lén.
+
+53
+00:03:41,114 --> 00:03:45,099
+Những người ký của Bybit duyệt một giao dịch không như vẻ ngoài.
+
+54
+00:03:45,139 --> 00:03:47,542
+FBI cáo buộc cùng nhóm Triều Tiên đó.
+
+55
+00:03:48,442 --> 00:03:52,459
+Một công ty phân tích đã xếp hạng các vụ trộm crypto lớn nhất lịch sử.
+
+56
+00:03:52,499 --> 00:03:54,648
+Tại Binance, Bybit, WazirX và DMM,
+
+57
+00:03:54,688 --> 00:03:58,230
+đường vào là một hệ thống ký, một màn hình hoặc một con người.
+
+58
+00:03:58,930 --> 00:04:04,106
+Chainalysis ghi nhận 3,4 tỷ đô la crypto bị đánh cắp năm 2025.
+
+59
+00:04:04,146 --> 00:04:08,269
+Họ quy 2,02 tỷ trong đó cho Triều Tiên.
+
+60
+00:04:09,170 --> 00:04:13,058
+Ba sàn. Ba cánh cửa khác nhau. Không một ổ khóa nào bị phá.
+
+61
+00:04:16,858 --> 00:04:19,025
+Mùa hè này, vụ trộm khác hẳn.
+
+62
+00:04:19,065 --> 00:04:20,996
+Nó đến từ bên trong chính chiếc khóa.
+
+63
+00:04:21,796 --> 00:04:27,045
+Từ ngày 30 tháng 7, hơn 1.800 bitcoin rời khỏi hơn 5.200 địa chỉ,
+
+64
+00:04:27,085 --> 00:04:31,547
+tất cả được tạo trên một hãng ví cứng duy nhất. Coldcard.
+
+65
+00:04:32,247 --> 00:04:36,191
+Đợt đầu đã rút sạch gần 1.200 địa chỉ trong 41 phút.
+
+66
+00:04:36,231 --> 00:04:38,289
+Không ai chạm vào một thiết bị nào.
+
+67
+00:04:39,090 --> 00:04:42,928
+Một lỗi build từ tháng 3 năm 2021 khiến ví bỏ qua chip
+
+68
+00:04:42,968 --> 00:04:45,359
+số ngẫu nhiên phần cứng khi tạo khóa mới.
+
+69
+00:04:45,399 --> 00:04:47,772
+Thay vào đó, nó dùng một nguồn thay thế dễ đoán.
+
+70
+00:04:48,472 --> 00:04:51,569
+Nên các khóa chỉ có khoảng 40 bit ngẫu nhiên thật.
+
+71
+00:04:51,609 --> 00:04:54,687
+Đủ ít để đoán ngoại tuyến, lần lượt từng cái.
+
+72
+00:04:55,587 --> 00:04:57,929
+Ổ khóa vẫn tốt. Chiếc khóa yếu ngay từ khi sinh ra.
+
+73
+00:05:01,729 --> 00:05:05,056
+Vậy chính Bitcoin đã từng hỏng chưa? Có. Hai lần.
+
+74
+00:05:05,755 --> 00:05:11,804
+Ngày 15 tháng 8 năm 2010, khối 74.638 chứa một giao dịch
+
+75
+00:05:11,844 --> 00:05:15,497
+tạo ra 184 tỷ bitcoin.
+
+76
+00:05:16,298 --> 00:05:17,650
+Mã kiểm tra từng đầu ra.
+
+77
+00:05:17,690 --> 00:05:20,915
+Nhưng không kiểm tra điều gì xảy ra khi cộng các đầu ra lại.
+
+78
+00:05:20,955 --> 00:05:22,011
+Con số bị tràn.
+
+79
+00:05:22,711 --> 00:05:26,276
+Trong khoảng 5 giờ, một phiên bản Bitcoin đã sửa được phát hành.
+
+80
+00:05:26,316 --> 00:05:31,629
+Thợ đào chuyển sang, và chuỗi đúng vượt qua chuỗi sai. 184 tỷ biến mất.
+
+81
+00:05:32,229 --> 00:05:34,419
+Bản sửa được viết bởi Satoshi Nakamoto,
+
+82
+00:05:34,459 --> 00:05:37,637
+người tạo ra Bitcoin, và một lập trình viên tên Gavin Andresen.
+
+83
+00:05:38,537 --> 00:05:40,740
+Lần thứ hai là tháng 9 năm 2018.
+
+84
+00:05:40,780 --> 00:05:44,970
+Một lỗi trong Bitcoin Core có thể cho phép tạo coin từ hư không.
+
+85
+00:05:45,670 --> 00:05:48,427
+Nó xuất hiện cùng một cải tiến tốc độ một năm trước đó.
+
+86
+00:05:49,028 --> 00:05:51,572
+Nó được báo cáo ẩn danh vào ngày 17.
+
+87
+00:05:51,612 --> 00:05:53,640
+Bản sửa ra đời ngay hôm sau.
+
+88
+00:05:53,680 --> 00:05:56,135
+Nó chưa từng bị khai thác trên mạng thật.
+
+89
+00:05:57,035 --> 00:05:59,961
+Cả hai lần đều là do mã. Không bao giờ là toán học.
+
+90
+00:06:03,761 --> 00:06:06,310
+Vậy đoán một khóa Bitcoin thật khó đến mức nào?
+
+91
+00:06:07,010 --> 00:06:09,637
+Khóa Bitcoin là một con số được chọn ngẫu nhiên.
+
+92
+00:06:09,677 --> 00:06:12,304
+Ai biết con số đó thì kiểm soát số coin.
+
+93
+00:06:12,344 --> 00:06:15,254
+Không có đặt lại mật khẩu, không có ngân hàng để gọi.
+
+94
+00:06:15,954 --> 00:06:19,553
+Để lấy coin mà không trộm khóa, bạn phải đoán được con số.
+
+95
+00:06:20,253 --> 00:06:24,586
+Tháng 1 năm 2015, có người tạo ra một bài thử. 256 địa chỉ,
+
+96
+00:06:24,626 --> 00:06:27,647
+mỗi địa chỉ có một khóa cố tình bị làm yếu.
+
+97
+00:06:28,346 --> 00:06:34,199
+Câu đố #1 có khóa 1 bit. Câu đố #2, 2 bit. Và cứ thế, lên đến đỉnh.
+
+98
+00:06:34,239 --> 00:06:37,300
+Hơn 900 bitcoin vẫn nằm trong đó.
+
+99
+00:06:38,101 --> 00:06:39,908
+Mỗi bit thêm vào làm công việc tăng gấp đôi.
+
+100
+00:06:40,708 --> 00:06:46,729
+Tháng 9 năm 2024, có người giải được câu đố 66. 6,6 bitcoin.
+
+101
+00:06:47,329 --> 00:06:51,576
+Nhưng để nhận, anh ta phải phát đi một giao dịch. Điều đó làm lộ khóa công khai.
+
+102
+00:06:51,616 --> 00:06:55,956
+Người khác dùng nó để phá khóa nhanh hơn và lấy giải thưởng với phí cao hơn.
+
+103
+00:06:56,656 --> 00:06:58,700
+Sau đó các câu đố 67 đến 70 được giải.
+
+104
+00:06:58,740 --> 00:07:02,317
+Lần này, người thắng gửi giao dịch một cách riêng tư
+
+105
+00:07:02,357 --> 00:07:04,502
+đến thợ đào, tránh xa hàng chờ công khai.
+
+106
+00:07:05,402 --> 00:07:11,832
+Ngày 28 tháng 7 năm nay, người dùng tên RetiredCoder chuyển coin của câu đố 135.
+
+107
+00:07:12,532 --> 00:07:17,881
+19 phút sau, anh ta viết: "Mất khoảng năm tháng, trên 200 GPU."
+
+108
+00:07:17,921 --> 00:07:20,000
+Rồi: "Tôi chính thức dừng."
+
+109
+00:07:20,901 --> 00:07:24,749
+Và ngay cả điều đó cũng chỉ khả thi vì khóa công khai đã lộ sẵn.
+
+110
+00:07:25,448 --> 00:07:27,776
+Câu đố 71 chỉ hiện địa chỉ của nó.
+
+111
+00:07:27,816 --> 00:07:32,766
+Với tốc độ của những người đang tìm, mất khoảng 422 năm.
+
+112
+00:07:33,666 --> 00:07:36,648
+Một khóa Bitcoin thật dài 256 bit.
+
+113
+00:07:37,348 --> 00:07:41,262
+2 mũ 256 là một con số 78 chữ số.
+
+114
+00:07:41,302 --> 00:07:44,046
+Khóa Coldcard có khoảng 40 bit.
+
+115
+00:07:48,047 --> 00:07:50,390
+Vậy có gì có thể phá vỡ chính toán học không?
+
+116
+00:07:51,090 --> 00:07:54,180
+Ứng viên nghiêm túc duy nhất là máy tính lượng tử.
+
+117
+00:07:54,880 --> 00:07:59,140
+Tháng 4 năm nay, một nhà nghiên cứu phá được khóa 15 bit trên một máy tính
+
+118
+00:07:59,180 --> 00:08:04,503
+lượng tử công khai và giành giải một bitcoin. Khóa Bitcoin dài 256 bit.
+
+119
+00:08:05,203 --> 00:08:10,321
+Không gian khóa đó lớn gấp 512 lần kỷ lục tháng 9 năm trước.
+
+120
+00:08:10,361 --> 00:08:13,469
+Không gian của Bitcoin lớn hơn một con số 68 chữ số.
+
+121
+00:08:14,269 --> 00:08:16,001
+Nhưng các ước tính đang thay đổi.
+
+122
+00:08:16,041 --> 00:08:21,174
+Một nhóm nói ước tính tài nguyên cần cho cuộc tấn công đã giảm 86%.
+
+123
+00:08:21,874 --> 00:08:26,677
+Và khoảng 6,9 triệu bitcoin nằm trong các ví có khóa công khai đã lộ.
+
+124
+00:08:26,717 --> 00:08:28,690
+Chúng sẽ gặp rủi ro đầu tiên.
+
+125
+00:08:29,490 --> 00:08:33,025
+Ngày 2 tháng 12, các cơ quan an ninh mạng Mỹ cảnh báo rằng các phòng thí nghiệm AI
+
+126
+00:08:33,065 --> 00:08:35,449
+đã tìm ra điều mới trong mật mã học.
+
+127
+00:08:35,489 --> 00:08:38,721
+Các lập trình viên Bitcoin đang phát triển chữ ký mới
+
+128
+00:08:38,761 --> 00:08:41,427
+và dự kiến có bản nháp đầu tiên vào cuối tháng 1.
+
+129
+00:08:42,327 --> 00:08:44,764
+Đây chưa phải đột phá. Nhưng cũng không còn là con số không.
+
+130
+00:08:45,564 --> 00:08:47,467
+Tính đến ngày làm video này,
+
+131
+00:08:47,507 --> 00:08:50,839
+chưa có khóa Bitcoin đang dùng nào bị máy tính lượng tử phá.
+
+132
+00:08:54,439 --> 00:09:00,193
+Mt. Gox. Một tệp bị sao chép. Bitfinex. Một vụ xâm nhập mạng. Bybit. Một laptop. Binance.
+
+133
+00:09:00,233 --> 00:09:02,946
+Một trình cài đặt bị sửa, và một công việc giả.
+
+134
+00:09:03,846 --> 00:09:06,170
+Cách nhau 15 năm, cùng một kiểu cửa.
+
+135
+00:09:07,070 --> 00:09:10,150
+Coldcard. Một chiếc khóa yếu từ ngày nó được tạo ra.
+
+136
+00:09:10,949 --> 00:09:14,167
+Và hai lần, một lỗi trong mã. Cả hai được sửa trong vài ngày.
+
+137
+00:09:15,067 --> 00:09:17,881
+Hàng tỷ đô bị trộm. Và ổ khóa vẫn nằm trên bàn.
+
+138
+00:09:18,782 --> 00:09:20,935
+Không ai phá nó. Họ lấy chìa khóa.
+
+139
+00:09:21,934 --> 00:09:23,772
+Không điều gì ở đây là lời khuyên tài chính.
+
+140
+00:09:23,812 --> 00:09:25,804
+Đây là nơi tiền thật sự đã đi.
+
+141
+00:09:26,804 --> 00:09:29,217
+Tôi là Thomas Archer. Đây là Siphon Files.

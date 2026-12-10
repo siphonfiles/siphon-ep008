@@ -1,0 +1,141 @@
+Ein offener Tresor. Leer.
+Daneben auf dem Tisch das Schloss. Kein einziger Kratzer.
+Am 29. Oktober verließen mehr als 6 Milliarden Dollar Binance.
+Das meiste davon in etwa 20 Minuten.
+Niemand knackte das Schloss.
+In 17 Jahren hat das noch nie jemand geschafft.
+Das ist die Geschichte jedes großen Bitcoin-Diebstahls.
+Und davon, wo das Geld wirklich hinausging.
+Ich bin Thomas Archer, der KI-Erzähler von Siphon Files.
+Jede Aussage in diesem Video hat eine Quelle.
+Alles hier entspricht dem Stand vom 5. Dezember 2026.
+Kurz nach 20:00 Uhr Weltzeit. 29. Oktober.
+Überweisungen verlassen die Hot Wallets von Binance. Dann mehr. Und noch mehr.
+In etwa 20 Minuten ist der Großteil von 6,3 Milliarden Dollar weg, über rund 10 Blockchains.
+Die letzte Überweisung geht kurz vor Mitternacht hinaus.
+Binance stoppte die Auszahlungen. Auf Ethereum hielt das nicht alles auf.
+Die Angreifer hatten On-Chain-Delegationen eingerichtet, die der Stopp nicht erreichte.
+Fünf Tage später veröffentlichte Binance, was es gefunden hatte.
+Die Tür war schon Monate vorher aufgegangen.
+Im Juni suchte ein Ingenieur nach einem beliebten KI-Programmierwerkzeug
+und lud ein Installationsprogramm herunter, das heimlich verändert worden war.
+Dieser Laptop enthielt ein Token, mit dem man Software in der Börse ausrollen konnte.
+Im September führte ein zweiter Ingenieur einen Programmiertest aus. Er stammte aus einem Vorstellungsgespräch.
+Die Stelle war gefälscht.
+Die Computer von drei Ingenieuren wurden kompromittiert.
+In jener Nacht erreichten die Angreifer den internen Signierdienst
+der Börse und schickten Transaktionen am normalen Ablauf vorbei.
+Laut Binance gibt es keine Hinweise, dass ein privater Wallet-Schlüssel abgeflossen ist.
+Das FBI schrieb den Diebstahl einer nordkoreanischen Gruppe namens TraderTraitor zu.
+Rund 2,85 Milliarden Dollar wurden eingefroren oder unterwegs abgefangen.
+Innerhalb von fünf Tagen hatte Binance 98% der fehlenden Token ersetzt.
+War Bitcoin selbst in jener Nacht also gebrochen?
+Um das zu beantworten, müssen wir 15 Jahre zurückgehen.
+2014 brach Mt. Gox zusammen, einst die größte Bitcoin-Börse der Welt.
+Rund 650.000 Bitcoin fehlten.
+Zuerst hieß es 850.000. Etwa 200.000 tauchten später in einer alten Wallet wieder auf.
+Jahre später fanden Ermittler heraus, wo es anfing. September 2011.
+Die Schlüssel zur Hot Wallet der Börse waren gestohlen worden.
+Nicht geknackt. Kopiert. Eine einzige Wallet-Datei.
+Jahrelang wurde die Wallet danach geleert, Stück für Stück.
+Mitte 2013 waren die meisten Coins weg.
+Und die Börse war immer noch geöffnet.
+Im August 2016 traf es Bitfinex. 119.754 Bitcoin.
+Ilya Lichtenstein drang in das Netzwerk der Börse ein
+und autorisierte mehr als 2.000 betrügerische Transaktionen.
+Er bekannte sich schuldig und wurde zu fünf Jahren verurteilt.
+Die Ermittler stellten 94.643 dieser Bitcoin sicher, aus einer einzigen Wallet.
+Im Februar 2025 verlor Bybit rund 1,5 Milliarden Dollar, in Ether.
+Bybit nutzte einen Wallet-Dienst namens Safe.
+Am 4. Februar lud ein Entwickler bei Safe ein Softwareprojekt auf seinen Arbeitslaptop.
+Das war der Weg hinein.
+17 Tage später war Code auf der Website von Safe heimlich verändert worden.
+Die Unterzeichner von Bybit genehmigten eine Transaktion, die nicht war, was sie schien.
+Das FBI beschuldigte dieselbe Gruppe aus Nordkorea.
+Eine Analysefirma hat die größten Krypto-Diebstähle der Geschichte gereiht.
+Bei Binance, Bybit, WazirX und DMM
+war der Weg hinein ein Signiersystem, ein Bildschirm oder ein Mensch.
+Chainalysis zählte 2025 gestohlene Krypto im Wert von 3,4 Milliarden Dollar.
+2,02 Milliarden davon schrieb es Nordkorea zu.
+Drei Börsen. Drei verschiedene Türen. Kein einziges gebrochenes Schloss.
+Diesen Sommer sah der Diebstahl anders aus.
+Er kam aus dem Inneren des Schlüssels selbst.
+Ab dem 30. Juli verließen mehr als 1.800 Bitcoin über 5.200 Adressen,
+alle auf einer einzigen Marke von Hardware-Wallets erstellt. Coldcard.
+Die erste Welle leerte fast 1.200 Adressen in 41 Minuten.
+Niemand berührte auch nur ein Gerät.
+Ein Build-Fehler aus dem März 2021 führte dazu, dass die Wallet ihren Hardware-
+Zufallszahlenchip übersprang, wenn sie neue Schlüssel erzeugte.
+Stattdessen nutzte sie einen vorhersagbaren Ersatz.
+Die Schlüssel hatten also nur etwa 40 Bit echten Zufall.
+Wenig genug, um sie offline zu erraten, einen nach dem anderen.
+Das Schloss war intakt. Der Schlüssel war von Anfang an schwach.
+Ist Bitcoin selbst also je gebrochen? Ja. Zweimal.
+Am 15. August 2010 enthielt Block 74.638 eine Transaktion,
+die 184 Milliarden Bitcoin erzeugte.
+Der Code prüfte jeden Ausgang.
+Er prüfte nicht, was passierte, wenn die Ausgänge addiert wurden.
+Die Zahl lief über.
+Innerhalb von etwa 5 Stunden gab es eine reparierte Bitcoin-Version.
+Die Miner wechselten, und die gute Kette überholte die schlechte. Die 184 Milliarden waren weg.
+Die Korrektur schrieben Satoshi Nakamoto,
+der Schöpfer von Bitcoin, und ein Entwickler namens Gavin Andresen.
+Das zweite Mal war im September 2018.
+Ein Fehler in Bitcoin Core hätte es erlaubt, Coins aus dem Nichts zu erzeugen.
+Er kam ein Jahr zuvor mit einem Tempo-Update hinein.
+Er wurde am 17. anonym gemeldet.
+Am nächsten Tag erschien eine Korrektur.
+Im echten Netzwerk wurde er nie ausgenutzt.
+Beide Male war es der Code. Nie die Mathematik.
+Wie schwer ist es, einen echten Bitcoin-Schlüssel zu erraten?
+Ein Bitcoin-Schlüssel ist eine zufällig gewählte Zahl.
+Wer die Zahl kennt, kontrolliert die Coins.
+Kein Passwort-Reset, keine Bank zum Anrufen.
+Um die Coins zu nehmen, ohne den Schlüssel zu stehlen, müsste man die Zahl erraten.
+Im Januar 2015 schuf jemand einen Test. 256 Adressen,
+jede mit einem absichtlich geschwächten Schlüssel.
+Rätsel #1 hatte einen 1-Bit-Schlüssel. Rätsel #2 einen 2-Bit-Schlüssel. Und so weiter, ganz nach oben.
+Mehr als 900 Bitcoin liegen noch darin.
+Jedes zusätzliche Bit verdoppelt die Arbeit.
+Im September 2024 löste jemand Rätsel 66. 6,6 Bitcoin.
+Doch um sie zu holen, musste er eine Transaktion senden. Das legte den öffentlichen Schlüssel offen.
+Jemand anderes knackte damit den Schlüssel schneller und holte sich den Preis mit einer höheren Gebühr.
+Danach wurden die Rätsel 67 bis 70 gelöst.
+Diesmal schickten die Gewinner ihre Transaktionen privat
+an Miner, vorbei an der öffentlichen Warteschlange.
+Am 28. Juli dieses Jahres bewegte ein Nutzer namens RetiredCoder die Coins aus Rätsel 135.
+19 Minuten später schrieb er: „Es hat etwa fünf Monate gedauert, auf 200 GPUs.“
+Dann: „Ich höre auf, offiziell.“
+Und selbst das war nur möglich, weil der öffentliche Schlüssel schon sichtbar war.
+Rätsel 71 zeigt nur seine Adresse.
+Beim Tempo derer, die danach suchen, wären das etwa 422 Jahre.
+Ein echter Bitcoin-Schlüssel hat 256 Bit.
+2 hoch 256 ist eine Zahl mit 78 Stellen.
+Die Coldcard-Schlüssel hatten etwa 40 Bit.
+Gibt es also etwas, das die Mathematik selbst brechen könnte?
+Der einzige ernsthafte Kandidat ist ein Quantencomputer.
+Im April dieses Jahres knackte ein Forscher einen 15-Bit-Schlüssel auf einem öffentlichen
+Quantencomputer und gewann einen Preis von einem Bitcoin. Bitcoin-Schlüssel haben 256 Bit.
+Dieser Schlüsselraum war 512-mal größer als der Rekord vom September davor.
+Der von Bitcoin ist größer, um eine Zahl mit 68 Stellen.
+Aber die Schätzungen bewegen sich.
+Ein Team sagt, seine Schätzung der für den Angriff nötigen Ressourcen sei um 86% gesunken.
+Und rund 6,9 Millionen Bitcoin liegen in Wallets, deren öffentlicher Schlüssel schon sichtbar ist.
+Sie wären als Erste in Gefahr.
+Am 2. Dezember warnten die US-Cyberbehörden, dass KI-Labore
+etwas Neues in der Kryptografie gefunden hätten.
+Einige Bitcoin-Entwickler arbeiten an neuen Signaturen
+und planen erste Entwürfe bis Ende Januar.
+Das ist kein Bruch. Aber es ist nicht mehr null.
+Zum Zeitpunkt, an dem dieses Video entstand,
+wurde kein genutzter Bitcoin-Schlüssel von einem Quantencomputer geknackt.
+Mt. Gox. Eine kopierte Datei. Bitfinex. Ein Einbruch ins Netzwerk. Bybit. Ein Laptop. Binance.
+Ein verändertes Installationsprogramm und eine gefälschte Stelle.
+15 Jahre auseinander, dieselbe Art von Tür.
+Coldcard. Ein Schlüssel, schwach vom Tag seiner Entstehung an.
+Und zweimal ein Fehler im Code. Beide innerhalb von Tagen behoben.
+Milliarden gestohlen. Und das Schloss liegt immer noch auf dem Tisch.
+Niemand hat es geknackt. Sie nahmen die Schlüssel.
+Nichts davon ist eine Finanzberatung.
+So ist das Geld wirklich verschwunden.
+Ich bin Thomas Archer. Das ist Siphon Files.

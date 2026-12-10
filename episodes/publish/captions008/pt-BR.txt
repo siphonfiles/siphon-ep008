@@ -1,0 +1,141 @@
+Um cofre aberto. Vazio.
+Na mesa, ao lado, o cadeado. Nem um arranhão.
+Em 29 de outubro, mais de 6 bilhões de dólares saíram da Binance.
+A maior parte em cerca de 20 minutos.
+Ninguém arrombou o cadeado.
+Em 17 anos, ninguém nunca arrombou.
+Esta é a história de todo grande roubo de Bitcoin.
+E de por onde o dinheiro realmente saiu.
+Eu sou Thomas Archer, o narrador de IA do Siphon Files.
+Cada afirmação deste vídeo tem uma fonte.
+Tudo aqui vale para 5 de dezembro de 2026.
+Pouco depois das 20:00, horário universal. 29 de outubro.
+As transferências começam a sair das hot wallets da Binance. Depois mais. E mais.
+Em cerca de 20 minutos, quase todos os 6,3 bilhões de dólares sumiram, em umas 10 blockchains.
+A última transferência sai pouco antes da meia-noite.
+A Binance pausou os saques. No Ethereum, isso não parou tudo.
+Os atacantes tinham montado delegações on-chain que a pausa não alcançava.
+Cinco dias depois, a Binance publicou o que tinha encontrado.
+A porta tinha sido aberta meses antes.
+Em junho, um engenheiro procurou uma ferramenta popular de programação com IA
+e baixou um instalador que tinha sido modificado em silêncio.
+Aquele notebook tinha um token que podia implantar software dentro da corretora.
+Em setembro, um segundo engenheiro rodou um teste de programação. Veio de uma entrevista de emprego.
+A vaga era falsa.
+Os computadores de três engenheiros foram comprometidos.
+Naquela noite, os atacantes chegaram ao serviço interno de assinatura
+da corretora e enviaram transações fora do processo normal.
+A Binance disse não ter encontrado prova de que alguma chave privada de carteira tivesse vazado.
+O FBI atribuiu o roubo a um grupo norte-coreano conhecido como TraderTraitor.
+Cerca de 2,85 bilhões de dólares foram congelados ou barrados no caminho.
+Em cinco dias, a Binance tinha reposto 98% dos tokens que faltavam.
+Então o próprio Bitcoin foi quebrado naquela noite?
+Para responder, precisamos voltar 15 anos.
+Em 2014, a Mt. Gox, que já foi a maior corretora de Bitcoin do mundo, quebrou.
+Faltavam cerca de 650.000 bitcoins.
+Primeiro ela disse 850.000. Uns 200.000 apareceram depois, numa carteira antiga.
+Anos depois, os investigadores descobriram onde tudo começou. Setembro de 2011.
+As chaves da hot wallet da corretora foram roubadas.
+Não quebradas. Copiadas. Um único arquivo de carteira.
+Por anos, a carteira foi sendo esvaziada, aos poucos.
+Em meados de 2013, a maior parte das moedas já tinha sumido.
+E a corretora continuava aberta.
+Em agosto de 2016, foi a Bitfinex. 119.754 bitcoins.
+Ilya Lichtenstein invadiu a rede da corretora
+e autorizou mais de 2.000 transações fraudulentas.
+Ele se declarou culpado e foi condenado a cinco anos.
+Os investigadores recuperaram 94.643 desses bitcoins, de uma única carteira.
+Em fevereiro de 2025, a Bybit perdeu cerca de 1,5 bilhão de dólares, em Ether.
+A Bybit usava um serviço de carteira chamado Safe.
+Em 4 de fevereiro, um desenvolvedor da Safe baixou um projeto de software no notebook do trabalho.
+Esse foi o caminho de entrada.
+17 dias depois, o código do site da Safe tinha sido alterado em silêncio.
+Os signatários da Bybit aprovaram uma transação que não era o que parecia.
+O FBI culpou o mesmo grupo norte-coreano.
+Uma empresa de análise classificou os maiores roubos cripto da história.
+Na Binance, Bybit, WazirX e DMM,
+o caminho de entrada foi um sistema de assinatura, uma tela ou uma pessoa.
+A Chainalysis contou 3,4 bilhões de dólares roubados em cripto em 2025.
+Atribuiu 2,02 bilhões disso à Coreia do Norte.
+Três corretoras. Três portas diferentes. Nenhum cadeado quebrado.
+Neste verão, o roubo foi diferente.
+Veio de dentro da própria chave.
+A partir de 30 de julho, mais de 1.800 bitcoins saíram de mais de 5.200 endereços,
+todos criados na mesma marca de carteira de hardware. Coldcard.
+A primeira onda esvaziou quase 1.200 endereços em 41 minutos.
+Ninguém tocou em nenhum aparelho.
+Um erro de compilação de março de 2021 fez a carteira pular seu chip de números
+aleatórios ao criar uma chave nova.
+No lugar, usou um substituto previsível.
+Então as chaves tinham só cerca de 40 bits de aleatoriedade real.
+Poucos o bastante para serem adivinhadas offline, uma após a outra.
+O cadeado estava bom. A chave era fraca de nascença.
+Então o próprio Bitcoin já quebrou alguma vez? Sim. Duas vezes.
+Em 15 de agosto de 2010, o bloco 74.638 continha uma transação
+que criou 184 bilhões de bitcoins.
+O código verificava cada saída.
+Não verificava o que acontecia quando as saídas eram somadas.
+O número estourou.
+Em cerca de 5 horas, já havia uma versão corrigida do Bitcoin.
+Os mineradores trocaram, e a cadeia boa ultrapassou a ruim. Os 184 bilhões sumiram.
+A correção foi escrita por Satoshi Nakamoto,
+o criador do Bitcoin, e por um desenvolvedor chamado Gavin Andresen.
+A segunda vez foi em setembro de 2018.
+Um bug no Bitcoin Core poderia ter deixado alguém criar moedas do nada.
+Ele tinha entrado com uma melhoria de velocidade, um ano antes.
+Foi relatado anonimamente no dia 17.
+Uma correção saiu no dia seguinte.
+Nunca foi usado na rede real.
+Nas duas vezes, foi o código. Nunca a matemática.
+Então, quão difícil é adivinhar uma chave real de Bitcoin?
+Uma chave de Bitcoin é um número escolhido ao acaso.
+Quem conhece o número controla as moedas.
+Não há redefinição de senha, nem banco para ligar.
+Para pegar as moedas sem roubar a chave, você teria que adivinhar o número.
+Em janeiro de 2015, alguém criou um teste. 256 endereços,
+cada um com uma chave enfraquecida de propósito.
+O quebra-cabeça #1 tinha uma chave de 1 bit. O #2, de 2 bits. E assim por diante, até o topo.
+Mais de 900 bitcoins ainda estão neles.
+Cada bit a mais dobra o trabalho.
+Em setembro de 2024, alguém resolveu o quebra-cabeça 66. 6,6 bitcoins.
+Mas para resgatar, teve que transmitir uma transação. Isso expôs a chave pública.
+Outra pessoa a usou para quebrar a chave mais rápido e levou o prêmio com uma taxa maior.
+Os quebra-cabeças 67 a 70 foram resolvidos em seguida.
+Desta vez, os vencedores enviaram suas transações em particular
+aos mineradores, longe da fila pública.
+Em 28 de julho deste ano, um usuário chamado RetiredCoder moveu as moedas do quebra-cabeça 135.
+19 minutos depois, ele postou: "Levou uns cinco meses, em 200 GPUs."
+Depois: "Estou saindo, oficialmente."
+E até isso só foi possível porque a chave pública já estava visível.
+O quebra-cabeça 71 mostra só o endereço.
+Na velocidade de quem procura por ele, isso dá cerca de 422 anos.
+Uma chave real de Bitcoin tem 256 bits.
+2 elevado a 256 é um número com 78 dígitos.
+As chaves da Coldcard tinham cerca de 40 bits.
+Então existe algo que poderia quebrar a própria matemática?
+O único candidato sério é um computador quântico.
+Em abril deste ano, um pesquisador quebrou uma chave de 15 bits num computador
+quântico público e ganhou um prêmio de um bitcoin. As chaves do Bitcoin têm 256 bits.
+Esse espaço de chaves era 512 vezes maior que o recorde do setembro anterior.
+O do Bitcoin é maior por um número de 68 dígitos.
+Mas as estimativas estão mudando.
+Uma equipe diz que sua estimativa dos recursos necessários para o ataque caiu 86%.
+E cerca de 6,9 milhões de bitcoins estão em carteiras cuja chave pública já é visível.
+Seriam as primeiras em risco.
+Em 2 de dezembro, as agências cibernéticas dos EUA alertaram que laboratórios de IA
+tinham encontrado algo novo em criptografia.
+Alguns desenvolvedores do Bitcoin trabalham em novas assinaturas
+e planejam os primeiros rascunhos até o fim de janeiro.
+Isso não é uma quebra. Mas já não é zero.
+Na data em que este vídeo foi feito,
+nenhuma chave de Bitcoin em uso foi quebrada por um computador quântico.
+Mt. Gox. Um arquivo copiado. Bitfinex. Uma invasão de rede. Bybit. Um notebook. Binance.
+Um instalador modificado e uma vaga falsa.
+Com 15 anos de diferença, o mesmo tipo de porta.
+Coldcard. Uma chave fraca desde o dia em que foi criada.
+E duas vezes, um bug no código. Ambos corrigidos em dias.
+Bilhões roubados. E o cadeado continua na mesa.
+Ninguém o arrombou. Eles pegaram as chaves.
+Nada disso é conselho financeiro.
+É para onde o dinheiro realmente foi.
+Eu sou Thomas Archer. Este é o Siphon Files.

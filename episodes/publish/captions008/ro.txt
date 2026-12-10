@@ -1,0 +1,141 @@
+Un seif deschis. Gol.
+Pe masă, lângă el, lacătul. Nicio zgârietură pe el.
+Pe 29 octombrie, peste 6 miliarde $ au plecat din Binance.
+Cea mai mare parte în vreo 20 de minute.
+Nimeni n-a spart lacătul.
+În 17 ani, nimeni n-a reușit vreodată.
+Aceasta e povestea fiecărui mare furt de Bitcoin.
+Și a locului pe unde au ieșit, de fapt, banii.
+Sunt Thomas Archer, naratorul AI al Siphon Files.
+Fiecare afirmație din acest video are o sursă.
+Totul de aici e valabil la 5 decembrie 2026.
+Puțin după ora 20:00, ora universală. 29 octombrie.
+Transferurile încep să plece din portofelele fierbinți ale Binance. Apoi mai multe. Și mai multe.
+În vreo 20 de minute, cea mai mare parte din 6,3 miliarde $ a dispărut, pe vreo 10 blockchain-uri.
+Ultimul transfer pleacă puțin înainte de miezul nopții.
+Binance a oprit retragerile. Pe Ethereum, asta n-a oprit totul.
+Atacatorii pregătiseră delegări on-chain la care oprirea nu ajungea.
+Cinci zile mai târziu, Binance a publicat ce găsise.
+Ușa se deschisese cu luni înainte.
+În iunie, un inginer a căutat o unealtă AI populară pentru programare
+și a descărcat un program de instalare modificat pe ascuns.
+Laptopul acela avea un token care putea instala software în interiorul bursei.
+În septembrie, un al doilea inginer a rulat un test de programare. Venea de la un interviu de angajare.
+Postul era fals.
+Calculatoarele a trei ingineri au fost compromise.
+În acea noapte, atacatorii au ajuns la serviciul intern de semnare
+al bursei și au trimis tranzacții în afara procesului normal.
+Binance a spus că nu a găsit nicio dovadă că vreo cheie privată de portofel ar fi scăpat.
+FBI a atribuit furtul unui grup nord-coreean cunoscut ca TraderTraitor.
+Cam 2,85 miliarde $ au fost înghețate sau oprite pe drum.
+În cinci zile, Binance înlocuise 98% din tokenurile lipsă.
+Deci a fost spart Bitcoin însuși în noaptea aceea?
+Ca să răspundem, trebuie să ne întoarcem 15 ani în urmă.
+În 2014, Mt. Gox, cândva cea mai mare bursă de Bitcoin din lume, s-a prăbușit.
+Lipseau cam 650.000 de bitcoini.
+La început spusese 850.000. Cam 200.000 au apărut mai târziu, într-un portofel vechi.
+Ani mai târziu, anchetatorii au aflat unde a început totul. Septembrie 2011.
+Cheile portofelului fierbinte al bursei fuseseră furate.
+Nu sparte. Copiate. Un singur fișier de portofel.
+Ani de zile după aceea, portofelul a fost golit, puțin câte puțin.
+Pe la mijlocul lui 2013, majoritatea monedelor dispăruseră.
+Și bursa era încă deschisă.
+În august 2016 a fost Bitfinex. 119.754 de bitcoini.
+Ilya Lichtenstein a pătruns în rețeaua bursei
+și a autorizat peste 2.000 de tranzacții frauduloase.
+A pledat vinovat și a fost condamnat la cinci ani.
+Anchetatorii au recuperat 94.643 dintre acei bitcoini, dintr-un singur portofel.
+În februarie 2025, Bybit a pierdut cam 1,5 miliarde $, în Ether.
+Bybit folosea un serviciu de portofel numit Safe.
+Pe 4 februarie, un dezvoltator de la Safe a descărcat un proiect software pe laptopul de serviciu.
+Acela a fost drumul de intrare.
+17 zile mai târziu, codul de pe site-ul Safe fusese schimbat pe ascuns.
+Semnatarii Bybit au aprobat o tranzacție care nu era ce părea.
+FBI a dat vina pe același grup nord-coreean.
+O firmă de analiză a clasat cele mai mari furturi crypto din istorie.
+La Binance, Bybit, WazirX și DMM,
+drumul de intrare a fost un sistem de semnare, un ecran sau un om.
+Chainalysis a numărat 3,4 miliarde $ furate în crypto în 2025.
+A atribuit 2,02 miliarde $ din ele Coreei de Nord.
+Trei burse. Trei uși diferite. Niciun lacăt spart.
+Vara aceasta, furtul a arătat altfel.
+A venit din interiorul cheii înseși.
+Din 30 iulie, peste 1.800 de bitcoini au plecat din peste 5.200 de adrese,
+toate create pe o singură marcă de portofel hardware. Coldcard.
+Primul val a golit aproape 1.200 de adrese în 41 de minute.
+Nimeni n-a atins vreun dispozitiv.
+O eroare de compilare din martie 2021 a făcut portofelul să sară peste cipul
+hardware de numere aleatoare când crea o cheie nouă.
+A folosit în schimb un înlocuitor previzibil.
+Așa că cheile aveau doar cam 40 de biți de aleatoriu real.
+Destul de puțini ca să fie ghicite offline, una după alta.
+Lacătul era în regulă. Cheia era slabă din naștere.
+Deci s-a stricat vreodată Bitcoin însuși? Da. De două ori.
+Pe 15 august 2010, blocul 74.638 conținea o tranzacție
+care a creat 184 de miliarde de bitcoini.
+Codul verifica fiecare ieșire.
+Nu verifica ce se întâmpla când ieșirile erau adunate.
+Numărul a depășit limita.
+În vreo 5 ore, apăruse o versiune reparată de Bitcoin.
+Minerii au trecut pe ea, iar lanțul bun l-a depășit pe cel rău. Cele 184 de miliarde dispăruseră.
+Reparația a fost scrisă de Satoshi Nakamoto,
+creatorul Bitcoin, și de un dezvoltator pe nume Gavin Andresen.
+A doua oară a fost în septembrie 2018.
+Un bug din Bitcoin Core ar fi putut lăsa pe cineva să creeze monede din nimic.
+Intrase odată cu o îmbunătățire de viteză, cu un an înainte.
+A fost raportat anonim pe 17.
+O reparație a apărut a doua zi.
+N-a fost folosit niciodată pe rețeaua reală.
+De ambele dăți a fost codul. Niciodată matematica.
+Deci cât de greu e să ghicești o cheie Bitcoin reală?
+O cheie Bitcoin e un număr ales la întâmplare.
+Cine știe numărul controlează monedele.
+Nu există resetare de parolă și nicio bancă de sunat.
+Ca să iei monedele fără să furi cheia, ar trebui să ghicești numărul.
+În ianuarie 2015, cineva a creat un test. 256 de adrese,
+fiecare cu o cheie slăbită intenționat.
+Puzzle-ul #1 avea o cheie de 1 bit. Puzzle-ul #2, o cheie de 2 biți. Și tot așa, până sus.
+În ele stau încă peste 900 de bitcoini.
+Fiecare bit în plus dublează munca.
+În septembrie 2024, cineva a rezolvat puzzle-ul 66. 6,6 bitcoini.
+Dar ca să-i ia, a trebuit să trimită o tranzacție în rețea. Asta a expus cheia publică.
+Altcineva a folosit-o ca să spargă cheia mai repede și a luat premiul cu un comision mai mare.
+Puzzle-urile 67 până la 70 au fost rezolvate apoi.
+De data asta, câștigătorii și-au trimis tranzacțiile direct
+la mineri, departe de coada publică.
+Pe 28 iulie anul acesta, un utilizator numit RetiredCoder a mutat monedele din puzzle-ul 135.
+19 minute mai târziu a scris: „Mi-a luat cam cinci luni, pe 200 de GPU-uri.”
+Apoi: „Mă retrag, oficial.”
+Și chiar și asta a fost posibil doar pentru că cheia publică era deja vizibilă.
+Puzzle-ul 71 își arată doar adresa.
+La viteza celor care îl caută, asta înseamnă cam 422 de ani.
+O cheie Bitcoin reală are 256 de biți.
+2 la puterea 256 e un număr lung de 78 de cifre.
+Cheile Coldcard aveau cam 40 de biți.
+Deci există ceva care ar putea sparge matematica însăși?
+Singurul candidat serios e calculatorul cuantic.
+În aprilie anul acesta, un cercetător a spart o cheie de 15 biți pe un
+calculator cuantic public și a câștigat un premiu de un bitcoin. Cheile Bitcoin au 256 de biți.
+Spațiul acelei chei era de 512 ori mai mare decât recordul din septembrie anterior.
+Al Bitcoin e mai mare cu un număr de 68 de cifre.
+Dar estimările se mișcă.
+O echipă spune că estimarea ei pentru resursele necesare atacului a scăzut cu 86%.
+Și cam 6,9 milioane de bitcoini stau în portofele a căror cheie publică e deja vizibilă.
+Acelea ar fi primele în pericol.
+Pe 2 decembrie, agențiile cibernetice americane au avertizat că laboratoare AI
+au găsit ceva nou în criptografie.
+Unii dezvoltatori Bitcoin lucrează la semnături noi
+și plănuiesc primele schițe până la sfârșitul lui ianuarie.
+Nu e o spargere. Dar nu mai e zero.
+La data la care a fost făcut acest video,
+nicio cheie Bitcoin în uz n-a fost spartă de un calculator cuantic.
+Mt. Gox. Un fișier copiat. Bitfinex. O intrare în rețea. Bybit. Un laptop. Binance.
+Un program de instalare modificat și un post fals.
+La 15 ani distanță, același fel de ușă.
+Coldcard. O cheie slabă din ziua în care a fost făcută.
+Și de două ori, un bug în cod. Ambele reparate în câteva zile.
+Miliarde furate. Și lacătul e tot pe masă.
+Nimeni nu l-a spart. Au luat cheile.
+Nimic din toate acestea nu e sfat financiar.
+E locul unde au ajuns, de fapt, banii.
+Sunt Thomas Archer. Acesta e Siphon Files.

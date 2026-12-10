@@ -1,0 +1,563 @@
+1
+00:00:01,200 --> 00:00:03,007
+Un seif deschis. Gol.
+
+2
+00:00:05,507 --> 00:00:08,712
+Pe masă, lângă el, lacătul. Nicio zgârietură pe el.
+
+3
+00:00:09,612 --> 00:00:13,725
+Pe 29 octombrie, peste 6 miliarde $ au plecat din Binance.
+
+4
+00:00:14,626 --> 00:00:16,592
+Cea mai mare parte în vreo 20 de minute.
+
+5
+00:00:17,391 --> 00:00:18,588
+Nimeni n-a spart lacătul.
+
+6
+00:00:19,488 --> 00:00:21,790
+În 17 ani, nimeni n-a reușit vreodată.
+
+7
+00:00:22,690 --> 00:00:25,339
+Aceasta e povestea fiecărui mare furt de Bitcoin.
+
+8
+00:00:25,379 --> 00:00:27,382
+Și a locului pe unde au ieșit, de fapt, banii.
+
+9
+00:00:33,633 --> 00:00:37,003
+Sunt Thomas Archer, naratorul AI al Siphon Files.
+
+10
+00:00:37,503 --> 00:00:39,921
+Fiecare afirmație din acest video are o sursă.
+
+11
+00:00:40,521 --> 00:00:44,050
+Totul de aici e valabil la 5 decembrie 2026.
+
+12
+00:00:48,049 --> 00:00:52,471
+Puțin după ora 20:00, ora universală. 29 octombrie.
+
+13
+00:00:53,171 --> 00:00:57,444
+Transferurile încep să plece din portofelele fierbinți ale Binance. Apoi mai multe. Și mai multe.
+
+14
+00:00:58,144 --> 00:01:03,970
+În vreo 20 de minute, cea mai mare parte din 6,3 miliarde $ a dispărut, pe vreo 10 blockchain-uri.
+
+15
+00:01:06,470 --> 00:01:08,894
+Ultimul transfer pleacă puțin înainte de miezul nopții.
+
+16
+00:01:09,594 --> 00:01:13,473
+Binance a oprit retragerile. Pe Ethereum, asta n-a oprit totul.
+
+17
+00:01:13,513 --> 00:01:17,543
+Atacatorii pregătiseră delegări on-chain la care oprirea nu ajungea.
+
+18
+00:01:18,443 --> 00:01:21,351
+Cinci zile mai târziu, Binance a publicat ce găsise.
+
+19
+00:01:21,391 --> 00:01:23,282
+Ușa se deschisese cu luni înainte.
+
+20
+00:01:24,082 --> 00:01:27,427
+În iunie, un inginer a căutat o unealtă AI populară pentru programare
+
+21
+00:01:27,467 --> 00:01:30,637
+și a descărcat un program de instalare modificat pe ascuns.
+
+22
+00:01:31,337 --> 00:01:34,903
+Laptopul acela avea un token care putea instala software în interiorul bursei.
+
+23
+00:01:35,603 --> 00:01:40,418
+În septembrie, un al doilea inginer a rulat un test de programare. Venea de la un interviu de angajare.
+
+24
+00:01:40,458 --> 00:01:41,490
+Postul era fals.
+
+25
+00:01:42,291 --> 00:01:44,677
+Calculatoarele a trei ingineri au fost compromise.
+
+26
+00:01:44,717 --> 00:01:48,372
+În acea noapte, atacatorii au ajuns la serviciul intern de semnare
+
+27
+00:01:48,412 --> 00:01:51,610
+al bursei și au trimis tranzacții în afara procesului normal.
+
+28
+00:01:52,410 --> 00:01:56,636
+Binance a spus că nu a găsit nicio dovadă că vreo cheie privată de portofel ar fi scăpat.
+
+29
+00:01:56,676 --> 00:02:00,943
+FBI a atribuit furtul unui grup nord-coreean cunoscut ca TraderTraitor.
+
+30
+00:02:01,643 --> 00:02:05,827
+Cam 2,85 miliarde $ au fost înghețate sau oprite pe drum.
+
+31
+00:02:05,867 --> 00:02:10,770
+În cinci zile, Binance înlocuise 98% din tokenurile lipsă.
+
+32
+00:02:11,670 --> 00:02:13,993
+Deci a fost spart Bitcoin însuși în noaptea aceea?
+
+33
+00:02:14,593 --> 00:02:17,361
+Ca să răspundem, trebuie să ne întoarcem 15 ani în urmă.
+
+34
+00:02:21,361 --> 00:02:26,380
+În 2014, Mt. Gox, cândva cea mai mare bursă de Bitcoin din lume, s-a prăbușit.
+
+35
+00:02:26,979 --> 00:02:29,829
+Lipseau cam 650.000 de bitcoini.
+
+36
+00:02:30,530 --> 00:02:36,346
+La început spusese 850.000. Cam 200.000 au apărut mai târziu, într-un portofel vechi.
+
+37
+00:02:37,045 --> 00:02:41,086
+Ani mai târziu, anchetatorii au aflat unde a început totul. Septembrie 2011.
+
+38
+00:02:41,126 --> 00:02:44,172
+Cheile portofelului fierbinte al bursei fuseseră furate.
+
+39
+00:02:44,873 --> 00:02:47,656
+Nu sparte. Copiate. Un singur fișier de portofel.
+
+40
+00:02:48,556 --> 00:02:52,199
+Ani de zile după aceea, portofelul a fost golit, puțin câte puțin.
+
+41
+00:02:52,239 --> 00:02:55,088
+Pe la mijlocul lui 2013, majoritatea monedelor dispăruseră.
+
+42
+00:02:55,128 --> 00:02:56,941
+Și bursa era încă deschisă.
+
+43
+00:02:57,840 --> 00:03:04,652
+În august 2016 a fost Bitfinex. 119.754 de bitcoini.
+
+44
+00:03:05,352 --> 00:03:08,295
+Ilya Lichtenstein a pătruns în rețeaua bursei
+
+45
+00:03:08,335 --> 00:03:11,576
+și a autorizat peste 2.000 de tranzacții frauduloase.
+
+46
+00:03:11,616 --> 00:03:14,658
+A pledat vinovat și a fost condamnat la cinci ani.
+
+47
+00:03:15,358 --> 00:03:21,253
+Anchetatorii au recuperat 94.643 dintre acei bitcoini, dintr-un singur portofel.
+
+48
+00:03:22,153 --> 00:03:27,178
+În februarie 2025, Bybit a pierdut cam 1,5 miliarde $, în Ether.
+
+49
+00:03:27,778 --> 00:03:30,298
+Bybit folosea un serviciu de portofel numit Safe.
+
+50
+00:03:30,338 --> 00:03:35,673
+Pe 4 februarie, un dezvoltator de la Safe a descărcat un proiect software pe laptopul de serviciu.
+
+51
+00:03:35,713 --> 00:03:36,993
+Acela a fost drumul de intrare.
+
+52
+00:03:37,593 --> 00:03:41,074
+17 zile mai târziu, codul de pe site-ul Safe fusese schimbat pe ascuns.
+
+53
+00:03:41,114 --> 00:03:45,099
+Semnatarii Bybit au aprobat o tranzacție care nu era ce părea.
+
+54
+00:03:45,139 --> 00:03:47,542
+FBI a dat vina pe același grup nord-coreean.
+
+55
+00:03:48,442 --> 00:03:52,459
+O firmă de analiză a clasat cele mai mari furturi crypto din istorie.
+
+56
+00:03:52,499 --> 00:03:54,648
+La Binance, Bybit, WazirX și DMM,
+
+57
+00:03:54,688 --> 00:03:58,230
+drumul de intrare a fost un sistem de semnare, un ecran sau un om.
+
+58
+00:03:58,930 --> 00:04:04,106
+Chainalysis a numărat 3,4 miliarde $ furate în crypto în 2025.
+
+59
+00:04:04,146 --> 00:04:08,269
+A atribuit 2,02 miliarde $ din ele Coreei de Nord.
+
+60
+00:04:09,170 --> 00:04:13,058
+Trei burse. Trei uși diferite. Niciun lacăt spart.
+
+61
+00:04:16,858 --> 00:04:19,025
+Vara aceasta, furtul a arătat altfel.
+
+62
+00:04:19,065 --> 00:04:20,996
+A venit din interiorul cheii înseși.
+
+63
+00:04:21,796 --> 00:04:27,045
+Din 30 iulie, peste 1.800 de bitcoini au plecat din peste 5.200 de adrese,
+
+64
+00:04:27,085 --> 00:04:31,547
+toate create pe o singură marcă de portofel hardware. Coldcard.
+
+65
+00:04:32,247 --> 00:04:36,191
+Primul val a golit aproape 1.200 de adrese în 41 de minute.
+
+66
+00:04:36,231 --> 00:04:38,289
+Nimeni n-a atins vreun dispozitiv.
+
+67
+00:04:39,090 --> 00:04:42,928
+O eroare de compilare din martie 2021 a făcut portofelul să sară peste cipul
+
+68
+00:04:42,968 --> 00:04:45,359
+hardware de numere aleatoare când crea o cheie nouă.
+
+69
+00:04:45,399 --> 00:04:47,772
+A folosit în schimb un înlocuitor previzibil.
+
+70
+00:04:48,472 --> 00:04:51,569
+Așa că cheile aveau doar cam 40 de biți de aleatoriu real.
+
+71
+00:04:51,609 --> 00:04:54,687
+Destul de puțini ca să fie ghicite offline, una după alta.
+
+72
+00:04:55,587 --> 00:04:57,929
+Lacătul era în regulă. Cheia era slabă din naștere.
+
+73
+00:05:01,729 --> 00:05:05,056
+Deci s-a stricat vreodată Bitcoin însuși? Da. De două ori.
+
+74
+00:05:05,755 --> 00:05:11,804
+Pe 15 august 2010, blocul 74.638 conținea o tranzacție
+
+75
+00:05:11,844 --> 00:05:15,497
+care a creat 184 de miliarde de bitcoini.
+
+76
+00:05:16,298 --> 00:05:17,650
+Codul verifica fiecare ieșire.
+
+77
+00:05:17,690 --> 00:05:20,915
+Nu verifica ce se întâmpla când ieșirile erau adunate.
+
+78
+00:05:20,955 --> 00:05:22,011
+Numărul a depășit limita.
+
+79
+00:05:22,711 --> 00:05:26,276
+În vreo 5 ore, apăruse o versiune reparată de Bitcoin.
+
+80
+00:05:26,316 --> 00:05:31,629
+Minerii au trecut pe ea, iar lanțul bun l-a depășit pe cel rău. Cele 184 de miliarde dispăruseră.
+
+81
+00:05:32,229 --> 00:05:34,419
+Reparația a fost scrisă de Satoshi Nakamoto,
+
+82
+00:05:34,459 --> 00:05:37,637
+creatorul Bitcoin, și de un dezvoltator pe nume Gavin Andresen.
+
+83
+00:05:38,537 --> 00:05:40,740
+A doua oară a fost în septembrie 2018.
+
+84
+00:05:40,780 --> 00:05:44,970
+Un bug din Bitcoin Core ar fi putut lăsa pe cineva să creeze monede din nimic.
+
+85
+00:05:45,670 --> 00:05:48,427
+Intrase odată cu o îmbunătățire de viteză, cu un an înainte.
+
+86
+00:05:49,028 --> 00:05:51,572
+A fost raportat anonim pe 17.
+
+87
+00:05:51,612 --> 00:05:53,640
+O reparație a apărut a doua zi.
+
+88
+00:05:53,680 --> 00:05:56,135
+N-a fost folosit niciodată pe rețeaua reală.
+
+89
+00:05:57,035 --> 00:05:59,961
+De ambele dăți a fost codul. Niciodată matematica.
+
+90
+00:06:03,761 --> 00:06:06,310
+Deci cât de greu e să ghicești o cheie Bitcoin reală?
+
+91
+00:06:07,010 --> 00:06:09,637
+O cheie Bitcoin e un număr ales la întâmplare.
+
+92
+00:06:09,677 --> 00:06:12,304
+Cine știe numărul controlează monedele.
+
+93
+00:06:12,344 --> 00:06:15,254
+Nu există resetare de parolă și nicio bancă de sunat.
+
+94
+00:06:15,954 --> 00:06:19,553
+Ca să iei monedele fără să furi cheia, ar trebui să ghicești numărul.
+
+95
+00:06:20,253 --> 00:06:24,586
+În ianuarie 2015, cineva a creat un test. 256 de adrese,
+
+96
+00:06:24,626 --> 00:06:27,647
+fiecare cu o cheie slăbită intenționat.
+
+97
+00:06:28,346 --> 00:06:34,199
+Puzzle-ul #1 avea o cheie de 1 bit. Puzzle-ul #2, o cheie de 2 biți. Și tot așa, până sus.
+
+98
+00:06:34,239 --> 00:06:37,300
+În ele stau încă peste 900 de bitcoini.
+
+99
+00:06:38,101 --> 00:06:39,908
+Fiecare bit în plus dublează munca.
+
+100
+00:06:40,708 --> 00:06:46,729
+În septembrie 2024, cineva a rezolvat puzzle-ul 66. 6,6 bitcoini.
+
+101
+00:06:47,329 --> 00:06:51,576
+Dar ca să-i ia, a trebuit să trimită o tranzacție în rețea. Asta a expus cheia publică.
+
+102
+00:06:51,616 --> 00:06:55,956
+Altcineva a folosit-o ca să spargă cheia mai repede și a luat premiul cu un comision mai mare.
+
+103
+00:06:56,656 --> 00:06:58,700
+Puzzle-urile 67 până la 70 au fost rezolvate apoi.
+
+104
+00:06:58,740 --> 00:07:02,317
+De data asta, câștigătorii și-au trimis tranzacțiile direct
+
+105
+00:07:02,357 --> 00:07:04,502
+la mineri, departe de coada publică.
+
+106
+00:07:05,402 --> 00:07:11,832
+Pe 28 iulie anul acesta, un utilizator numit RetiredCoder a mutat monedele din puzzle-ul 135.
+
+107
+00:07:12,532 --> 00:07:17,881
+19 minute mai târziu a scris: „Mi-a luat cam cinci luni, pe 200 de GPU-uri.”
+
+108
+00:07:17,921 --> 00:07:20,000
+Apoi: „Mă retrag, oficial.”
+
+109
+00:07:20,901 --> 00:07:24,749
+Și chiar și asta a fost posibil doar pentru că cheia publică era deja vizibilă.
+
+110
+00:07:25,448 --> 00:07:27,776
+Puzzle-ul 71 își arată doar adresa.
+
+111
+00:07:27,816 --> 00:07:32,766
+La viteza celor care îl caută, asta înseamnă cam 422 de ani.
+
+112
+00:07:33,666 --> 00:07:36,648
+O cheie Bitcoin reală are 256 de biți.
+
+113
+00:07:37,348 --> 00:07:41,262
+2 la puterea 256 e un număr lung de 78 de cifre.
+
+114
+00:07:41,302 --> 00:07:44,046
+Cheile Coldcard aveau cam 40 de biți.
+
+115
+00:07:48,047 --> 00:07:50,390
+Deci există ceva care ar putea sparge matematica însăși?
+
+116
+00:07:51,090 --> 00:07:54,180
+Singurul candidat serios e calculatorul cuantic.
+
+117
+00:07:54,880 --> 00:07:59,140
+În aprilie anul acesta, un cercetător a spart o cheie de 15 biți pe un
+
+118
+00:07:59,180 --> 00:08:04,503
+calculator cuantic public și a câștigat un premiu de un bitcoin. Cheile Bitcoin au 256 de biți.
+
+119
+00:08:05,203 --> 00:08:10,321
+Spațiul acelei chei era de 512 ori mai mare decât recordul din septembrie anterior.
+
+120
+00:08:10,361 --> 00:08:13,469
+Al Bitcoin e mai mare cu un număr de 68 de cifre.
+
+121
+00:08:14,269 --> 00:08:16,001
+Dar estimările se mișcă.
+
+122
+00:08:16,041 --> 00:08:21,174
+O echipă spune că estimarea ei pentru resursele necesare atacului a scăzut cu 86%.
+
+123
+00:08:21,874 --> 00:08:26,677
+Și cam 6,9 milioane de bitcoini stau în portofele a căror cheie publică e deja vizibilă.
+
+124
+00:08:26,717 --> 00:08:28,690
+Acelea ar fi primele în pericol.
+
+125
+00:08:29,490 --> 00:08:33,025
+Pe 2 decembrie, agențiile cibernetice americane au avertizat că laboratoare AI
+
+126
+00:08:33,065 --> 00:08:35,449
+au găsit ceva nou în criptografie.
+
+127
+00:08:35,489 --> 00:08:38,721
+Unii dezvoltatori Bitcoin lucrează la semnături noi
+
+128
+00:08:38,761 --> 00:08:41,427
+și plănuiesc primele schițe până la sfârșitul lui ianuarie.
+
+129
+00:08:42,327 --> 00:08:44,764
+Nu e o spargere. Dar nu mai e zero.
+
+130
+00:08:45,564 --> 00:08:47,467
+La data la care a fost făcut acest video,
+
+131
+00:08:47,507 --> 00:08:50,839
+nicio cheie Bitcoin în uz n-a fost spartă de un calculator cuantic.
+
+132
+00:08:54,439 --> 00:09:00,193
+Mt. Gox. Un fișier copiat. Bitfinex. O intrare în rețea. Bybit. Un laptop. Binance.
+
+133
+00:09:00,233 --> 00:09:02,946
+Un program de instalare modificat și un post fals.
+
+134
+00:09:03,846 --> 00:09:06,170
+La 15 ani distanță, același fel de ușă.
+
+135
+00:09:07,070 --> 00:09:10,150
+Coldcard. O cheie slabă din ziua în care a fost făcută.
+
+136
+00:09:10,949 --> 00:09:14,167
+Și de două ori, un bug în cod. Ambele reparate în câteva zile.
+
+137
+00:09:15,067 --> 00:09:17,881
+Miliarde furate. Și lacătul e tot pe masă.
+
+138
+00:09:18,782 --> 00:09:20,935
+Nimeni nu l-a spart. Au luat cheile.
+
+139
+00:09:21,934 --> 00:09:23,772
+Nimic din toate acestea nu e sfat financiar.
+
+140
+00:09:23,812 --> 00:09:25,804
+E locul unde au ajuns, de fapt, banii.
+
+141
+00:09:26,804 --> 00:09:29,217
+Sunt Thomas Archer. Acesta e Siphon Files.

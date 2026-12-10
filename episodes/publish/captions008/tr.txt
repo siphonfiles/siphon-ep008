@@ -1,0 +1,141 @@
+Açık bir kasa. Boş.
+Yanındaki masada asma kilit. Tek bir çizik yok.
+29 Ekim'de Binance'ten 6 milyar dolardan fazlası çıktı.
+Çoğu yaklaşık 20 dakikada.
+Kimse kilidi açmadı.
+17 yıldır kimse açamadı.
+Bu, her büyük Bitcoin hırsızlığının hikâyesi.
+Ve paranın gerçekte nereden çıktığının.
+Ben Thomas Archer, Siphon Files'ın yapay zekâ anlatıcısıyım.
+Bu videodaki her iddianın bir kaynağı var.
+Buradaki her şey 5 Aralık 2026 itibarıyla günceldir.
+Evrensel saatle 20:00'den hemen sonra. 29 Ekim.
+Transferler Binance'in sıcak cüzdanlarından çıkmaya başlıyor. Sonra başkaları. Ve başkaları.
+Yaklaşık 20 dakikada 6,3 milyar doların çoğu, yaklaşık 10 blokzincirinde kayboldu.
+Son transfer gece yarısından hemen önce çıkıyor.
+Binance çekimleri durdurdu. Ethereum'da bu her şeyi durdurmadı.
+Saldırganlar, durdurmanın ulaşamadığı zincir üstü yetkilendirmeler kurmuştu.
+Beş gün sonra Binance bulduklarını yayımladı.
+Kapı aylar önce açılmıştı.
+Haziranda bir mühendis popüler bir yapay zekâ kodlama aracı aradı
+ve gizlice değiştirilmiş bir yükleyici indirdi.
+O dizüstünde, borsaya yazılım dağıtabilen bir anahtar vardı.
+Eylülde ikinci bir mühendis bir kodlama testi çalıştırdı. Bir iş görüşmesinden gelmişti.
+İş sahteydi.
+Üç mühendisin bilgisayarı ele geçirildi.
+O gece saldırganlar borsanın iç imzalama
+hizmetine ulaştı ve normal süreç dışında işlemler gönderdi.
+Binance, bir cüzdan özel anahtarının sızdığına dair kanıt bulmadığını söyledi.
+FBI hırsızlığı TraderTraitor adlı Kuzey Koreli bir gruba bağladı.
+Yaklaşık 2,85 milyar dolar donduruldu ya da yolda durduruldu.
+Beş gün içinde Binance eksik token'ların %98'ini yerine koymuştu.
+Peki o gece Bitcoin'in kendisi kırıldı mı?
+Cevap için 15 yıl geriye gitmemiz gerekiyor.
+2014'te bir zamanlar dünyanın en büyük Bitcoin borsası olan Mt. Gox çöktü.
+Yaklaşık 650.000 bitcoin kayıptı.
+Önce 850.000 demişti. Yaklaşık 200.000'i sonra eski bir cüzdanda çıktı.
+Yıllar sonra müfettişler başlangıç noktasını buldu. Eylül 2011.
+Borsanın sıcak cüzdan anahtarları çalınmıştı.
+Kırılmadı. Kopyalandı. Tek bir cüzdan dosyası.
+Yıllarca cüzdan azar azar boşaltıldı.
+2013 ortasında coinlerin çoğu gitmişti.
+Ve borsa hâlâ açıktı.
+Ağustos 2016'da sıra Bitfinex'e geldi. 119.754 bitcoin.
+Ilya Lichtenstein borsanın ağına sızdı
+ve 2.000'den fazla sahte işlemi onayladı.
+Suçunu kabul etti ve beş yıla mahkûm edildi.
+Müfettişler bu bitcoinlerin 94.643'ünü tek bir cüzdandan geri aldı.
+Şubat 2025'te Bybit, Ether olarak yaklaşık 1,5 milyar dolar kaybetti.
+Bybit, Safe adlı bir cüzdan hizmeti kullanıyordu.
+4 Şubat'ta bir Safe geliştiricisi iş dizüstüne bir yazılım projesi indirdi.
+İçeri giriş yolu buydu.
+17 gün sonra Safe'in sitesindeki kod gizlice değiştirilmişti.
+Bybit'in imzacıları, göründüğü gibi olmayan bir işlemi onayladı.
+FBI aynı Kuzey Koreli grubu suçladı.
+Bir analiz şirketi tarihin en büyük kripto hırsızlıklarını sıraladı.
+Binance, Bybit, WazirX ve DMM'de
+içeri giriş yolu bir imza sistemi, bir ekran ya da bir insandı.
+Chainalysis 2025'te 3,4 milyar dolarlık kripto hırsızlığı saydı.
+Bunun 2,02 milyarını Kuzey Kore'ye bağladı.
+Üç borsa. Üç farklı kapı. Tek bir kırık kilit yok.
+Bu yaz hırsızlık farklı göründü.
+Anahtarın kendi içinden geldi.
+30 Temmuz'dan itibaren 1.800'den fazla bitcoin 5.200'den fazla adresten çıktı,
+hepsi tek bir donanım cüzdanı markasında oluşturulmuştu. Coldcard.
+İlk dalga 41 dakikada yaklaşık 1.200 adresi boşalttı.
+Kimse tek bir cihaza dokunmadı.
+Mart 2021'deki bir derleme hatası, cüzdanın yeni anahtar oluştururken
+donanım rastgele sayı çipini atlamasına yol açtı.
+Bunun yerine tahmin edilebilir bir yedek kullandı.
+Böylece anahtarlarda yalnızca yaklaşık 40 bit gerçek rastgelelik vardı.
+Çevrimdışı, tek tek tahmin edilecek kadar az.
+Kilit sağlamdı. Anahtar doğuştan zayıftı.
+Peki Bitcoin'in kendisi hiç bozuldu mu? Evet. İki kez.
+15 Ağustos 2010'da 74.638 numaralı blok bir işlem içeriyordu;
+bu işlem 184 milyar bitcoin yarattı.
+Kod her çıktıyı kontrol ediyordu.
+Çıktılar toplandığında ne olduğunu kontrol etmiyordu.
+Sayı taştı.
+Yaklaşık 5 saatte Bitcoin'in düzeltilmiş bir sürümü çıktı.
+Madenciler geçti ve iyi zincir kötüyü geçti. 184 milyar yok oldu.
+Düzeltmeyi Satoshi Nakamoto,
+Bitcoin'in yaratıcısı, ve Gavin Andresen adlı bir geliştirici yazdı.
+İkinci kez Eylül 2018'deydi.
+Bitcoin Core'daki bir hata yoktan coin yaratmaya izin verebilirdi.
+Bir yıl önce bir hız iyileştirmesiyle gelmişti.
+17'sinde anonim olarak bildirildi.
+Ertesi gün düzeltme çıktı.
+Gerçek ağda hiç kullanılmadı.
+İki seferde de sorun koddaydı. Asla matematikte değil.
+Peki gerçek bir Bitcoin anahtarını tahmin etmek ne kadar zor?
+Bir Bitcoin anahtarı rastgele seçilmiş bir sayıdır.
+Sayıyı bilen, coinleri kontrol eder.
+Şifre sıfırlama yok, aranacak banka yok.
+Anahtarı çalmadan coinleri almak için sayıyı tahmin etmeniz gerekir.
+Ocak 2015'te biri bir test oluşturdu. 256 adres,
+her birinin anahtarı bilerek zayıflatılmış.
+Bulmaca #1'in anahtarı 1 bitti. Bulmaca #2'nin 2 bit. Ve böyle en tepeye kadar.
+İçinde hâlâ 900'den fazla bitcoin duruyor.
+Her ek bit işi ikiye katlar.
+Eylül 2024'te biri bulmaca 66'yı çözdü. 6,6 bitcoin.
+Ama almak için bir işlem yayınlaması gerekti. Bu, açık anahtarı ortaya çıkardı.
+Başka biri bunu kullanıp anahtarı daha hızlı kırdı ve ödülü daha yüksek ücretle aldı.
+Sonra 67'den 70'e kadar bulmacalar çözüldü.
+Bu kez kazananlar işlemlerini özel olarak
+madencilere, açık kuyruğun dışından gönderdi.
+Bu yıl 28 Temmuz'da RetiredCoder adlı bir kullanıcı bulmaca 135'in coinlerini taşıdı.
+19 dakika sonra yazdı: "Yaklaşık beş ay sürdü, 200 GPU'da."
+Sonra: "Resmen bırakıyorum."
+Ve bu bile ancak açık anahtar zaten görünür olduğu için mümkündü.
+Bulmaca 71 yalnızca adresini gösteriyor.
+Onu arayanların hızıyla, bu yaklaşık 422 yıl.
+Gerçek bir Bitcoin anahtarı 256 bittir.
+2 üzeri 256, 78 basamaklı bir sayıdır.
+Coldcard anahtarları yaklaşık 40 bitti.
+Peki matematiğin kendisini kırabilecek bir şey var mı?
+Tek ciddi aday bir kuantum bilgisayar.
+Bu yıl nisanda bir araştırmacı, herkese açık bir kuantum bilgisayarda
+15 bitlik bir anahtarı kırıp bir bitcoinlik ödül kazandı. Bitcoin anahtarları 256 bittir.
+Bu anahtar alanı, önceki eylülün rekorundan 512 kat büyüktü.
+Bitcoin'inki 68 basamaklı bir sayı kadar büyük.
+Ama tahminler değişiyor.
+Bir ekip, saldırı için gereken kaynak tahmininin %86 düştüğünü söylüyor.
+Ve yaklaşık 6,9 milyon bitcoin, açık anahtarı zaten görünür olan cüzdanlarda duruyor.
+İlk risk altında olanlar onlar olur.
+2 Aralık'ta ABD siber ajansları, yapay zekâ laboratuvarlarının
+kriptografide yeni bir şey bulduğu konusunda uyardı.
+Bitcoin geliştiricileri yeni imzalar üzerinde çalışıyor
+ve ilk taslakları ocak sonuna kadar planlıyor.
+Bu bir kırılma değil. Ama artık sıfır da değil.
+Bu videonun yapıldığı tarih itibarıyla,
+kullanımdaki hiçbir Bitcoin anahtarı bir kuantum bilgisayar tarafından kırılmadı.
+Mt. Gox. Kopyalanmış bir dosya. Bitfinex. Bir ağ sızması. Bybit. Bir dizüstü. Binance.
+Değiştirilmiş bir yükleyici ve sahte bir iş.
+15 yıl arayla aynı tür kapı.
+Coldcard. Oluşturulduğu günden zayıf bir anahtar.
+Ve iki kez koddaki bir hata. İkisi de günler içinde düzeltildi.
+Milyarlar çalındı. Ve kilit hâlâ masada.
+Kimse kilidi açmadı. Anahtarları aldılar.
+Bunların hiçbiri finansal tavsiye değildir.
+Para gerçekte buradan gitti.
+Ben Thomas Archer. Burası Siphon Files.
