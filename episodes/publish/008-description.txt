@@ -9,7 +9,14 @@ This is not financial advice, and it is not a claim that Bitcoin can never be ha
 AI tools helped create this video (narrator, voice, graphics and research support). Thomas Archer is an AI narrator.
 
 CHAPTERS
-(to be filled from the final render)
+0:00 The lock nobody picked
+0:48 Twenty minutes: Binance, 29 October 2026
+2:21 Three doors: Mt. Gox, Bitfinex, Bybit
+4:16 The weak key: Coldcard
+5:01 Twice: when Bitcoin's own code broke
+6:03 The puzzle: how hard is a guess?
+7:47 The open question: quantum computers
+8:54 Where it really broke
 
 SOURCES
 [S1] WizSec, "Breaking open the MtGox case" (27 July 2017); "The missing MtGox bitcoins" (19 April 2015), blog.wizsec.jp
