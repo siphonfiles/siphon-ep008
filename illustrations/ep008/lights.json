@@ -70,5 +70,11 @@
   200,
   240,
   "flicker"
+ ],
+ "f2_quantum_chandelier": [
+  896,
+  1010,
+  220,
+  "slow"
  ]
 }
